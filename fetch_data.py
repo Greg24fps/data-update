@@ -13,9 +13,12 @@ Environment variables (all optional):
   DATA_DIR  output folder (default "data")
   SINCE     earliest date to keep, YYYY-MM-DD (default 2025-12-31)
 
+Also collects the 11 S&P sector funds (Select Sector SPDR ETFs) from Stooq, falling back to Yahoo
+Finance if Stooq refuses. These sources are untested from GitHub's servers: status.json says which loaded.
+
 Exit code is 1 only if every source failed, so the workflow shows a red mark.
 """
-import csv, io, json, os, sys, urllib.request
+import csv, io, json, os, sys, time, urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, date, timezone
 from email.utils import parsedate_to_datetime
@@ -31,6 +34,12 @@ INDICES = {  # FRED id -> (index name, exchange tag, region)
 SERIES = {"UNRATE": "Unemployment rate (%)",
           "T10Y2Y": "10-year minus 2-year Treasury spread (pp)",
           "DGS10": "10-year Treasury yield (%)"}
+SECTORS = {"XLK": "Technology", "XLF": "Financials", "XLV": "Health Care",
+           "XLY": "Consumer Discretionary", "XLP": "Consumer Staples", "XLE": "Energy",
+           "XLI": "Industrials", "XLB": "Materials", "XLU": "Utilities",
+           "XLRE": "Real Estate", "XLC": "Communication Services"}
+STOOQ = "https://stooq.com/q/d/l/?s={}.us&i=d"
+YAHOO = "https://query1.finance.yahoo.com/v8/finance/chart/{}?range=2y&interval=1d"
 FEEDS = {"NPR": "https://feeds.npr.org/1001/rss.xml",
          "Al Jazeera": "https://www.aljazeera.com/xml/rss/all.xml",
          "SCMP": "https://www.scmp.com/rss/91/feed"}
@@ -53,6 +62,39 @@ def parse_fred(text):
     if not out:
         raise ValueError("no data rows")
     return out
+
+def parse_stooq(text):
+    head = text[:300].lower()
+    if "date" not in head or "close" not in head:
+        raise ValueError("not a Stooq CSV (blocked, limit reached, or symbol unknown)")
+    out = []
+    for r in csv.DictReader(io.StringIO(text)):
+        if r.get("Close") not in (None, ""):
+            out.append((datetime.strptime(r["Date"], "%Y-%m-%d").date(), float(r["Close"])))
+    if not out:
+        raise ValueError("no data rows")
+    return out
+
+def parse_yahoo(text):
+    res = json.loads(text)["chart"]["result"][0]
+    closes = res["indicators"]["quote"][0]["close"]
+    out = [(datetime.fromtimestamp(t, timezone.utc).date(), float(c))
+           for t, c in zip(res["timestamp"], closes) if c is not None]
+    if not out:
+        raise ValueError("no data rows")
+    return out
+
+def sector_series(ticker):
+    """Try Stooq, then Yahoo. Returns (source_label, [(date, close), ...])."""
+    errors = []
+    for label, url, parser in (("stooq", STOOQ.format(ticker.lower()), parse_stooq),
+                               ("yahoo", YAHOO.format(ticker), parse_yahoo)):
+        try:
+            return f"{label}:{ticker}", parser(fetch(url))
+        except Exception as e:
+            errors.append(f"{label}: {e}")
+        time.sleep(1)
+    raise RuntimeError("; ".join(errors))
 
 def parse_rss(text):
     root = ET.fromstring(text)
@@ -122,6 +164,21 @@ def main():
             ok += 1
         except Exception as e:
             status["sources"][sid] = f"FAILED: {e}"
+    for tick, label in SECTORS.items():
+        name = f"{label} ({tick})"
+        try:
+            src, series = sector_series(tick)
+            pts = [(d, v) for d, v in series if d >= SINCE]
+            for d, v in pts:
+                key = (name, d.isoformat())
+                if key not in closes or float(closes[key]["Close"]) != v:
+                    changed += 1
+                closes[key] = {"Date": d.isoformat(), "Exchange": "NYSE Arca", "Region": "US", "Index": name,
+                               "Close": f"{v:.2f}", "Source": src}
+            status["sources"][tick] = f"ok via {src.split(':')[0]}, {len(pts)} rows, newest {pts[-1][0]}"
+            ok += 1
+        except Exception as e:
+            status["sources"][tick] = f"FAILED: {e}"
     rows = sorted(closes.values(), key=lambda r: (r["Index"], r["Date"]))
     check_closes(rows, warnings)
     write_csv(path, ["Date", "Exchange", "Region", "Index", "Close", "Source"], rows)
