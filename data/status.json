@@ -1,0 +1,16 @@
+{
+  "run_utc": "2026-12-13T02:47:01+00:00",
+  "sources": {
+    "SP500": "ok, 239 rows, newest 2026-12-11",
+    "DJIA": "ok, 239 rows, newest 2026-12-11",
+    "NASDAQCOM": "ok, 239 rows, newest 2026-12-11",
+    "UNRATE": "ok, 11 rows, newest 2026-11-01",
+    "T10Y2Y": "ok, 238 rows, newest 2026-12-11",
+    "DGS10": "ok, 237 rows, newest 2026-12-10",
+    "NPR": "ok, 10 items",
+    "Al Jazeera": "ok, 25 items",
+    "SCMP": "ok, 50 items"
+  },
+  "warnings": [],
+  "rows_changed_in_closes": 717
+}
