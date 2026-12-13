@@ -1,20 +1,3 @@
-Skip to content
-Greg24fps
-Tekmology
-Repository navigation
-Code
-Issues
-Pull requests
-Agents
-Actions
-Projects
-Security and quality
-Update market data
-Update market data #2
-All jobs
-Run details
-Workflow file for this run
-.github/workflows/update-data.yml at 414facc
 name: Update market data
 
 on:
