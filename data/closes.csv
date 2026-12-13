@@ -1,4 +1,721 @@
 Date,Exchange,Region,Index,Close,Source
+2025-12-31,NYSE Arca,US,Communication Services (XLC),117.72,yahoo:XLC
+2026-01-02,NYSE Arca,US,Communication Services (XLC),116.90,yahoo:XLC
+2026-01-05,NYSE Arca,US,Communication Services (XLC),117.75,yahoo:XLC
+2026-01-06,NYSE Arca,US,Communication Services (XLC),117.33,yahoo:XLC
+2026-01-07,NYSE Arca,US,Communication Services (XLC),117.09,yahoo:XLC
+2026-01-08,NYSE Arca,US,Communication Services (XLC),117.48,yahoo:XLC
+2026-01-09,NYSE Arca,US,Communication Services (XLC),117.91,yahoo:XLC
+2026-01-12,NYSE Arca,US,Communication Services (XLC),117.55,yahoo:XLC
+2026-01-13,NYSE Arca,US,Communication Services (XLC),116.89,yahoo:XLC
+2026-01-14,NYSE Arca,US,Communication Services (XLC),116.64,yahoo:XLC
+2026-01-15,NYSE Arca,US,Communication Services (XLC),116.21,yahoo:XLC
+2026-01-16,NYSE Arca,US,Communication Services (XLC),115.17,yahoo:XLC
+2026-01-20,NYSE Arca,US,Communication Services (XLC),113.47,yahoo:XLC
+2026-01-21,NYSE Arca,US,Communication Services (XLC),114.63,yahoo:XLC
+2026-01-22,NYSE Arca,US,Communication Services (XLC),116.25,yahoo:XLC
+2026-01-23,NYSE Arca,US,Communication Services (XLC),116.96,yahoo:XLC
+2026-01-26,NYSE Arca,US,Communication Services (XLC),117.77,yahoo:XLC
+2026-01-27,NYSE Arca,US,Communication Services (XLC),116.90,yahoo:XLC
+2026-01-28,NYSE Arca,US,Communication Services (XLC),116.75,yahoo:XLC
+2026-01-29,NYSE Arca,US,Communication Services (XLC),119.79,yahoo:XLC
+2026-01-30,NYSE Arca,US,Communication Services (XLC),120.08,yahoo:XLC
+2026-02-02,NYSE Arca,US,Communication Services (XLC),119.67,yahoo:XLC
+2026-02-03,NYSE Arca,US,Communication Services (XLC),117.74,yahoo:XLC
+2026-02-04,NYSE Arca,US,Communication Services (XLC),116.80,yahoo:XLC
+2026-02-05,NYSE Arca,US,Communication Services (XLC),116.21,yahoo:XLC
+2026-02-06,NYSE Arca,US,Communication Services (XLC),115.76,yahoo:XLC
+2026-02-09,NYSE Arca,US,Communication Services (XLC),116.88,yahoo:XLC
+2026-02-10,NYSE Arca,US,Communication Services (XLC),117.58,yahoo:XLC
+2026-02-11,NYSE Arca,US,Communication Services (XLC),116.74,yahoo:XLC
+2026-02-12,NYSE Arca,US,Communication Services (XLC),114.64,yahoo:XLC
+2026-02-13,NYSE Arca,US,Communication Services (XLC),114.58,yahoo:XLC
+2026-02-17,NYSE Arca,US,Communication Services (XLC),114.40,yahoo:XLC
+2026-02-18,NYSE Arca,US,Communication Services (XLC),114.59,yahoo:XLC
+2026-02-19,NYSE Arca,US,Communication Services (XLC),115.14,yahoo:XLC
+2026-02-20,NYSE Arca,US,Communication Services (XLC),116.80,yahoo:XLC
+2026-02-23,NYSE Arca,US,Communication Services (XLC),115.36,yahoo:XLC
+2026-02-24,NYSE Arca,US,Communication Services (XLC),116.16,yahoo:XLC
+2026-02-25,NYSE Arca,US,Communication Services (XLC),116.50,yahoo:XLC
+2026-02-26,NYSE Arca,US,Communication Services (XLC),116.72,yahoo:XLC
+2026-02-27,NYSE Arca,US,Communication Services (XLC),118.05,yahoo:XLC
+2026-03-02,NYSE Arca,US,Communication Services (XLC),117.87,yahoo:XLC
+2026-03-03,NYSE Arca,US,Communication Services (XLC),117.96,yahoo:XLC
+2026-03-04,NYSE Arca,US,Communication Services (XLC),118.79,yahoo:XLC
+2026-03-05,NYSE Arca,US,Communication Services (XLC),118.44,yahoo:XLC
+2026-03-06,NYSE Arca,US,Communication Services (XLC),117.46,yahoo:XLC
+2026-03-09,NYSE Arca,US,Communication Services (XLC),117.56,yahoo:XLC
+2026-03-10,NYSE Arca,US,Communication Services (XLC),117.38,yahoo:XLC
+2026-03-11,NYSE Arca,US,Communication Services (XLC),117.00,yahoo:XLC
+2026-03-12,NYSE Arca,US,Communication Services (XLC),115.27,yahoo:XLC
+2026-03-13,NYSE Arca,US,Communication Services (XLC),114.45,yahoo:XLC
+2026-03-16,NYSE Arca,US,Communication Services (XLC),115.33,yahoo:XLC
+2026-03-17,NYSE Arca,US,Communication Services (XLC),115.37,yahoo:XLC
+2026-03-18,NYSE Arca,US,Communication Services (XLC),113.66,yahoo:XLC
+2026-03-19,NYSE Arca,US,Communication Services (XLC),113.14,yahoo:XLC
+2026-03-20,NYSE Arca,US,Communication Services (XLC),112.23,yahoo:XLC
+2026-03-23,NYSE Arca,US,Communication Services (XLC),112.71,yahoo:XLC
+2026-03-24,NYSE Arca,US,Communication Services (XLC),111.13,yahoo:XLC
+2026-03-25,NYSE Arca,US,Communication Services (XLC),111.44,yahoo:XLC
+2026-03-26,NYSE Arca,US,Communication Services (XLC),108.81,yahoo:XLC
+2026-03-27,NYSE Arca,US,Communication Services (XLC),107.04,yahoo:XLC
+2026-03-30,NYSE Arca,US,Communication Services (XLC),107.96,yahoo:XLC
+2026-03-31,NYSE Arca,US,Communication Services (XLC),110.86,yahoo:XLC
+2026-04-01,NYSE Arca,US,Communication Services (XLC),111.24,yahoo:XLC
+2026-04-02,NYSE Arca,US,Communication Services (XLC),111.70,yahoo:XLC
+2026-04-06,NYSE Arca,US,Communication Services (XLC),111.76,yahoo:XLC
+2026-04-07,NYSE Arca,US,Communication Services (XLC),111.82,yahoo:XLC
+2026-04-08,NYSE Arca,US,Communication Services (XLC),113.81,yahoo:XLC
+2026-04-09,NYSE Arca,US,Communication Services (XLC),114.27,yahoo:XLC
+2026-04-10,NYSE Arca,US,Communication Services (XLC),113.95,yahoo:XLC
+2026-04-13,NYSE Arca,US,Communication Services (XLC),114.82,yahoo:XLC
+2026-04-14,NYSE Arca,US,Communication Services (XLC),116.56,yahoo:XLC
+2026-04-15,NYSE Arca,US,Communication Services (XLC),117.36,yahoo:XLC
+2026-04-16,NYSE Arca,US,Communication Services (XLC),118.83,yahoo:XLC
+2026-04-17,NYSE Arca,US,Communication Services (XLC),119.10,yahoo:XLC
+2026-04-20,NYSE Arca,US,Communication Services (XLC),118.75,yahoo:XLC
+2026-04-21,NYSE Arca,US,Communication Services (XLC),117.16,yahoo:XLC
+2026-04-22,NYSE Arca,US,Communication Services (XLC),117.88,yahoo:XLC
+2026-04-23,NYSE Arca,US,Communication Services (XLC),117.39,yahoo:XLC
+2026-04-24,NYSE Arca,US,Communication Services (XLC),115.54,yahoo:XLC
+2026-04-27,NYSE Arca,US,Communication Services (XLC),115.81,yahoo:XLC
+2026-04-28,NYSE Arca,US,Communication Services (XLC),115.75,yahoo:XLC
+2026-04-29,NYSE Arca,US,Communication Services (XLC),115.29,yahoo:XLC
+2026-04-30,NYSE Arca,US,Communication Services (XLC),116.51,yahoo:XLC
+2026-05-01,NYSE Arca,US,Communication Services (XLC),116.72,yahoo:XLC
+2026-05-04,NYSE Arca,US,Communication Services (XLC),116.10,yahoo:XLC
+2026-05-05,NYSE Arca,US,Communication Services (XLC),115.63,yahoo:XLC
+2026-05-06,NYSE Arca,US,Communication Services (XLC),117.35,yahoo:XLC
+2026-05-07,NYSE Arca,US,Communication Services (XLC),117.38,yahoo:XLC
+2026-05-08,NYSE Arca,US,Communication Services (XLC),116.94,yahoo:XLC
+2026-05-11,NYSE Arca,US,Communication Services (XLC),115.58,yahoo:XLC
+2026-05-12,NYSE Arca,US,Communication Services (XLC),115.86,yahoo:XLC
+2026-05-13,NYSE Arca,US,Communication Services (XLC),116.76,yahoo:XLC
+2026-05-14,NYSE Arca,US,Communication Services (XLC),117.11,yahoo:XLC
+2026-05-15,NYSE Arca,US,Communication Services (XLC),116.08,yahoo:XLC
+2026-05-18,NYSE Arca,US,Communication Services (XLC),116.98,yahoo:XLC
+2026-05-19,NYSE Arca,US,Communication Services (XLC),115.85,yahoo:XLC
+2026-05-20,NYSE Arca,US,Communication Services (XLC),116.10,yahoo:XLC
+2026-05-21,NYSE Arca,US,Communication Services (XLC),116.10,yahoo:XLC
+2026-05-22,NYSE Arca,US,Communication Services (XLC),115.46,yahoo:XLC
+2026-05-26,NYSE Arca,US,Communication Services (XLC),115.55,yahoo:XLC
+2026-05-27,NYSE Arca,US,Communication Services (XLC),116.26,yahoo:XLC
+2026-05-28,NYSE Arca,US,Communication Services (XLC),116.67,yahoo:XLC
+2026-05-29,NYSE Arca,US,Communication Services (XLC),115.69,yahoo:XLC
+2026-06-01,NYSE Arca,US,Communication Services (XLC),115.61,yahoo:XLC
+2026-06-02,NYSE Arca,US,Communication Services (XLC),113.57,yahoo:XLC
+2026-06-03,NYSE Arca,US,Communication Services (XLC),112.08,yahoo:XLC
+2026-06-04,NYSE Arca,US,Communication Services (XLC),113.11,yahoo:XLC
+2026-06-05,NYSE Arca,US,Communication Services (XLC),111.67,yahoo:XLC
+2026-06-08,NYSE Arca,US,Communication Services (XLC),111.09,yahoo:XLC
+2026-06-09,NYSE Arca,US,Communication Services (XLC),111.48,yahoo:XLC
+2026-06-10,NYSE Arca,US,Communication Services (XLC),111.01,yahoo:XLC
+2026-06-11,NYSE Arca,US,Communication Services (XLC),112.12,yahoo:XLC
+2026-06-12,NYSE Arca,US,Communication Services (XLC),111.65,yahoo:XLC
+2026-06-15,NYSE Arca,US,Communication Services (XLC),112.19,yahoo:XLC
+2026-06-16,NYSE Arca,US,Communication Services (XLC),112.32,yahoo:XLC
+2026-06-17,NYSE Arca,US,Communication Services (XLC),109.20,yahoo:XLC
+2026-06-18,NYSE Arca,US,Communication Services (XLC),109.45,yahoo:XLC
+2026-06-22,NYSE Arca,US,Communication Services (XLC),106.86,yahoo:XLC
+2026-06-23,NYSE Arca,US,Communication Services (XLC),107.27,yahoo:XLC
+2026-06-24,NYSE Arca,US,Communication Services (XLC),106.54,yahoo:XLC
+2026-06-25,NYSE Arca,US,Communication Services (XLC),105.58,yahoo:XLC
+2026-06-26,NYSE Arca,US,Communication Services (XLC),106.18,yahoo:XLC
+2026-06-29,NYSE Arca,US,Communication Services (XLC),107.88,yahoo:XLC
+2026-06-30,NYSE Arca,US,Communication Services (XLC),107.13,yahoo:XLC
+2026-07-01,NYSE Arca,US,Communication Services (XLC),109.74,yahoo:XLC
+2026-07-02,NYSE Arca,US,Communication Services (XLC),109.60,yahoo:XLC
+2026-07-06,NYSE Arca,US,Communication Services (XLC),110.21,yahoo:XLC
+2026-07-07,NYSE Arca,US,Communication Services (XLC),111.02,yahoo:XLC
+2026-07-08,NYSE Arca,US,Communication Services (XLC),109.46,yahoo:XLC
+2026-07-09,NYSE Arca,US,Communication Services (XLC),110.51,yahoo:XLC
+2026-07-10,NYSE Arca,US,Communication Services (XLC),111.64,yahoo:XLC
+2026-07-13,NYSE Arca,US,Communication Services (XLC),111.59,yahoo:XLC
+2026-07-14,NYSE Arca,US,Communication Services (XLC),111.45,yahoo:XLC
+2026-07-15,NYSE Arca,US,Communication Services (XLC),113.38,yahoo:XLC
+2026-07-16,NYSE Arca,US,Communication Services (XLC),112.65,yahoo:XLC
+2026-07-17,NYSE Arca,US,Communication Services (XLC),110.65,yahoo:XLC
+2026-07-20,NYSE Arca,US,Communication Services (XLC),110.80,yahoo:XLC
+2026-07-21,NYSE Arca,US,Communication Services (XLC),110.03,yahoo:XLC
+2026-07-22,NYSE Arca,US,Communication Services (XLC),109.20,yahoo:XLC
+2026-07-23,NYSE Arca,US,Communication Services (XLC),105.38,yahoo:XLC
+2026-07-24,NYSE Arca,US,Communication Services (XLC),106.30,yahoo:XLC
+2026-07-27,NYSE Arca,US,Communication Services (XLC),107.66,yahoo:XLC
+2026-07-28,NYSE Arca,US,Communication Services (XLC),109.67,yahoo:XLC
+2026-07-29,NYSE Arca,US,Communication Services (XLC),109.51,yahoo:XLC
+2026-07-30,NYSE Arca,US,Communication Services (XLC),106.58,yahoo:XLC
+2026-07-31,NYSE Arca,US,Communication Services (XLC),108.24,yahoo:XLC
+2026-08-03,NYSE Arca,US,Communication Services (XLC),111.34,yahoo:XLC
+2026-08-04,NYSE Arca,US,Communication Services (XLC),112.04,yahoo:XLC
+2026-08-05,NYSE Arca,US,Communication Services (XLC),110.87,yahoo:XLC
+2026-08-06,NYSE Arca,US,Communication Services (XLC),111.18,yahoo:XLC
+2026-08-07,NYSE Arca,US,Communication Services (XLC),111.25,yahoo:XLC
+2026-08-10,NYSE Arca,US,Communication Services (XLC),111.83,yahoo:XLC
+2026-08-11,NYSE Arca,US,Communication Services (XLC),111.27,yahoo:XLC
+2026-08-12,NYSE Arca,US,Communication Services (XLC),110.27,yahoo:XLC
+2026-08-13,NYSE Arca,US,Communication Services (XLC),112.55,yahoo:XLC
+2026-08-14,NYSE Arca,US,Communication Services (XLC),112.95,yahoo:XLC
+2026-08-17,NYSE Arca,US,Communication Services (XLC),110.82,yahoo:XLC
+2026-08-18,NYSE Arca,US,Communication Services (XLC),110.48,yahoo:XLC
+2026-08-19,NYSE Arca,US,Communication Services (XLC),111.32,yahoo:XLC
+2026-08-20,NYSE Arca,US,Communication Services (XLC),110.68,yahoo:XLC
+2026-08-21,NYSE Arca,US,Communication Services (XLC),111.40,yahoo:XLC
+2026-08-24,NYSE Arca,US,Communication Services (XLC),112.32,yahoo:XLC
+2026-08-25,NYSE Arca,US,Communication Services (XLC),113.18,yahoo:XLC
+2026-08-26,NYSE Arca,US,Communication Services (XLC),112.61,yahoo:XLC
+2026-08-27,NYSE Arca,US,Communication Services (XLC),111.41,yahoo:XLC
+2026-08-28,NYSE Arca,US,Communication Services (XLC),112.99,yahoo:XLC
+2026-08-31,NYSE Arca,US,Communication Services (XLC),111.46,yahoo:XLC
+2026-09-01,NYSE Arca,US,Communication Services (XLC),110.88,yahoo:XLC
+2026-09-02,NYSE Arca,US,Communication Services (XLC),112.42,yahoo:XLC
+2026-09-03,NYSE Arca,US,Communication Services (XLC),113.38,yahoo:XLC
+2026-09-04,NYSE Arca,US,Communication Services (XLC),112.03,yahoo:XLC
+2026-09-08,NYSE Arca,US,Communication Services (XLC),111.52,yahoo:XLC
+2026-09-09,NYSE Arca,US,Communication Services (XLC),110.83,yahoo:XLC
+2026-09-10,NYSE Arca,US,Communication Services (XLC),111.50,yahoo:XLC
+2026-09-11,NYSE Arca,US,Communication Services (XLC),112.60,yahoo:XLC
+2026-09-14,NYSE Arca,US,Communication Services (XLC),115.07,yahoo:XLC
+2026-09-15,NYSE Arca,US,Communication Services (XLC),114.03,yahoo:XLC
+2026-09-16,NYSE Arca,US,Communication Services (XLC),113.00,yahoo:XLC
+2026-09-17,NYSE Arca,US,Communication Services (XLC),112.35,yahoo:XLC
+2026-09-18,NYSE Arca,US,Communication Services (XLC),110.81,yahoo:XLC
+2026-09-21,NYSE Arca,US,Communication Services (XLC),114.75,yahoo:XLC
+2026-09-22,NYSE Arca,US,Communication Services (XLC),113.53,yahoo:XLC
+2026-09-23,NYSE Arca,US,Communication Services (XLC),112.56,yahoo:XLC
+2026-09-24,NYSE Arca,US,Communication Services (XLC),113.99,yahoo:XLC
+2026-09-25,NYSE Arca,US,Communication Services (XLC),112.96,yahoo:XLC
+2026-09-28,NYSE Arca,US,Communication Services (XLC),111.18,yahoo:XLC
+2026-09-29,NYSE Arca,US,Communication Services (XLC),111.47,yahoo:XLC
+2026-09-30,NYSE Arca,US,Communication Services (XLC),110.97,yahoo:XLC
+2026-10-01,NYSE Arca,US,Communication Services (XLC),109.94,yahoo:XLC
+2026-10-02,NYSE Arca,US,Communication Services (XLC),110.32,yahoo:XLC
+2026-10-05,NYSE Arca,US,Communication Services (XLC),111.61,yahoo:XLC
+2026-10-06,NYSE Arca,US,Communication Services (XLC),111.65,yahoo:XLC
+2026-10-07,NYSE Arca,US,Communication Services (XLC),111.26,yahoo:XLC
+2026-10-08,NYSE Arca,US,Communication Services (XLC),112.07,yahoo:XLC
+2026-10-09,NYSE Arca,US,Communication Services (XLC),110.38,yahoo:XLC
+2026-10-12,NYSE Arca,US,Communication Services (XLC),111.45,yahoo:XLC
+2026-10-13,NYSE Arca,US,Communication Services (XLC),112.28,yahoo:XLC
+2026-10-14,NYSE Arca,US,Communication Services (XLC),110.82,yahoo:XLC
+2026-10-15,NYSE Arca,US,Communication Services (XLC),112.44,yahoo:XLC
+2026-10-16,NYSE Arca,US,Communication Services (XLC),110.32,yahoo:XLC
+2026-10-19,NYSE Arca,US,Communication Services (XLC),110.09,yahoo:XLC
+2026-10-20,NYSE Arca,US,Communication Services (XLC),110.19,yahoo:XLC
+2026-10-21,NYSE Arca,US,Communication Services (XLC),108.97,yahoo:XLC
+2026-10-22,NYSE Arca,US,Communication Services (XLC),107.42,yahoo:XLC
+2026-10-23,NYSE Arca,US,Communication Services (XLC),105.51,yahoo:XLC
+2026-10-26,NYSE Arca,US,Communication Services (XLC),103.85,yahoo:XLC
+2026-10-27,NYSE Arca,US,Communication Services (XLC),103.58,yahoo:XLC
+2026-10-28,NYSE Arca,US,Communication Services (XLC),103.14,yahoo:XLC
+2026-10-29,NYSE Arca,US,Communication Services (XLC),101.21,yahoo:XLC
+2026-10-30,NYSE Arca,US,Communication Services (XLC),99.90,yahoo:XLC
+2026-11-02,NYSE Arca,US,Communication Services (XLC),100.26,yahoo:XLC
+2026-11-03,NYSE Arca,US,Communication Services (XLC),101.44,yahoo:XLC
+2026-11-04,NYSE Arca,US,Communication Services (XLC),104.96,yahoo:XLC
+2026-11-05,NYSE Arca,US,Communication Services (XLC),104.34,yahoo:XLC
+2026-11-06,NYSE Arca,US,Communication Services (XLC),104.79,yahoo:XLC
+2026-11-09,NYSE Arca,US,Communication Services (XLC),107.36,yahoo:XLC
+2026-11-10,NYSE Arca,US,Communication Services (XLC),107.76,yahoo:XLC
+2026-11-11,NYSE Arca,US,Communication Services (XLC),108.60,yahoo:XLC
+2026-11-12,NYSE Arca,US,Communication Services (XLC),107.56,yahoo:XLC
+2026-11-13,NYSE Arca,US,Communication Services (XLC),108.69,yahoo:XLC
+2026-11-16,NYSE Arca,US,Communication Services (XLC),106.82,yahoo:XLC
+2026-11-17,NYSE Arca,US,Communication Services (XLC),105.26,yahoo:XLC
+2026-11-18,NYSE Arca,US,Communication Services (XLC),105.58,yahoo:XLC
+2026-11-19,NYSE Arca,US,Communication Services (XLC),102.76,yahoo:XLC
+2026-11-20,NYSE Arca,US,Communication Services (XLC),100.03,yahoo:XLC
+2026-11-23,NYSE Arca,US,Communication Services (XLC),103.60,yahoo:XLC
+2026-11-24,NYSE Arca,US,Communication Services (XLC),104.45,yahoo:XLC
+2026-11-25,NYSE Arca,US,Communication Services (XLC),105.38,yahoo:XLC
+2026-11-27,NYSE Arca,US,Communication Services (XLC),107.48,yahoo:XLC
+2026-11-30,NYSE Arca,US,Communication Services (XLC),109.26,yahoo:XLC
+2026-12-01,NYSE Arca,US,Communication Services (XLC),110.89,yahoo:XLC
+2026-12-02,NYSE Arca,US,Communication Services (XLC),110.57,yahoo:XLC
+2026-12-03,NYSE Arca,US,Communication Services (XLC),108.63,yahoo:XLC
+2026-12-04,NYSE Arca,US,Communication Services (XLC),108.03,yahoo:XLC
+2026-12-07,NYSE Arca,US,Communication Services (XLC),109.91,yahoo:XLC
+2026-12-08,NYSE Arca,US,Communication Services (XLC),111.77,yahoo:XLC
+2026-12-09,NYSE Arca,US,Communication Services (XLC),111.34,yahoo:XLC
+2026-12-10,NYSE Arca,US,Communication Services (XLC),109.53,yahoo:XLC
+2026-12-11,NYSE Arca,US,Communication Services (XLC),110.98,yahoo:XLC
+2025-12-31,NYSE Arca,US,Consumer Discretionary (XLY),119.41,yahoo:XLY
+2026-01-02,NYSE Arca,US,Consumer Discretionary (XLY),118.35,yahoo:XLY
+2026-01-05,NYSE Arca,US,Consumer Discretionary (XLY),120.30,yahoo:XLY
+2026-01-06,NYSE Arca,US,Consumer Discretionary (XLY),121.07,yahoo:XLY
+2026-01-07,NYSE Arca,US,Consumer Discretionary (XLY),120.90,yahoo:XLY
+2026-01-08,NYSE Arca,US,Consumer Discretionary (XLY),122.92,yahoo:XLY
+2026-01-09,NYSE Arca,US,Consumer Discretionary (XLY),124.41,yahoo:XLY
+2026-01-12,NYSE Arca,US,Consumer Discretionary (XLY),124.52,yahoo:XLY
+2026-01-13,NYSE Arca,US,Consumer Discretionary (XLY),124.21,yahoo:XLY
+2026-01-14,NYSE Arca,US,Consumer Discretionary (XLY),122.25,yahoo:XLY
+2026-01-15,NYSE Arca,US,Consumer Discretionary (XLY),122.70,yahoo:XLY
+2026-01-16,NYSE Arca,US,Consumer Discretionary (XLY),122.30,yahoo:XLY
+2026-01-20,NYSE Arca,US,Consumer Discretionary (XLY),119.12,yahoo:XLY
+2026-01-21,NYSE Arca,US,Consumer Discretionary (XLY),121.40,yahoo:XLY
+2026-01-22,NYSE Arca,US,Consumer Discretionary (XLY),122.62,yahoo:XLY
+2026-01-23,NYSE Arca,US,Consumer Discretionary (XLY),123.13,yahoo:XLY
+2026-01-26,NYSE Arca,US,Consumer Discretionary (XLY),122.32,yahoo:XLY
+2026-01-27,NYSE Arca,US,Consumer Discretionary (XLY),122.69,yahoo:XLY
+2026-01-28,NYSE Arca,US,Consumer Discretionary (XLY),121.77,yahoo:XLY
+2026-01-29,NYSE Arca,US,Consumer Discretionary (XLY),121.19,yahoo:XLY
+2026-01-30,NYSE Arca,US,Consumer Discretionary (XLY),121.17,yahoo:XLY
+2026-02-02,NYSE Arca,US,Consumer Discretionary (XLY),121.97,yahoo:XLY
+2026-02-03,NYSE Arca,US,Consumer Discretionary (XLY),120.99,yahoo:XLY
+2026-02-04,NYSE Arca,US,Consumer Discretionary (XLY),120.10,yahoo:XLY
+2026-02-05,NYSE Arca,US,Consumer Discretionary (XLY),117.51,yahoo:XLY
+2026-02-06,NYSE Arca,US,Consumer Discretionary (XLY),117.99,yahoo:XLY
+2026-02-09,NYSE Arca,US,Consumer Discretionary (XLY),117.55,yahoo:XLY
+2026-02-10,NYSE Arca,US,Consumer Discretionary (XLY),118.33,yahoo:XLY
+2026-02-11,NYSE Arca,US,Consumer Discretionary (XLY),117.76,yahoo:XLY
+2026-02-12,NYSE Arca,US,Consumer Discretionary (XLY),116.13,yahoo:XLY
+2026-02-13,NYSE Arca,US,Consumer Discretionary (XLY),116.18,yahoo:XLY
+2026-02-17,NYSE Arca,US,Consumer Discretionary (XLY),116.04,yahoo:XLY
+2026-02-18,NYSE Arca,US,Consumer Discretionary (XLY),117.02,yahoo:XLY
+2026-02-19,NYSE Arca,US,Consumer Discretionary (XLY),116.24,yahoo:XLY
+2026-02-20,NYSE Arca,US,Consumer Discretionary (XLY),117.45,yahoo:XLY
+2026-02-23,NYSE Arca,US,Consumer Discretionary (XLY),114.99,yahoo:XLY
+2026-02-24,NYSE Arca,US,Consumer Discretionary (XLY),116.74,yahoo:XLY
+2026-02-25,NYSE Arca,US,Consumer Discretionary (XLY),117.09,yahoo:XLY
+2026-02-26,NYSE Arca,US,Consumer Discretionary (XLY),117.05,yahoo:XLY
+2026-02-27,NYSE Arca,US,Consumer Discretionary (XLY),116.86,yahoo:XLY
+2026-03-02,NYSE Arca,US,Consumer Discretionary (XLY),115.42,yahoo:XLY
+2026-03-03,NYSE Arca,US,Consumer Discretionary (XLY),114.36,yahoo:XLY
+2026-03-04,NYSE Arca,US,Consumer Discretionary (XLY),116.39,yahoo:XLY
+2026-03-05,NYSE Arca,US,Consumer Discretionary (XLY),116.55,yahoo:XLY
+2026-03-06,NYSE Arca,US,Consumer Discretionary (XLY),114.44,yahoo:XLY
+2026-03-09,NYSE Arca,US,Consumer Discretionary (XLY),114.59,yahoo:XLY
+2026-03-10,NYSE Arca,US,Consumer Discretionary (XLY),114.44,yahoo:XLY
+2026-03-11,NYSE Arca,US,Consumer Discretionary (XLY),114.14,yahoo:XLY
+2026-03-12,NYSE Arca,US,Consumer Discretionary (XLY),111.52,yahoo:XLY
+2026-03-13,NYSE Arca,US,Consumer Discretionary (XLY),110.86,yahoo:XLY
+2026-03-16,NYSE Arca,US,Consumer Discretionary (XLY),112.20,yahoo:XLY
+2026-03-17,NYSE Arca,US,Consumer Discretionary (XLY),113.18,yahoo:XLY
+2026-03-18,NYSE Arca,US,Consumer Discretionary (XLY),110.57,yahoo:XLY
+2026-03-19,NYSE Arca,US,Consumer Discretionary (XLY),109.70,yahoo:XLY
+2026-03-20,NYSE Arca,US,Consumer Discretionary (XLY),107.74,yahoo:XLY
+2026-03-23,NYSE Arca,US,Consumer Discretionary (XLY),110.12,yahoo:XLY
+2026-03-24,NYSE Arca,US,Consumer Discretionary (XLY),109.68,yahoo:XLY
+2026-03-25,NYSE Arca,US,Consumer Discretionary (XLY),110.73,yahoo:XLY
+2026-03-26,NYSE Arca,US,Consumer Discretionary (XLY),108.83,yahoo:XLY
+2026-03-27,NYSE Arca,US,Consumer Discretionary (XLY),105.68,yahoo:XLY
+2026-03-30,NYSE Arca,US,Consumer Discretionary (XLY),105.66,yahoo:XLY
+2026-03-31,NYSE Arca,US,Consumer Discretionary (XLY),108.98,yahoo:XLY
+2026-04-01,NYSE Arca,US,Consumer Discretionary (XLY),109.80,yahoo:XLY
+2026-04-02,NYSE Arca,US,Consumer Discretionary (XLY),108.15,yahoo:XLY
+2026-04-06,NYSE Arca,US,Consumer Discretionary (XLY),109.04,yahoo:XLY
+2026-04-07,NYSE Arca,US,Consumer Discretionary (XLY),107.77,yahoo:XLY
+2026-04-08,NYSE Arca,US,Consumer Discretionary (XLY),110.82,yahoo:XLY
+2026-04-09,NYSE Arca,US,Consumer Discretionary (XLY),112.74,yahoo:XLY
+2026-04-10,NYSE Arca,US,Consumer Discretionary (XLY),112.89,yahoo:XLY
+2026-04-13,NYSE Arca,US,Consumer Discretionary (XLY),113.92,yahoo:XLY
+2026-04-14,NYSE Arca,US,Consumer Discretionary (XLY),116.44,yahoo:XLY
+2026-04-15,NYSE Arca,US,Consumer Discretionary (XLY),118.18,yahoo:XLY
+2026-04-16,NYSE Arca,US,Consumer Discretionary (XLY),117.63,yahoo:XLY
+2026-04-17,NYSE Arca,US,Consumer Discretionary (XLY),120.41,yahoo:XLY
+2026-04-20,NYSE Arca,US,Consumer Discretionary (XLY),119.87,yahoo:XLY
+2026-04-21,NYSE Arca,US,Consumer Discretionary (XLY),118.97,yahoo:XLY
+2026-04-22,NYSE Arca,US,Consumer Discretionary (XLY),118.93,yahoo:XLY
+2026-04-23,NYSE Arca,US,Consumer Discretionary (XLY),117.74,yahoo:XLY
+2026-04-24,NYSE Arca,US,Consumer Discretionary (XLY),118.69,yahoo:XLY
+2026-04-27,NYSE Arca,US,Consumer Discretionary (XLY),117.84,yahoo:XLY
+2026-04-28,NYSE Arca,US,Consumer Discretionary (XLY),117.01,yahoo:XLY
+2026-04-29,NYSE Arca,US,Consumer Discretionary (XLY),116.84,yahoo:XLY
+2026-04-30,NYSE Arca,US,Consumer Discretionary (XLY),118.35,yahoo:XLY
+2026-05-01,NYSE Arca,US,Consumer Discretionary (XLY),118.63,yahoo:XLY
+2026-05-04,NYSE Arca,US,Consumer Discretionary (XLY),117.72,yahoo:XLY
+2026-05-05,NYSE Arca,US,Consumer Discretionary (XLY),118.07,yahoo:XLY
+2026-05-06,NYSE Arca,US,Consumer Discretionary (XLY),119.87,yahoo:XLY
+2026-05-07,NYSE Arca,US,Consumer Discretionary (XLY),119.88,yahoo:XLY
+2026-05-08,NYSE Arca,US,Consumer Discretionary (XLY),120.20,yahoo:XLY
+2026-05-11,NYSE Arca,US,Consumer Discretionary (XLY),119.37,yahoo:XLY
+2026-05-12,NYSE Arca,US,Consumer Discretionary (XLY),118.29,yahoo:XLY
+2026-05-13,NYSE Arca,US,Consumer Discretionary (XLY),118.72,yahoo:XLY
+2026-05-14,NYSE Arca,US,Consumer Discretionary (XLY),118.67,yahoo:XLY
+2026-05-15,NYSE Arca,US,Consumer Discretionary (XLY),116.53,yahoo:XLY
+2026-05-18,NYSE Arca,US,Consumer Discretionary (XLY),116.32,yahoo:XLY
+2026-05-19,NYSE Arca,US,Consumer Discretionary (XLY),115.03,yahoo:XLY
+2026-05-20,NYSE Arca,US,Consumer Discretionary (XLY),117.94,yahoo:XLY
+2026-05-21,NYSE Arca,US,Consumer Discretionary (XLY),118.70,yahoo:XLY
+2026-05-22,NYSE Arca,US,Consumer Discretionary (XLY),119.18,yahoo:XLY
+2026-05-26,NYSE Arca,US,Consumer Discretionary (XLY),119.45,yahoo:XLY
+2026-05-27,NYSE Arca,US,Consumer Discretionary (XLY),121.55,yahoo:XLY
+2026-05-28,NYSE Arca,US,Consumer Discretionary (XLY),122.06,yahoo:XLY
+2026-05-29,NYSE Arca,US,Consumer Discretionary (XLY),120.87,yahoo:XLY
+2026-06-01,NYSE Arca,US,Consumer Discretionary (XLY),118.19,yahoo:XLY
+2026-06-02,NYSE Arca,US,Consumer Discretionary (XLY),117.59,yahoo:XLY
+2026-06-03,NYSE Arca,US,Consumer Discretionary (XLY),116.73,yahoo:XLY
+2026-06-04,NYSE Arca,US,Consumer Discretionary (XLY),117.26,yahoo:XLY
+2026-06-05,NYSE Arca,US,Consumer Discretionary (XLY),114.86,yahoo:XLY
+2026-06-08,NYSE Arca,US,Consumer Discretionary (XLY),115.39,yahoo:XLY
+2026-06-09,NYSE Arca,US,Consumer Discretionary (XLY),115.87,yahoo:XLY
+2026-06-10,NYSE Arca,US,Consumer Discretionary (XLY),113.49,yahoo:XLY
+2026-06-11,NYSE Arca,US,Consumer Discretionary (XLY),116.30,yahoo:XLY
+2026-06-12,NYSE Arca,US,Consumer Discretionary (XLY),116.60,yahoo:XLY
+2026-06-15,NYSE Arca,US,Consumer Discretionary (XLY),118.57,yahoo:XLY
+2026-06-16,NYSE Arca,US,Consumer Discretionary (XLY),118.46,yahoo:XLY
+2026-06-17,NYSE Arca,US,Consumer Discretionary (XLY),115.49,yahoo:XLY
+2026-06-18,NYSE Arca,US,Consumer Discretionary (XLY),117.16,yahoo:XLY
+2026-06-22,NYSE Arca,US,Consumer Discretionary (XLY),114.94,yahoo:XLY
+2026-06-23,NYSE Arca,US,Consumer Discretionary (XLY),113.76,yahoo:XLY
+2026-06-24,NYSE Arca,US,Consumer Discretionary (XLY),115.07,yahoo:XLY
+2026-06-25,NYSE Arca,US,Consumer Discretionary (XLY),113.35,yahoo:XLY
+2026-06-26,NYSE Arca,US,Consumer Discretionary (XLY),114.37,yahoo:XLY
+2026-06-29,NYSE Arca,US,Consumer Discretionary (XLY),117.12,yahoo:XLY
+2026-06-30,NYSE Arca,US,Consumer Discretionary (XLY),117.28,yahoo:XLY
+2026-07-01,NYSE Arca,US,Consumer Discretionary (XLY),118.09,yahoo:XLY
+2026-07-02,NYSE Arca,US,Consumer Discretionary (XLY),117.12,yahoo:XLY
+2026-07-06,NYSE Arca,US,Consumer Discretionary (XLY),118.01,yahoo:XLY
+2026-07-07,NYSE Arca,US,Consumer Discretionary (XLY),117.39,yahoo:XLY
+2026-07-08,NYSE Arca,US,Consumer Discretionary (XLY),115.30,yahoo:XLY
+2026-07-09,NYSE Arca,US,Consumer Discretionary (XLY),116.85,yahoo:XLY
+2026-07-10,NYSE Arca,US,Consumer Discretionary (XLY),117.24,yahoo:XLY
+2026-07-13,NYSE Arca,US,Consumer Discretionary (XLY),116.04,yahoo:XLY
+2026-07-14,NYSE Arca,US,Consumer Discretionary (XLY),115.90,yahoo:XLY
+2026-07-15,NYSE Arca,US,Consumer Discretionary (XLY),117.00,yahoo:XLY
+2026-07-16,NYSE Arca,US,Consumer Discretionary (XLY),117.34,yahoo:XLY
+2026-07-17,NYSE Arca,US,Consumer Discretionary (XLY),115.44,yahoo:XLY
+2026-07-20,NYSE Arca,US,Consumer Discretionary (XLY),114.61,yahoo:XLY
+2026-07-21,NYSE Arca,US,Consumer Discretionary (XLY),114.87,yahoo:XLY
+2026-07-22,NYSE Arca,US,Consumer Discretionary (XLY),114.02,yahoo:XLY
+2026-07-23,NYSE Arca,US,Consumer Discretionary (XLY),108.76,yahoo:XLY
+2026-07-24,NYSE Arca,US,Consumer Discretionary (XLY),109.41,yahoo:XLY
+2026-07-27,NYSE Arca,US,Consumer Discretionary (XLY),110.84,yahoo:XLY
+2026-07-28,NYSE Arca,US,Consumer Discretionary (XLY),112.48,yahoo:XLY
+2026-07-29,NYSE Arca,US,Consumer Discretionary (XLY),111.61,yahoo:XLY
+2026-07-30,NYSE Arca,US,Consumer Discretionary (XLY),112.39,yahoo:XLY
+2026-07-31,NYSE Arca,US,Consumer Discretionary (XLY),116.09,yahoo:XLY
+2026-08-03,NYSE Arca,US,Consumer Discretionary (XLY),118.21,yahoo:XLY
+2026-08-04,NYSE Arca,US,Consumer Discretionary (XLY),118.29,yahoo:XLY
+2026-08-05,NYSE Arca,US,Consumer Discretionary (XLY),118.64,yahoo:XLY
+2026-08-06,NYSE Arca,US,Consumer Discretionary (XLY),118.10,yahoo:XLY
+2026-08-07,NYSE Arca,US,Consumer Discretionary (XLY),119.86,yahoo:XLY
+2026-08-10,NYSE Arca,US,Consumer Discretionary (XLY),119.67,yahoo:XLY
+2026-08-11,NYSE Arca,US,Consumer Discretionary (XLY),119.24,yahoo:XLY
+2026-08-12,NYSE Arca,US,Consumer Discretionary (XLY),117.89,yahoo:XLY
+2026-08-13,NYSE Arca,US,Consumer Discretionary (XLY),118.45,yahoo:XLY
+2026-08-14,NYSE Arca,US,Consumer Discretionary (XLY),118.20,yahoo:XLY
+2026-08-17,NYSE Arca,US,Consumer Discretionary (XLY),116.75,yahoo:XLY
+2026-08-18,NYSE Arca,US,Consumer Discretionary (XLY),116.36,yahoo:XLY
+2026-08-19,NYSE Arca,US,Consumer Discretionary (XLY),118.59,yahoo:XLY
+2026-08-20,NYSE Arca,US,Consumer Discretionary (XLY),116.68,yahoo:XLY
+2026-08-21,NYSE Arca,US,Consumer Discretionary (XLY),118.02,yahoo:XLY
+2026-08-24,NYSE Arca,US,Consumer Discretionary (XLY),118.30,yahoo:XLY
+2026-08-25,NYSE Arca,US,Consumer Discretionary (XLY),117.95,yahoo:XLY
+2026-08-26,NYSE Arca,US,Consumer Discretionary (XLY),117.16,yahoo:XLY
+2026-08-27,NYSE Arca,US,Consumer Discretionary (XLY),115.88,yahoo:XLY
+2026-08-28,NYSE Arca,US,Consumer Discretionary (XLY),117.21,yahoo:XLY
+2026-08-31,NYSE Arca,US,Consumer Discretionary (XLY),116.59,yahoo:XLY
+2026-09-01,NYSE Arca,US,Consumer Discretionary (XLY),114.59,yahoo:XLY
+2026-09-02,NYSE Arca,US,Consumer Discretionary (XLY),114.86,yahoo:XLY
+2026-09-03,NYSE Arca,US,Consumer Discretionary (XLY),116.46,yahoo:XLY
+2026-09-04,NYSE Arca,US,Consumer Discretionary (XLY),114.91,yahoo:XLY
+2026-09-08,NYSE Arca,US,Consumer Discretionary (XLY),113.99,yahoo:XLY
+2026-09-09,NYSE Arca,US,Consumer Discretionary (XLY),112.46,yahoo:XLY
+2026-09-10,NYSE Arca,US,Consumer Discretionary (XLY),111.96,yahoo:XLY
+2026-09-11,NYSE Arca,US,Consumer Discretionary (XLY),112.96,yahoo:XLY
+2026-09-14,NYSE Arca,US,Consumer Discretionary (XLY),112.85,yahoo:XLY
+2026-09-15,NYSE Arca,US,Consumer Discretionary (XLY),110.88,yahoo:XLY
+2026-09-16,NYSE Arca,US,Consumer Discretionary (XLY),110.18,yahoo:XLY
+2026-09-17,NYSE Arca,US,Consumer Discretionary (XLY),111.39,yahoo:XLY
+2026-09-18,NYSE Arca,US,Consumer Discretionary (XLY),111.03,yahoo:XLY
+2026-09-21,NYSE Arca,US,Consumer Discretionary (XLY),112.23,yahoo:XLY
+2026-09-22,NYSE Arca,US,Consumer Discretionary (XLY),112.33,yahoo:XLY
+2026-09-23,NYSE Arca,US,Consumer Discretionary (XLY),110.65,yahoo:XLY
+2026-09-24,NYSE Arca,US,Consumer Discretionary (XLY),110.32,yahoo:XLY
+2026-09-25,NYSE Arca,US,Consumer Discretionary (XLY),110.56,yahoo:XLY
+2026-09-28,NYSE Arca,US,Consumer Discretionary (XLY),109.00,yahoo:XLY
+2026-09-29,NYSE Arca,US,Consumer Discretionary (XLY),109.15,yahoo:XLY
+2026-09-30,NYSE Arca,US,Consumer Discretionary (XLY),108.84,yahoo:XLY
+2026-10-01,NYSE Arca,US,Consumer Discretionary (XLY),108.81,yahoo:XLY
+2026-10-02,NYSE Arca,US,Consumer Discretionary (XLY),110.04,yahoo:XLY
+2026-10-05,NYSE Arca,US,Consumer Discretionary (XLY),110.42,yahoo:XLY
+2026-10-06,NYSE Arca,US,Consumer Discretionary (XLY),111.72,yahoo:XLY
+2026-10-07,NYSE Arca,US,Consumer Discretionary (XLY),111.36,yahoo:XLY
+2026-10-08,NYSE Arca,US,Consumer Discretionary (XLY),111.71,yahoo:XLY
+2026-10-09,NYSE Arca,US,Consumer Discretionary (XLY),112.85,yahoo:XLY
+2026-10-12,NYSE Arca,US,Consumer Discretionary (XLY),112.27,yahoo:XLY
+2026-10-13,NYSE Arca,US,Consumer Discretionary (XLY),112.36,yahoo:XLY
+2026-10-14,NYSE Arca,US,Consumer Discretionary (XLY),111.50,yahoo:XLY
+2026-10-15,NYSE Arca,US,Consumer Discretionary (XLY),113.41,yahoo:XLY
+2026-10-16,NYSE Arca,US,Consumer Discretionary (XLY),112.46,yahoo:XLY
+2026-10-19,NYSE Arca,US,Consumer Discretionary (XLY),114.46,yahoo:XLY
+2026-10-20,NYSE Arca,US,Consumer Discretionary (XLY),115.50,yahoo:XLY
+2026-10-21,NYSE Arca,US,Consumer Discretionary (XLY),115.53,yahoo:XLY
+2026-10-22,NYSE Arca,US,Consumer Discretionary (XLY),115.01,yahoo:XLY
+2026-10-23,NYSE Arca,US,Consumer Discretionary (XLY),113.10,yahoo:XLY
+2026-10-26,NYSE Arca,US,Consumer Discretionary (XLY),114.26,yahoo:XLY
+2026-10-27,NYSE Arca,US,Consumer Discretionary (XLY),115.45,yahoo:XLY
+2026-10-28,NYSE Arca,US,Consumer Discretionary (XLY),115.33,yahoo:XLY
+2026-10-29,NYSE Arca,US,Consumer Discretionary (XLY),116.20,yahoo:XLY
+2026-10-30,NYSE Arca,US,Consumer Discretionary (XLY),115.38,yahoo:XLY
+2026-11-02,NYSE Arca,US,Consumer Discretionary (XLY),118.16,yahoo:XLY
+2026-11-03,NYSE Arca,US,Consumer Discretionary (XLY),117.33,yahoo:XLY
+2026-11-04,NYSE Arca,US,Consumer Discretionary (XLY),122.33,yahoo:XLY
+2026-11-05,NYSE Arca,US,Consumer Discretionary (XLY),117.64,yahoo:XLY
+2026-11-06,NYSE Arca,US,Consumer Discretionary (XLY),117.58,yahoo:XLY
+2026-11-09,NYSE Arca,US,Consumer Discretionary (XLY),121.01,yahoo:XLY
+2026-11-10,NYSE Arca,US,Consumer Discretionary (XLY),121.05,yahoo:XLY
+2026-11-11,NYSE Arca,US,Consumer Discretionary (XLY),120.99,yahoo:XLY
+2026-11-12,NYSE Arca,US,Consumer Discretionary (XLY),120.46,yahoo:XLY
+2026-11-13,NYSE Arca,US,Consumer Discretionary (XLY),119.98,yahoo:XLY
+2026-11-16,NYSE Arca,US,Consumer Discretionary (XLY),118.15,yahoo:XLY
+2026-11-17,NYSE Arca,US,Consumer Discretionary (XLY),117.10,yahoo:XLY
+2026-11-18,NYSE Arca,US,Consumer Discretionary (XLY),119.20,yahoo:XLY
+2026-11-19,NYSE Arca,US,Consumer Discretionary (XLY),115.88,yahoo:XLY
+2026-11-20,NYSE Arca,US,Consumer Discretionary (XLY),112.46,yahoo:XLY
+2026-11-23,NYSE Arca,US,Consumer Discretionary (XLY),116.93,yahoo:XLY
+2026-11-24,NYSE Arca,US,Consumer Discretionary (XLY),117.72,yahoo:XLY
+2026-11-25,NYSE Arca,US,Consumer Discretionary (XLY),117.49,yahoo:XLY
+2026-11-27,NYSE Arca,US,Consumer Discretionary (XLY),119.97,yahoo:XLY
+2026-11-30,NYSE Arca,US,Consumer Discretionary (XLY),120.29,yahoo:XLY
+2026-12-01,NYSE Arca,US,Consumer Discretionary (XLY),121.41,yahoo:XLY
+2026-12-02,NYSE Arca,US,Consumer Discretionary (XLY),121.36,yahoo:XLY
+2026-12-03,NYSE Arca,US,Consumer Discretionary (XLY),120.77,yahoo:XLY
+2026-12-04,NYSE Arca,US,Consumer Discretionary (XLY),119.95,yahoo:XLY
+2026-12-07,NYSE Arca,US,Consumer Discretionary (XLY),117.33,yahoo:XLY
+2026-12-08,NYSE Arca,US,Consumer Discretionary (XLY),117.19,yahoo:XLY
+2026-12-09,NYSE Arca,US,Consumer Discretionary (XLY),116.71,yahoo:XLY
+2026-12-10,NYSE Arca,US,Consumer Discretionary (XLY),114.36,yahoo:XLY
+2026-12-11,NYSE Arca,US,Consumer Discretionary (XLY),115.27,yahoo:XLY
+2025-12-31,NYSE Arca,US,Consumer Staples (XLP),77.68,yahoo:XLP
+2026-01-02,NYSE Arca,US,Consumer Staples (XLP),77.69,yahoo:XLP
+2026-01-05,NYSE Arca,US,Consumer Staples (XLP),77.35,yahoo:XLP
+2026-01-06,NYSE Arca,US,Consumer Staples (XLP),77.47,yahoo:XLP
+2026-01-07,NYSE Arca,US,Consumer Staples (XLP),76.62,yahoo:XLP
+2026-01-08,NYSE Arca,US,Consumer Staples (XLP),78.44,yahoo:XLP
+2026-01-09,NYSE Arca,US,Consumer Staples (XLP),79.25,yahoo:XLP
+2026-01-12,NYSE Arca,US,Consumer Staples (XLP),80.18,yahoo:XLP
+2026-01-13,NYSE Arca,US,Consumer Staples (XLP),81.11,yahoo:XLP
+2026-01-14,NYSE Arca,US,Consumer Staples (XLP),82.23,yahoo:XLP
+2026-01-15,NYSE Arca,US,Consumer Staples (XLP),82.37,yahoo:XLP
+2026-01-16,NYSE Arca,US,Consumer Staples (XLP),82.11,yahoo:XLP
+2026-01-20,NYSE Arca,US,Consumer Staples (XLP),82.36,yahoo:XLP
+2026-01-21,NYSE Arca,US,Consumer Staples (XLP),82.44,yahoo:XLP
+2026-01-22,NYSE Arca,US,Consumer Staples (XLP),82.27,yahoo:XLP
+2026-01-23,NYSE Arca,US,Consumer Staples (XLP),82.91,yahoo:XLP
+2026-01-26,NYSE Arca,US,Consumer Staples (XLP),82.78,yahoo:XLP
+2026-01-27,NYSE Arca,US,Consumer Staples (XLP),83.16,yahoo:XLP
+2026-01-28,NYSE Arca,US,Consumer Staples (XLP),82.32,yahoo:XLP
+2026-01-29,NYSE Arca,US,Consumer Staples (XLP),82.13,yahoo:XLP
+2026-01-30,NYSE Arca,US,Consumer Staples (XLP),83.51,yahoo:XLP
+2026-02-02,NYSE Arca,US,Consumer Staples (XLP),84.50,yahoo:XLP
+2026-02-03,NYSE Arca,US,Consumer Staples (XLP),85.87,yahoo:XLP
+2026-02-04,NYSE Arca,US,Consumer Staples (XLP),86.99,yahoo:XLP
+2026-02-05,NYSE Arca,US,Consumer Staples (XLP),86.92,yahoo:XLP
+2026-02-06,NYSE Arca,US,Consumer Staples (XLP),87.94,yahoo:XLP
+2026-02-09,NYSE Arca,US,Consumer Staples (XLP),87.43,yahoo:XLP
+2026-02-10,NYSE Arca,US,Consumer Staples (XLP),87.15,yahoo:XLP
+2026-02-11,NYSE Arca,US,Consumer Staples (XLP),88.40,yahoo:XLP
+2026-02-12,NYSE Arca,US,Consumer Staples (XLP),89.21,yahoo:XLP
+2026-02-13,NYSE Arca,US,Consumer Staples (XLP),89.51,yahoo:XLP
+2026-02-17,NYSE Arca,US,Consumer Staples (XLP),88.20,yahoo:XLP
+2026-02-18,NYSE Arca,US,Consumer Staples (XLP),88.04,yahoo:XLP
+2026-02-19,NYSE Arca,US,Consumer Staples (XLP),87.67,yahoo:XLP
+2026-02-20,NYSE Arca,US,Consumer Staples (XLP),87.89,yahoo:XLP
+2026-02-23,NYSE Arca,US,Consumer Staples (XLP),88.97,yahoo:XLP
+2026-02-24,NYSE Arca,US,Consumer Staples (XLP),89.74,yahoo:XLP
+2026-02-25,NYSE Arca,US,Consumer Staples (XLP),89.01,yahoo:XLP
+2026-02-26,NYSE Arca,US,Consumer Staples (XLP),88.86,yahoo:XLP
+2026-02-27,NYSE Arca,US,Consumer Staples (XLP),90.01,yahoo:XLP
+2026-03-02,NYSE Arca,US,Consumer Staples (XLP),88.71,yahoo:XLP
+2026-03-03,NYSE Arca,US,Consumer Staples (XLP),87.74,yahoo:XLP
+2026-03-04,NYSE Arca,US,Consumer Staples (XLP),87.16,yahoo:XLP
+2026-03-05,NYSE Arca,US,Consumer Staples (XLP),85.41,yahoo:XLP
+2026-03-06,NYSE Arca,US,Consumer Staples (XLP),85.78,yahoo:XLP
+2026-03-09,NYSE Arca,US,Consumer Staples (XLP),85.97,yahoo:XLP
+2026-03-10,NYSE Arca,US,Consumer Staples (XLP),85.72,yahoo:XLP
+2026-03-11,NYSE Arca,US,Consumer Staples (XLP),84.59,yahoo:XLP
+2026-03-12,NYSE Arca,US,Consumer Staples (XLP),84.25,yahoo:XLP
+2026-03-13,NYSE Arca,US,Consumer Staples (XLP),84.74,yahoo:XLP
+2026-03-16,NYSE Arca,US,Consumer Staples (XLP),84.98,yahoo:XLP
+2026-03-17,NYSE Arca,US,Consumer Staples (XLP),84.70,yahoo:XLP
+2026-03-18,NYSE Arca,US,Consumer Staples (XLP),82.64,yahoo:XLP
+2026-03-19,NYSE Arca,US,Consumer Staples (XLP),81.97,yahoo:XLP
+2026-03-20,NYSE Arca,US,Consumer Staples (XLP),81.29,yahoo:XLP
+2026-03-23,NYSE Arca,US,Consumer Staples (XLP),81.18,yahoo:XLP
+2026-03-24,NYSE Arca,US,Consumer Staples (XLP),81.11,yahoo:XLP
+2026-03-25,NYSE Arca,US,Consumer Staples (XLP),81.51,yahoo:XLP
+2026-03-26,NYSE Arca,US,Consumer Staples (XLP),81.14,yahoo:XLP
+2026-03-27,NYSE Arca,US,Consumer Staples (XLP),81.78,yahoo:XLP
+2026-03-30,NYSE Arca,US,Consumer Staples (XLP),81.88,yahoo:XLP
+2026-03-31,NYSE Arca,US,Consumer Staples (XLP),81.98,yahoo:XLP
+2026-04-01,NYSE Arca,US,Consumer Staples (XLP),81.46,yahoo:XLP
+2026-04-02,NYSE Arca,US,Consumer Staples (XLP),81.89,yahoo:XLP
+2026-04-06,NYSE Arca,US,Consumer Staples (XLP),82.66,yahoo:XLP
+2026-04-07,NYSE Arca,US,Consumer Staples (XLP),81.26,yahoo:XLP
+2026-04-08,NYSE Arca,US,Consumer Staples (XLP),82.78,yahoo:XLP
+2026-04-09,NYSE Arca,US,Consumer Staples (XLP),83.45,yahoo:XLP
+2026-04-10,NYSE Arca,US,Consumer Staples (XLP),82.37,yahoo:XLP
+2026-04-13,NYSE Arca,US,Consumer Staples (XLP),81.55,yahoo:XLP
+2026-04-14,NYSE Arca,US,Consumer Staples (XLP),81.47,yahoo:XLP
+2026-04-15,NYSE Arca,US,Consumer Staples (XLP),81.06,yahoo:XLP
+2026-04-16,NYSE Arca,US,Consumer Staples (XLP),81.43,yahoo:XLP
+2026-04-17,NYSE Arca,US,Consumer Staples (XLP),82.46,yahoo:XLP
+2026-04-20,NYSE Arca,US,Consumer Staples (XLP),82.39,yahoo:XLP
+2026-04-21,NYSE Arca,US,Consumer Staples (XLP),81.84,yahoo:XLP
+2026-04-22,NYSE Arca,US,Consumer Staples (XLP),82.11,yahoo:XLP
+2026-04-23,NYSE Arca,US,Consumer Staples (XLP),83.48,yahoo:XLP
+2026-04-24,NYSE Arca,US,Consumer Staples (XLP),83.23,yahoo:XLP
+2026-04-27,NYSE Arca,US,Consumer Staples (XLP),82.34,yahoo:XLP
+2026-04-28,NYSE Arca,US,Consumer Staples (XLP),83.08,yahoo:XLP
+2026-04-29,NYSE Arca,US,Consumer Staples (XLP),82.92,yahoo:XLP
+2026-04-30,NYSE Arca,US,Consumer Staples (XLP),84.31,yahoo:XLP
+2026-05-01,NYSE Arca,US,Consumer Staples (XLP),84.17,yahoo:XLP
+2026-05-04,NYSE Arca,US,Consumer Staples (XLP),83.54,yahoo:XLP
+2026-05-05,NYSE Arca,US,Consumer Staples (XLP),84.06,yahoo:XLP
+2026-05-06,NYSE Arca,US,Consumer Staples (XLP),84.24,yahoo:XLP
+2026-05-07,NYSE Arca,US,Consumer Staples (XLP),83.98,yahoo:XLP
+2026-05-08,NYSE Arca,US,Consumer Staples (XLP),84.18,yahoo:XLP
+2026-05-11,NYSE Arca,US,Consumer Staples (XLP),83.37,yahoo:XLP
+2026-05-12,NYSE Arca,US,Consumer Staples (XLP),84.44,yahoo:XLP
+2026-05-13,NYSE Arca,US,Consumer Staples (XLP),84.72,yahoo:XLP
+2026-05-14,NYSE Arca,US,Consumer Staples (XLP),84.98,yahoo:XLP
+2026-05-15,NYSE Arca,US,Consumer Staples (XLP),84.64,yahoo:XLP
+2026-05-18,NYSE Arca,US,Consumer Staples (XLP),85.90,yahoo:XLP
+2026-05-19,NYSE Arca,US,Consumer Staples (XLP),86.09,yahoo:XLP
+2026-05-20,NYSE Arca,US,Consumer Staples (XLP),85.52,yahoo:XLP
+2026-05-21,NYSE Arca,US,Consumer Staples (XLP),84.66,yahoo:XLP
+2026-05-22,NYSE Arca,US,Consumer Staples (XLP),84.80,yahoo:XLP
+2026-05-26,NYSE Arca,US,Consumer Staples (XLP),83.63,yahoo:XLP
+2026-05-27,NYSE Arca,US,Consumer Staples (XLP),84.58,yahoo:XLP
+2026-05-28,NYSE Arca,US,Consumer Staples (XLP),84.43,yahoo:XLP
+2026-05-29,NYSE Arca,US,Consumer Staples (XLP),82.91,yahoo:XLP
+2026-06-01,NYSE Arca,US,Consumer Staples (XLP),82.03,yahoo:XLP
+2026-06-02,NYSE Arca,US,Consumer Staples (XLP),81.83,yahoo:XLP
+2026-06-03,NYSE Arca,US,Consumer Staples (XLP),82.16,yahoo:XLP
+2026-06-04,NYSE Arca,US,Consumer Staples (XLP),82.04,yahoo:XLP
+2026-06-05,NYSE Arca,US,Consumer Staples (XLP),83.44,yahoo:XLP
+2026-06-08,NYSE Arca,US,Consumer Staples (XLP),83.07,yahoo:XLP
+2026-06-09,NYSE Arca,US,Consumer Staples (XLP),84.10,yahoo:XLP
+2026-06-10,NYSE Arca,US,Consumer Staples (XLP),85.49,yahoo:XLP
+2026-06-11,NYSE Arca,US,Consumer Staples (XLP),85.27,yahoo:XLP
+2026-06-12,NYSE Arca,US,Consumer Staples (XLP),85.82,yahoo:XLP
+2026-06-15,NYSE Arca,US,Consumer Staples (XLP),85.48,yahoo:XLP
+2026-06-16,NYSE Arca,US,Consumer Staples (XLP),85.59,yahoo:XLP
+2026-06-17,NYSE Arca,US,Consumer Staples (XLP),83.68,yahoo:XLP
+2026-06-18,NYSE Arca,US,Consumer Staples (XLP),83.30,yahoo:XLP
+2026-06-22,NYSE Arca,US,Consumer Staples (XLP),82.18,yahoo:XLP
+2026-06-23,NYSE Arca,US,Consumer Staples (XLP),83.72,yahoo:XLP
+2026-06-24,NYSE Arca,US,Consumer Staples (XLP),84.44,yahoo:XLP
+2026-06-25,NYSE Arca,US,Consumer Staples (XLP),83.94,yahoo:XLP
+2026-06-26,NYSE Arca,US,Consumer Staples (XLP),84.71,yahoo:XLP
+2026-06-29,NYSE Arca,US,Consumer Staples (XLP),84.37,yahoo:XLP
+2026-06-30,NYSE Arca,US,Consumer Staples (XLP),83.07,yahoo:XLP
+2026-07-01,NYSE Arca,US,Consumer Staples (XLP),83.30,yahoo:XLP
+2026-07-02,NYSE Arca,US,Consumer Staples (XLP),84.99,yahoo:XLP
+2026-07-06,NYSE Arca,US,Consumer Staples (XLP),84.10,yahoo:XLP
+2026-07-07,NYSE Arca,US,Consumer Staples (XLP),84.86,yahoo:XLP
+2026-07-08,NYSE Arca,US,Consumer Staples (XLP),84.39,yahoo:XLP
+2026-07-09,NYSE Arca,US,Consumer Staples (XLP),83.20,yahoo:XLP
+2026-07-10,NYSE Arca,US,Consumer Staples (XLP),84.12,yahoo:XLP
+2026-07-13,NYSE Arca,US,Consumer Staples (XLP),84.59,yahoo:XLP
+2026-07-14,NYSE Arca,US,Consumer Staples (XLP),83.42,yahoo:XLP
+2026-07-15,NYSE Arca,US,Consumer Staples (XLP),83.47,yahoo:XLP
+2026-07-16,NYSE Arca,US,Consumer Staples (XLP),85.81,yahoo:XLP
+2026-07-17,NYSE Arca,US,Consumer Staples (XLP),85.19,yahoo:XLP
+2026-07-20,NYSE Arca,US,Consumer Staples (XLP),84.86,yahoo:XLP
+2026-07-21,NYSE Arca,US,Consumer Staples (XLP),84.06,yahoo:XLP
+2026-07-22,NYSE Arca,US,Consumer Staples (XLP),84.38,yahoo:XLP
+2026-07-23,NYSE Arca,US,Consumer Staples (XLP),83.21,yahoo:XLP
+2026-07-24,NYSE Arca,US,Consumer Staples (XLP),84.13,yahoo:XLP
+2026-07-27,NYSE Arca,US,Consumer Staples (XLP),85.36,yahoo:XLP
+2026-07-28,NYSE Arca,US,Consumer Staples (XLP),87.06,yahoo:XLP
+2026-07-29,NYSE Arca,US,Consumer Staples (XLP),87.36,yahoo:XLP
+2026-07-30,NYSE Arca,US,Consumer Staples (XLP),85.47,yahoo:XLP
+2026-07-31,NYSE Arca,US,Consumer Staples (XLP),85.05,yahoo:XLP
+2026-08-03,NYSE Arca,US,Consumer Staples (XLP),84.86,yahoo:XLP
+2026-08-04,NYSE Arca,US,Consumer Staples (XLP),85.37,yahoo:XLP
+2026-08-05,NYSE Arca,US,Consumer Staples (XLP),85.33,yahoo:XLP
+2026-08-06,NYSE Arca,US,Consumer Staples (XLP),85.11,yahoo:XLP
+2026-08-07,NYSE Arca,US,Consumer Staples (XLP),85.12,yahoo:XLP
+2026-08-10,NYSE Arca,US,Consumer Staples (XLP),84.95,yahoo:XLP
+2026-08-11,NYSE Arca,US,Consumer Staples (XLP),84.69,yahoo:XLP
+2026-08-12,NYSE Arca,US,Consumer Staples (XLP),85.08,yahoo:XLP
+2026-08-13,NYSE Arca,US,Consumer Staples (XLP),86.00,yahoo:XLP
+2026-08-14,NYSE Arca,US,Consumer Staples (XLP),86.09,yahoo:XLP
+2026-08-17,NYSE Arca,US,Consumer Staples (XLP),84.68,yahoo:XLP
+2026-08-18,NYSE Arca,US,Consumer Staples (XLP),85.58,yahoo:XLP
+2026-08-19,NYSE Arca,US,Consumer Staples (XLP),86.54,yahoo:XLP
+2026-08-20,NYSE Arca,US,Consumer Staples (XLP),85.32,yahoo:XLP
+2026-08-21,NYSE Arca,US,Consumer Staples (XLP),85.99,yahoo:XLP
+2026-08-24,NYSE Arca,US,Consumer Staples (XLP),87.45,yahoo:XLP
+2026-08-25,NYSE Arca,US,Consumer Staples (XLP),86.52,yahoo:XLP
+2026-08-26,NYSE Arca,US,Consumer Staples (XLP),86.27,yahoo:XLP
+2026-08-27,NYSE Arca,US,Consumer Staples (XLP),85.08,yahoo:XLP
+2026-08-28,NYSE Arca,US,Consumer Staples (XLP),85.45,yahoo:XLP
+2026-08-31,NYSE Arca,US,Consumer Staples (XLP),84.98,yahoo:XLP
+2026-09-01,NYSE Arca,US,Consumer Staples (XLP),85.25,yahoo:XLP
+2026-09-02,NYSE Arca,US,Consumer Staples (XLP),85.53,yahoo:XLP
+2026-09-03,NYSE Arca,US,Consumer Staples (XLP),85.26,yahoo:XLP
+2026-09-04,NYSE Arca,US,Consumer Staples (XLP),84.58,yahoo:XLP
+2026-09-08,NYSE Arca,US,Consumer Staples (XLP),84.02,yahoo:XLP
+2026-09-09,NYSE Arca,US,Consumer Staples (XLP),83.05,yahoo:XLP
+2026-09-10,NYSE Arca,US,Consumer Staples (XLP),83.09,yahoo:XLP
+2026-09-11,NYSE Arca,US,Consumer Staples (XLP),83.38,yahoo:XLP
+2026-09-14,NYSE Arca,US,Consumer Staples (XLP),84.42,yahoo:XLP
+2026-09-15,NYSE Arca,US,Consumer Staples (XLP),83.73,yahoo:XLP
+2026-09-16,NYSE Arca,US,Consumer Staples (XLP),83.33,yahoo:XLP
+2026-09-17,NYSE Arca,US,Consumer Staples (XLP),83.49,yahoo:XLP
+2026-09-18,NYSE Arca,US,Consumer Staples (XLP),82.80,yahoo:XLP
+2026-09-21,NYSE Arca,US,Consumer Staples (XLP),81.92,yahoo:XLP
+2026-09-22,NYSE Arca,US,Consumer Staples (XLP),82.73,yahoo:XLP
+2026-09-23,NYSE Arca,US,Consumer Staples (XLP),82.43,yahoo:XLP
+2026-09-24,NYSE Arca,US,Consumer Staples (XLP),81.70,yahoo:XLP
+2026-09-25,NYSE Arca,US,Consumer Staples (XLP),82.06,yahoo:XLP
+2026-09-28,NYSE Arca,US,Consumer Staples (XLP),82.28,yahoo:XLP
+2026-09-29,NYSE Arca,US,Consumer Staples (XLP),81.85,yahoo:XLP
+2026-09-30,NYSE Arca,US,Consumer Staples (XLP),80.60,yahoo:XLP
+2026-10-01,NYSE Arca,US,Consumer Staples (XLP),80.33,yahoo:XLP
+2026-10-02,NYSE Arca,US,Consumer Staples (XLP),80.53,yahoo:XLP
+2026-10-05,NYSE Arca,US,Consumer Staples (XLP),81.04,yahoo:XLP
+2026-10-06,NYSE Arca,US,Consumer Staples (XLP),81.80,yahoo:XLP
+2026-10-07,NYSE Arca,US,Consumer Staples (XLP),81.70,yahoo:XLP
+2026-10-08,NYSE Arca,US,Consumer Staples (XLP),83.42,yahoo:XLP
+2026-10-09,NYSE Arca,US,Consumer Staples (XLP),83.43,yahoo:XLP
+2026-10-12,NYSE Arca,US,Consumer Staples (XLP),84.41,yahoo:XLP
+2026-10-13,NYSE Arca,US,Consumer Staples (XLP),84.19,yahoo:XLP
+2026-10-14,NYSE Arca,US,Consumer Staples (XLP),86.06,yahoo:XLP
+2026-10-15,NYSE Arca,US,Consumer Staples (XLP),86.68,yahoo:XLP
+2026-10-16,NYSE Arca,US,Consumer Staples (XLP),87.62,yahoo:XLP
+2026-10-19,NYSE Arca,US,Consumer Staples (XLP),87.21,yahoo:XLP
+2026-10-20,NYSE Arca,US,Consumer Staples (XLP),87.75,yahoo:XLP
+2026-10-21,NYSE Arca,US,Consumer Staples (XLP),87.11,yahoo:XLP
+2026-10-22,NYSE Arca,US,Consumer Staples (XLP),89.99,yahoo:XLP
+2026-10-23,NYSE Arca,US,Consumer Staples (XLP),88.26,yahoo:XLP
+2026-10-26,NYSE Arca,US,Consumer Staples (XLP),87.96,yahoo:XLP
+2026-10-27,NYSE Arca,US,Consumer Staples (XLP),87.15,yahoo:XLP
+2026-10-28,NYSE Arca,US,Consumer Staples (XLP),86.84,yahoo:XLP
+2026-10-29,NYSE Arca,US,Consumer Staples (XLP),88.18,yahoo:XLP
+2026-10-30,NYSE Arca,US,Consumer Staples (XLP),89.42,yahoo:XLP
+2026-11-02,NYSE Arca,US,Consumer Staples (XLP),90.83,yahoo:XLP
+2026-11-03,NYSE Arca,US,Consumer Staples (XLP),88.95,yahoo:XLP
+2026-11-04,NYSE Arca,US,Consumer Staples (XLP),91.94,yahoo:XLP
+2026-11-05,NYSE Arca,US,Consumer Staples (XLP),91.25,yahoo:XLP
+2026-11-06,NYSE Arca,US,Consumer Staples (XLP),90.08,yahoo:XLP
+2026-11-09,NYSE Arca,US,Consumer Staples (XLP),90.89,yahoo:XLP
+2026-11-10,NYSE Arca,US,Consumer Staples (XLP),91.03,yahoo:XLP
+2026-11-11,NYSE Arca,US,Consumer Staples (XLP),91.45,yahoo:XLP
+2026-11-12,NYSE Arca,US,Consumer Staples (XLP),91.06,yahoo:XLP
+2026-11-13,NYSE Arca,US,Consumer Staples (XLP),92.35,yahoo:XLP
+2026-11-16,NYSE Arca,US,Consumer Staples (XLP),92.60,yahoo:XLP
+2026-11-17,NYSE Arca,US,Consumer Staples (XLP),91.46,yahoo:XLP
+2026-11-18,NYSE Arca,US,Consumer Staples (XLP),91.18,yahoo:XLP
+2026-11-19,NYSE Arca,US,Consumer Staples (XLP),89.86,yahoo:XLP
+2026-11-20,NYSE Arca,US,Consumer Staples (XLP),90.46,yahoo:XLP
+2026-11-23,NYSE Arca,US,Consumer Staples (XLP),90.38,yahoo:XLP
+2026-11-24,NYSE Arca,US,Consumer Staples (XLP),91.88,yahoo:XLP
+2026-11-25,NYSE Arca,US,Consumer Staples (XLP),92.30,yahoo:XLP
+2026-11-27,NYSE Arca,US,Consumer Staples (XLP),92.68,yahoo:XLP
+2026-11-30,NYSE Arca,US,Consumer Staples (XLP),91.21,yahoo:XLP
+2026-12-01,NYSE Arca,US,Consumer Staples (XLP),90.52,yahoo:XLP
+2026-12-02,NYSE Arca,US,Consumer Staples (XLP),91.67,yahoo:XLP
+2026-12-03,NYSE Arca,US,Consumer Staples (XLP),91.70,yahoo:XLP
+2026-12-04,NYSE Arca,US,Consumer Staples (XLP),92.62,yahoo:XLP
+2026-12-07,NYSE Arca,US,Consumer Staples (XLP),92.45,yahoo:XLP
+2026-12-08,NYSE Arca,US,Consumer Staples (XLP),91.98,yahoo:XLP
+2026-12-09,NYSE Arca,US,Consumer Staples (XLP),91.39,yahoo:XLP
+2026-12-10,NYSE Arca,US,Consumer Staples (XLP),89.91,yahoo:XLP
+2026-12-11,NYSE Arca,US,Consumer Staples (XLP),89.28,yahoo:XLP
 2025-12-31,NYSE,US,Dow Jones Industrial Average,48063.29,FRED:DJIA
 2026-01-02,NYSE,US,Dow Jones Industrial Average,48382.39,FRED:DJIA
 2026-01-05,NYSE,US,Dow Jones Industrial Average,48977.18,FRED:DJIA
@@ -238,6 +955,1201 @@ Date,Exchange,Region,Index,Close,Source
 2026-12-09,NYSE,US,Dow Jones Industrial Average,50735.17,FRED:DJIA
 2026-12-10,NYSE,US,Dow Jones Industrial Average,49148.59,FRED:DJIA
 2026-12-11,NYSE,US,Dow Jones Industrial Average,48993.88,FRED:DJIA
+2025-12-31,NYSE Arca,US,Energy (XLE),44.71,yahoo:XLE
+2026-01-02,NYSE Arca,US,Energy (XLE),45.65,yahoo:XLE
+2026-01-05,NYSE Arca,US,Energy (XLE),46.89,yahoo:XLE
+2026-01-06,NYSE Arca,US,Energy (XLE),45.64,yahoo:XLE
+2026-01-07,NYSE Arca,US,Energy (XLE),45.13,yahoo:XLE
+2026-01-08,NYSE Arca,US,Energy (XLE),46.55,yahoo:XLE
+2026-01-09,NYSE Arca,US,Energy (XLE),46.67,yahoo:XLE
+2026-01-12,NYSE Arca,US,Energy (XLE),46.34,yahoo:XLE
+2026-01-13,NYSE Arca,US,Energy (XLE),47.00,yahoo:XLE
+2026-01-14,NYSE Arca,US,Energy (XLE),48.06,yahoo:XLE
+2026-01-15,NYSE Arca,US,Energy (XLE),47.61,yahoo:XLE
+2026-01-16,NYSE Arca,US,Energy (XLE),47.69,yahoo:XLE
+2026-01-20,NYSE Arca,US,Energy (XLE),47.60,yahoo:XLE
+2026-01-21,NYSE Arca,US,Energy (XLE),48.75,yahoo:XLE
+2026-01-22,NYSE Arca,US,Energy (XLE),48.91,yahoo:XLE
+2026-01-23,NYSE Arca,US,Energy (XLE),49.19,yahoo:XLE
+2026-01-26,NYSE Arca,US,Energy (XLE),49.22,yahoo:XLE
+2026-01-27,NYSE Arca,US,Energy (XLE),49.67,yahoo:XLE
+2026-01-28,NYSE Arca,US,Energy (XLE),50.05,yahoo:XLE
+2026-01-29,NYSE Arca,US,Energy (XLE),50.51,yahoo:XLE
+2026-01-30,NYSE Arca,US,Energy (XLE),51.05,yahoo:XLE
+2026-02-02,NYSE Arca,US,Energy (XLE),50.05,yahoo:XLE
+2026-02-03,NYSE Arca,US,Energy (XLE),51.67,yahoo:XLE
+2026-02-04,NYSE Arca,US,Energy (XLE),52.83,yahoo:XLE
+2026-02-05,NYSE Arca,US,Energy (XLE),52.21,yahoo:XLE
+2026-02-06,NYSE Arca,US,Energy (XLE),53.25,yahoo:XLE
+2026-02-09,NYSE Arca,US,Energy (XLE),53.64,yahoo:XLE
+2026-02-10,NYSE Arca,US,Energy (XLE),53.58,yahoo:XLE
+2026-02-11,NYSE Arca,US,Energy (XLE),54.98,yahoo:XLE
+2026-02-12,NYSE Arca,US,Energy (XLE),53.98,yahoo:XLE
+2026-02-13,NYSE Arca,US,Energy (XLE),54.35,yahoo:XLE
+2026-02-17,NYSE Arca,US,Energy (XLE),53.75,yahoo:XLE
+2026-02-18,NYSE Arca,US,Energy (XLE),54.78,yahoo:XLE
+2026-02-19,NYSE Arca,US,Energy (XLE),55.18,yahoo:XLE
+2026-02-20,NYSE Arca,US,Energy (XLE),54.88,yahoo:XLE
+2026-02-23,NYSE Arca,US,Energy (XLE),55.15,yahoo:XLE
+2026-02-24,NYSE Arca,US,Energy (XLE),55.10,yahoo:XLE
+2026-02-25,NYSE Arca,US,Energy (XLE),54.87,yahoo:XLE
+2026-02-26,NYSE Arca,US,Energy (XLE),55.05,yahoo:XLE
+2026-02-27,NYSE Arca,US,Energy (XLE),55.92,yahoo:XLE
+2026-03-02,NYSE Arca,US,Energy (XLE),57.04,yahoo:XLE
+2026-03-03,NYSE Arca,US,Energy (XLE),56.52,yahoo:XLE
+2026-03-04,NYSE Arca,US,Energy (XLE),56.19,yahoo:XLE
+2026-03-05,NYSE Arca,US,Energy (XLE),56.48,yahoo:XLE
+2026-03-06,NYSE Arca,US,Energy (XLE),56.57,yahoo:XLE
+2026-03-09,NYSE Arca,US,Energy (XLE),56.32,yahoo:XLE
+2026-03-10,NYSE Arca,US,Energy (XLE),55.60,yahoo:XLE
+2026-03-11,NYSE Arca,US,Energy (XLE),56.98,yahoo:XLE
+2026-03-12,NYSE Arca,US,Energy (XLE),57.51,yahoo:XLE
+2026-03-13,NYSE Arca,US,Energy (XLE),57.70,yahoo:XLE
+2026-03-16,NYSE Arca,US,Energy (XLE),57.90,yahoo:XLE
+2026-03-17,NYSE Arca,US,Energy (XLE),58.51,yahoo:XLE
+2026-03-18,NYSE Arca,US,Energy (XLE),58.43,yahoo:XLE
+2026-03-19,NYSE Arca,US,Energy (XLE),59.36,yahoo:XLE
+2026-03-20,NYSE Arca,US,Energy (XLE),59.31,yahoo:XLE
+2026-03-23,NYSE Arca,US,Energy (XLE),59.63,yahoo:XLE
+2026-03-24,NYSE Arca,US,Energy (XLE),60.84,yahoo:XLE
+2026-03-25,NYSE Arca,US,Energy (XLE),60.57,yahoo:XLE
+2026-03-26,NYSE Arca,US,Energy (XLE),61.52,yahoo:XLE
+2026-03-27,NYSE Arca,US,Energy (XLE),62.56,yahoo:XLE
+2026-03-30,NYSE Arca,US,Energy (XLE),61.96,yahoo:XLE
+2026-03-31,NYSE Arca,US,Energy (XLE),61.26,yahoo:XLE
+2026-04-01,NYSE Arca,US,Energy (XLE),58.97,yahoo:XLE
+2026-04-02,NYSE Arca,US,Energy (XLE),59.25,yahoo:XLE
+2026-04-06,NYSE Arca,US,Energy (XLE),59.68,yahoo:XLE
+2026-04-07,NYSE Arca,US,Energy (XLE),60.16,yahoo:XLE
+2026-04-08,NYSE Arca,US,Energy (XLE),58.05,yahoo:XLE
+2026-04-09,NYSE Arca,US,Energy (XLE),57.33,yahoo:XLE
+2026-04-10,NYSE Arca,US,Energy (XLE),56.94,yahoo:XLE
+2026-04-13,NYSE Arca,US,Energy (XLE),57.11,yahoo:XLE
+2026-04-14,NYSE Arca,US,Energy (XLE),55.95,yahoo:XLE
+2026-04-15,NYSE Arca,US,Energy (XLE),55.76,yahoo:XLE
+2026-04-16,NYSE Arca,US,Energy (XLE),56.58,yahoo:XLE
+2026-04-17,NYSE Arca,US,Energy (XLE),55.02,yahoo:XLE
+2026-04-20,NYSE Arca,US,Energy (XLE),55.07,yahoo:XLE
+2026-04-21,NYSE Arca,US,Energy (XLE),55.87,yahoo:XLE
+2026-04-22,NYSE Arca,US,Energy (XLE),56.54,yahoo:XLE
+2026-04-23,NYSE Arca,US,Energy (XLE),56.98,yahoo:XLE
+2026-04-24,NYSE Arca,US,Energy (XLE),56.87,yahoo:XLE
+2026-04-27,NYSE Arca,US,Energy (XLE),56.77,yahoo:XLE
+2026-04-28,NYSE Arca,US,Energy (XLE),57.71,yahoo:XLE
+2026-04-29,NYSE Arca,US,Energy (XLE),59.03,yahoo:XLE
+2026-04-30,NYSE Arca,US,Energy (XLE),59.65,yahoo:XLE
+2026-05-01,NYSE Arca,US,Energy (XLE),58.85,yahoo:XLE
+2026-05-04,NYSE Arca,US,Energy (XLE),59.39,yahoo:XLE
+2026-05-05,NYSE Arca,US,Energy (XLE),59.45,yahoo:XLE
+2026-05-06,NYSE Arca,US,Energy (XLE),57.00,yahoo:XLE
+2026-05-07,NYSE Arca,US,Energy (XLE),55.95,yahoo:XLE
+2026-05-08,NYSE Arca,US,Energy (XLE),55.70,yahoo:XLE
+2026-05-11,NYSE Arca,US,Energy (XLE),57.17,yahoo:XLE
+2026-05-12,NYSE Arca,US,Energy (XLE),57.57,yahoo:XLE
+2026-05-13,NYSE Arca,US,Energy (XLE),57.63,yahoo:XLE
+2026-05-14,NYSE Arca,US,Energy (XLE),58.07,yahoo:XLE
+2026-05-15,NYSE Arca,US,Energy (XLE),59.44,yahoo:XLE
+2026-05-18,NYSE Arca,US,Energy (XLE),60.58,yahoo:XLE
+2026-05-19,NYSE Arca,US,Energy (XLE),61.29,yahoo:XLE
+2026-05-20,NYSE Arca,US,Energy (XLE),59.80,yahoo:XLE
+2026-05-21,NYSE Arca,US,Energy (XLE),59.13,yahoo:XLE
+2026-05-22,NYSE Arca,US,Energy (XLE),59.49,yahoo:XLE
+2026-05-26,NYSE Arca,US,Energy (XLE),57.85,yahoo:XLE
+2026-05-27,NYSE Arca,US,Energy (XLE),56.99,yahoo:XLE
+2026-05-28,NYSE Arca,US,Energy (XLE),56.95,yahoo:XLE
+2026-05-29,NYSE Arca,US,Energy (XLE),56.29,yahoo:XLE
+2026-06-01,NYSE Arca,US,Energy (XLE),57.30,yahoo:XLE
+2026-06-02,NYSE Arca,US,Energy (XLE),57.96,yahoo:XLE
+2026-06-03,NYSE Arca,US,Energy (XLE),58.71,yahoo:XLE
+2026-06-04,NYSE Arca,US,Energy (XLE),58.75,yahoo:XLE
+2026-06-05,NYSE Arca,US,Energy (XLE),57.67,yahoo:XLE
+2026-06-08,NYSE Arca,US,Energy (XLE),58.33,yahoo:XLE
+2026-06-09,NYSE Arca,US,Energy (XLE),57.39,yahoo:XLE
+2026-06-10,NYSE Arca,US,Energy (XLE),58.25,yahoo:XLE
+2026-06-11,NYSE Arca,US,Energy (XLE),57.12,yahoo:XLE
+2026-06-12,NYSE Arca,US,Energy (XLE),57.55,yahoo:XLE
+2026-06-15,NYSE Arca,US,Energy (XLE),55.55,yahoo:XLE
+2026-06-16,NYSE Arca,US,Energy (XLE),55.36,yahoo:XLE
+2026-06-17,NYSE Arca,US,Energy (XLE),54.67,yahoo:XLE
+2026-06-18,NYSE Arca,US,Energy (XLE),53.77,yahoo:XLE
+2026-06-22,NYSE Arca,US,Energy (XLE),54.06,yahoo:XLE
+2026-06-23,NYSE Arca,US,Energy (XLE),54.46,yahoo:XLE
+2026-06-24,NYSE Arca,US,Energy (XLE),53.57,yahoo:XLE
+2026-06-25,NYSE Arca,US,Energy (XLE),54.09,yahoo:XLE
+2026-06-26,NYSE Arca,US,Energy (XLE),53.84,yahoo:XLE
+2026-06-29,NYSE Arca,US,Energy (XLE),53.58,yahoo:XLE
+2026-06-30,NYSE Arca,US,Energy (XLE),53.11,yahoo:XLE
+2026-07-01,NYSE Arca,US,Energy (XLE),52.81,yahoo:XLE
+2026-07-02,NYSE Arca,US,Energy (XLE),53.22,yahoo:XLE
+2026-07-06,NYSE Arca,US,Energy (XLE),53.13,yahoo:XLE
+2026-07-07,NYSE Arca,US,Energy (XLE),54.64,yahoo:XLE
+2026-07-08,NYSE Arca,US,Energy (XLE),55.60,yahoo:XLE
+2026-07-09,NYSE Arca,US,Energy (XLE),54.82,yahoo:XLE
+2026-07-10,NYSE Arca,US,Energy (XLE),55.08,yahoo:XLE
+2026-07-13,NYSE Arca,US,Energy (XLE),56.74,yahoo:XLE
+2026-07-14,NYSE Arca,US,Energy (XLE),56.95,yahoo:XLE
+2026-07-15,NYSE Arca,US,Energy (XLE),56.50,yahoo:XLE
+2026-07-16,NYSE Arca,US,Energy (XLE),57.02,yahoo:XLE
+2026-07-17,NYSE Arca,US,Energy (XLE),57.68,yahoo:XLE
+2026-07-20,NYSE Arca,US,Energy (XLE),57.94,yahoo:XLE
+2026-07-21,NYSE Arca,US,Energy (XLE),58.50,yahoo:XLE
+2026-07-22,NYSE Arca,US,Energy (XLE),59.20,yahoo:XLE
+2026-07-23,NYSE Arca,US,Energy (XLE),59.38,yahoo:XLE
+2026-07-24,NYSE Arca,US,Energy (XLE),59.62,yahoo:XLE
+2026-07-27,NYSE Arca,US,Energy (XLE),58.36,yahoo:XLE
+2026-07-28,NYSE Arca,US,Energy (XLE),57.57,yahoo:XLE
+2026-07-29,NYSE Arca,US,Energy (XLE),58.65,yahoo:XLE
+2026-07-30,NYSE Arca,US,Energy (XLE),58.96,yahoo:XLE
+2026-07-31,NYSE Arca,US,Energy (XLE),59.55,yahoo:XLE
+2026-08-03,NYSE Arca,US,Energy (XLE),58.79,yahoo:XLE
+2026-08-04,NYSE Arca,US,Energy (XLE),58.52,yahoo:XLE
+2026-08-05,NYSE Arca,US,Energy (XLE),57.31,yahoo:XLE
+2026-08-06,NYSE Arca,US,Energy (XLE),58.16,yahoo:XLE
+2026-08-07,NYSE Arca,US,Energy (XLE),57.50,yahoo:XLE
+2026-08-10,NYSE Arca,US,Energy (XLE),60.18,yahoo:XLE
+2026-08-11,NYSE Arca,US,Energy (XLE),60.93,yahoo:XLE
+2026-08-12,NYSE Arca,US,Energy (XLE),61.03,yahoo:XLE
+2026-08-13,NYSE Arca,US,Energy (XLE),61.06,yahoo:XLE
+2026-08-14,NYSE Arca,US,Energy (XLE),61.91,yahoo:XLE
+2026-08-17,NYSE Arca,US,Energy (XLE),62.58,yahoo:XLE
+2026-08-18,NYSE Arca,US,Energy (XLE),63.68,yahoo:XLE
+2026-08-19,NYSE Arca,US,Energy (XLE),63.58,yahoo:XLE
+2026-08-20,NYSE Arca,US,Energy (XLE),63.75,yahoo:XLE
+2026-08-21,NYSE Arca,US,Energy (XLE),63.64,yahoo:XLE
+2026-08-24,NYSE Arca,US,Energy (XLE),63.11,yahoo:XLE
+2026-08-25,NYSE Arca,US,Energy (XLE),62.06,yahoo:XLE
+2026-08-26,NYSE Arca,US,Energy (XLE),62.43,yahoo:XLE
+2026-08-27,NYSE Arca,US,Energy (XLE),62.29,yahoo:XLE
+2026-08-28,NYSE Arca,US,Energy (XLE),62.68,yahoo:XLE
+2026-08-31,NYSE Arca,US,Energy (XLE),63.96,yahoo:XLE
+2026-09-01,NYSE Arca,US,Energy (XLE),64.77,yahoo:XLE
+2026-09-02,NYSE Arca,US,Energy (XLE),65.10,yahoo:XLE
+2026-09-03,NYSE Arca,US,Energy (XLE),64.62,yahoo:XLE
+2026-09-04,NYSE Arca,US,Energy (XLE),64.06,yahoo:XLE
+2026-09-08,NYSE Arca,US,Energy (XLE),64.77,yahoo:XLE
+2026-09-09,NYSE Arca,US,Energy (XLE),65.31,yahoo:XLE
+2026-09-10,NYSE Arca,US,Energy (XLE),64.93,yahoo:XLE
+2026-09-11,NYSE Arca,US,Energy (XLE),65.14,yahoo:XLE
+2026-09-14,NYSE Arca,US,Energy (XLE),64.53,yahoo:XLE
+2026-09-15,NYSE Arca,US,Energy (XLE),65.93,yahoo:XLE
+2026-09-16,NYSE Arca,US,Energy (XLE),64.03,yahoo:XLE
+2026-09-17,NYSE Arca,US,Energy (XLE),64.48,yahoo:XLE
+2026-09-18,NYSE Arca,US,Energy (XLE),64.31,yahoo:XLE
+2026-09-21,NYSE Arca,US,Energy (XLE),62.46,yahoo:XLE
+2026-09-22,NYSE Arca,US,Energy (XLE),61.78,yahoo:XLE
+2026-09-23,NYSE Arca,US,Energy (XLE),62.37,yahoo:XLE
+2026-09-24,NYSE Arca,US,Energy (XLE),62.60,yahoo:XLE
+2026-09-25,NYSE Arca,US,Energy (XLE),62.04,yahoo:XLE
+2026-09-28,NYSE Arca,US,Energy (XLE),62.10,yahoo:XLE
+2026-09-29,NYSE Arca,US,Energy (XLE),61.54,yahoo:XLE
+2026-09-30,NYSE Arca,US,Energy (XLE),61.50,yahoo:XLE
+2026-10-01,NYSE Arca,US,Energy (XLE),62.70,yahoo:XLE
+2026-10-02,NYSE Arca,US,Energy (XLE),62.82,yahoo:XLE
+2026-10-05,NYSE Arca,US,Energy (XLE),63.45,yahoo:XLE
+2026-10-06,NYSE Arca,US,Energy (XLE),63.75,yahoo:XLE
+2026-10-07,NYSE Arca,US,Energy (XLE),63.36,yahoo:XLE
+2026-10-08,NYSE Arca,US,Energy (XLE),65.24,yahoo:XLE
+2026-10-09,NYSE Arca,US,Energy (XLE),65.08,yahoo:XLE
+2026-10-12,NYSE Arca,US,Energy (XLE),66.01,yahoo:XLE
+2026-10-13,NYSE Arca,US,Energy (XLE),67.20,yahoo:XLE
+2026-10-14,NYSE Arca,US,Energy (XLE),67.63,yahoo:XLE
+2026-10-15,NYSE Arca,US,Energy (XLE),66.56,yahoo:XLE
+2026-10-16,NYSE Arca,US,Energy (XLE),68.24,yahoo:XLE
+2026-10-19,NYSE Arca,US,Energy (XLE),67.80,yahoo:XLE
+2026-10-20,NYSE Arca,US,Energy (XLE),67.97,yahoo:XLE
+2026-10-21,NYSE Arca,US,Energy (XLE),68.16,yahoo:XLE
+2026-10-22,NYSE Arca,US,Energy (XLE),67.57,yahoo:XLE
+2026-10-23,NYSE Arca,US,Energy (XLE),69.33,yahoo:XLE
+2026-10-26,NYSE Arca,US,Energy (XLE),69.64,yahoo:XLE
+2026-10-27,NYSE Arca,US,Energy (XLE),68.21,yahoo:XLE
+2026-10-28,NYSE Arca,US,Energy (XLE),68.45,yahoo:XLE
+2026-10-29,NYSE Arca,US,Energy (XLE),68.71,yahoo:XLE
+2026-10-30,NYSE Arca,US,Energy (XLE),70.02,yahoo:XLE
+2026-11-02,NYSE Arca,US,Energy (XLE),67.25,yahoo:XLE
+2026-11-03,NYSE Arca,US,Energy (XLE),66.68,yahoo:XLE
+2026-11-04,NYSE Arca,US,Energy (XLE),63.52,yahoo:XLE
+2026-11-05,NYSE Arca,US,Energy (XLE),61.63,yahoo:XLE
+2026-11-06,NYSE Arca,US,Energy (XLE),61.62,yahoo:XLE
+2026-11-09,NYSE Arca,US,Energy (XLE),61.94,yahoo:XLE
+2026-11-10,NYSE Arca,US,Energy (XLE),62.21,yahoo:XLE
+2026-11-11,NYSE Arca,US,Energy (XLE),63.37,yahoo:XLE
+2026-11-12,NYSE Arca,US,Energy (XLE),64.33,yahoo:XLE
+2026-11-13,NYSE Arca,US,Energy (XLE),64.96,yahoo:XLE
+2026-11-16,NYSE Arca,US,Energy (XLE),63.69,yahoo:XLE
+2026-11-17,NYSE Arca,US,Energy (XLE),63.36,yahoo:XLE
+2026-11-18,NYSE Arca,US,Energy (XLE),61.29,yahoo:XLE
+2026-11-19,NYSE Arca,US,Energy (XLE),60.89,yahoo:XLE
+2026-11-20,NYSE Arca,US,Energy (XLE),60.51,yahoo:XLE
+2026-11-23,NYSE Arca,US,Energy (XLE),59.87,yahoo:XLE
+2026-11-24,NYSE Arca,US,Energy (XLE),60.45,yahoo:XLE
+2026-11-25,NYSE Arca,US,Energy (XLE),60.90,yahoo:XLE
+2026-11-27,NYSE Arca,US,Energy (XLE),61.67,yahoo:XLE
+2026-11-30,NYSE Arca,US,Energy (XLE),62.22,yahoo:XLE
+2026-12-01,NYSE Arca,US,Energy (XLE),63.09,yahoo:XLE
+2026-12-02,NYSE Arca,US,Energy (XLE),63.64,yahoo:XLE
+2026-12-03,NYSE Arca,US,Energy (XLE),62.83,yahoo:XLE
+2026-12-04,NYSE Arca,US,Energy (XLE),62.91,yahoo:XLE
+2026-12-07,NYSE Arca,US,Energy (XLE),62.49,yahoo:XLE
+2026-12-08,NYSE Arca,US,Energy (XLE),62.66,yahoo:XLE
+2026-12-09,NYSE Arca,US,Energy (XLE),62.82,yahoo:XLE
+2026-12-10,NYSE Arca,US,Energy (XLE),61.79,yahoo:XLE
+2026-12-11,NYSE Arca,US,Energy (XLE),58.82,yahoo:XLE
+2025-12-31,NYSE Arca,US,Financials (XLF),54.77,yahoo:XLF
+2026-01-02,NYSE Arca,US,Financials (XLF),54.93,yahoo:XLF
+2026-01-05,NYSE Arca,US,Financials (XLF),56.13,yahoo:XLF
+2026-01-06,NYSE Arca,US,Financials (XLF),56.40,yahoo:XLF
+2026-01-07,NYSE Arca,US,Financials (XLF),55.61,yahoo:XLF
+2026-01-08,NYSE Arca,US,Financials (XLF),55.90,yahoo:XLF
+2026-01-09,NYSE Arca,US,Financials (XLF),55.73,yahoo:XLF
+2026-01-12,NYSE Arca,US,Financials (XLF),55.29,yahoo:XLF
+2026-01-13,NYSE Arca,US,Financials (XLF),54.23,yahoo:XLF
+2026-01-14,NYSE Arca,US,Financials (XLF),54.15,yahoo:XLF
+2026-01-15,NYSE Arca,US,Financials (XLF),54.37,yahoo:XLF
+2026-01-16,NYSE Arca,US,Financials (XLF),54.44,yahoo:XLF
+2026-01-20,NYSE Arca,US,Financials (XLF),53.20,yahoo:XLF
+2026-01-21,NYSE Arca,US,Financials (XLF),53.46,yahoo:XLF
+2026-01-22,NYSE Arca,US,Financials (XLF),53.81,yahoo:XLF
+2026-01-23,NYSE Arca,US,Financials (XLF),53.07,yahoo:XLF
+2026-01-26,NYSE Arca,US,Financials (XLF),53.41,yahoo:XLF
+2026-01-27,NYSE Arca,US,Financials (XLF),53.00,yahoo:XLF
+2026-01-28,NYSE Arca,US,Financials (XLF),52.99,yahoo:XLF
+2026-01-29,NYSE Arca,US,Financials (XLF),53.55,yahoo:XLF
+2026-01-30,NYSE Arca,US,Financials (XLF),53.44,yahoo:XLF
+2026-02-02,NYSE Arca,US,Financials (XLF),54.03,yahoo:XLF
+2026-02-03,NYSE Arca,US,Financials (XLF),53.53,yahoo:XLF
+2026-02-04,NYSE Arca,US,Financials (XLF),53.96,yahoo:XLF
+2026-02-05,NYSE Arca,US,Financials (XLF),53.29,yahoo:XLF
+2026-02-06,NYSE Arca,US,Financials (XLF),54.26,yahoo:XLF
+2026-02-09,NYSE Arca,US,Financials (XLF),53.94,yahoo:XLF
+2026-02-10,NYSE Arca,US,Financials (XLF),53.55,yahoo:XLF
+2026-02-11,NYSE Arca,US,Financials (XLF),52.74,yahoo:XLF
+2026-02-12,NYSE Arca,US,Financials (XLF),51.69,yahoo:XLF
+2026-02-13,NYSE Arca,US,Financials (XLF),51.65,yahoo:XLF
+2026-02-17,NYSE Arca,US,Financials (XLF),52.20,yahoo:XLF
+2026-02-18,NYSE Arca,US,Financials (XLF),52.59,yahoo:XLF
+2026-02-19,NYSE Arca,US,Financials (XLF),52.15,yahoo:XLF
+2026-02-20,NYSE Arca,US,Financials (XLF),52.49,yahoo:XLF
+2026-02-23,NYSE Arca,US,Financials (XLF),50.73,yahoo:XLF
+2026-02-24,NYSE Arca,US,Financials (XLF),50.98,yahoo:XLF
+2026-02-25,NYSE Arca,US,Financials (XLF),51.87,yahoo:XLF
+2026-02-26,NYSE Arca,US,Financials (XLF),52.50,yahoo:XLF
+2026-02-27,NYSE Arca,US,Financials (XLF),51.43,yahoo:XLF
+2026-03-02,NYSE Arca,US,Financials (XLF),51.30,yahoo:XLF
+2026-03-03,NYSE Arca,US,Financials (XLF),51.21,yahoo:XLF
+2026-03-04,NYSE Arca,US,Financials (XLF),51.50,yahoo:XLF
+2026-03-05,NYSE Arca,US,Financials (XLF),51.23,yahoo:XLF
+2026-03-06,NYSE Arca,US,Financials (XLF),50.57,yahoo:XLF
+2026-03-09,NYSE Arca,US,Financials (XLF),50.33,yahoo:XLF
+2026-03-10,NYSE Arca,US,Financials (XLF),50.06,yahoo:XLF
+2026-03-11,NYSE Arca,US,Financials (XLF),49.64,yahoo:XLF
+2026-03-12,NYSE Arca,US,Financials (XLF),48.83,yahoo:XLF
+2026-03-13,NYSE Arca,US,Financials (XLF),48.89,yahoo:XLF
+2026-03-16,NYSE Arca,US,Financials (XLF),49.30,yahoo:XLF
+2026-03-17,NYSE Arca,US,Financials (XLF),49.56,yahoo:XLF
+2026-03-18,NYSE Arca,US,Financials (XLF),48.97,yahoo:XLF
+2026-03-19,NYSE Arca,US,Financials (XLF),48.99,yahoo:XLF
+2026-03-20,NYSE Arca,US,Financials (XLF),49.08,yahoo:XLF
+2026-03-23,NYSE Arca,US,Financials (XLF),49.27,yahoo:XLF
+2026-03-24,NYSE Arca,US,Financials (XLF),49.28,yahoo:XLF
+2026-03-25,NYSE Arca,US,Financials (XLF),49.34,yahoo:XLF
+2026-03-26,NYSE Arca,US,Financials (XLF),49.05,yahoo:XLF
+2026-03-27,NYSE Arca,US,Financials (XLF),47.81,yahoo:XLF
+2026-03-30,NYSE Arca,US,Financials (XLF),48.36,yahoo:XLF
+2026-03-31,NYSE Arca,US,Financials (XLF),49.37,yahoo:XLF
+2026-04-01,NYSE Arca,US,Financials (XLF),49.44,yahoo:XLF
+2026-04-02,NYSE Arca,US,Financials (XLF),49.53,yahoo:XLF
+2026-04-06,NYSE Arca,US,Financials (XLF),49.88,yahoo:XLF
+2026-04-07,NYSE Arca,US,Financials (XLF),49.88,yahoo:XLF
+2026-04-08,NYSE Arca,US,Financials (XLF),51.20,yahoo:XLF
+2026-04-09,NYSE Arca,US,Financials (XLF),51.33,yahoo:XLF
+2026-04-10,NYSE Arca,US,Financials (XLF),50.77,yahoo:XLF
+2026-04-13,NYSE Arca,US,Financials (XLF),51.66,yahoo:XLF
+2026-04-14,NYSE Arca,US,Financials (XLF),51.78,yahoo:XLF
+2026-04-15,NYSE Arca,US,Financials (XLF),52.17,yahoo:XLF
+2026-04-16,NYSE Arca,US,Financials (XLF),52.03,yahoo:XLF
+2026-04-17,NYSE Arca,US,Financials (XLF),52.43,yahoo:XLF
+2026-04-20,NYSE Arca,US,Financials (XLF),52.63,yahoo:XLF
+2026-04-21,NYSE Arca,US,Financials (XLF),52.30,yahoo:XLF
+2026-04-22,NYSE Arca,US,Financials (XLF),52.21,yahoo:XLF
+2026-04-23,NYSE Arca,US,Financials (XLF),51.80,yahoo:XLF
+2026-04-24,NYSE Arca,US,Financials (XLF),51.42,yahoo:XLF
+2026-04-27,NYSE Arca,US,Financials (XLF),51.81,yahoo:XLF
+2026-04-28,NYSE Arca,US,Financials (XLF),51.85,yahoo:XLF
+2026-04-29,NYSE Arca,US,Financials (XLF),51.92,yahoo:XLF
+2026-04-30,NYSE Arca,US,Financials (XLF),52.13,yahoo:XLF
+2026-05-01,NYSE Arca,US,Financials (XLF),51.92,yahoo:XLF
+2026-05-04,NYSE Arca,US,Financials (XLF),51.58,yahoo:XLF
+2026-05-05,NYSE Arca,US,Financials (XLF),51.59,yahoo:XLF
+2026-05-06,NYSE Arca,US,Financials (XLF),51.84,yahoo:XLF
+2026-05-07,NYSE Arca,US,Financials (XLF),51.55,yahoo:XLF
+2026-05-08,NYSE Arca,US,Financials (XLF),51.24,yahoo:XLF
+2026-05-11,NYSE Arca,US,Financials (XLF),51.18,yahoo:XLF
+2026-05-12,NYSE Arca,US,Financials (XLF),51.58,yahoo:XLF
+2026-05-13,NYSE Arca,US,Financials (XLF),50.99,yahoo:XLF
+2026-05-14,NYSE Arca,US,Financials (XLF),51.29,yahoo:XLF
+2026-05-15,NYSE Arca,US,Financials (XLF),51.10,yahoo:XLF
+2026-05-18,NYSE Arca,US,Financials (XLF),51.74,yahoo:XLF
+2026-05-19,NYSE Arca,US,Financials (XLF),51.10,yahoo:XLF
+2026-05-20,NYSE Arca,US,Financials (XLF),51.66,yahoo:XLF
+2026-05-21,NYSE Arca,US,Financials (XLF),51.73,yahoo:XLF
+2026-05-22,NYSE Arca,US,Financials (XLF),51.94,yahoo:XLF
+2026-05-26,NYSE Arca,US,Financials (XLF),51.85,yahoo:XLF
+2026-05-27,NYSE Arca,US,Financials (XLF),51.42,yahoo:XLF
+2026-05-28,NYSE Arca,US,Financials (XLF),51.27,yahoo:XLF
+2026-05-29,NYSE Arca,US,Financials (XLF),51.58,yahoo:XLF
+2026-06-01,NYSE Arca,US,Financials (XLF),51.43,yahoo:XLF
+2026-06-02,NYSE Arca,US,Financials (XLF),51.46,yahoo:XLF
+2026-06-03,NYSE Arca,US,Financials (XLF),50.87,yahoo:XLF
+2026-06-04,NYSE Arca,US,Financials (XLF),52.19,yahoo:XLF
+2026-06-05,NYSE Arca,US,Financials (XLF),52.30,yahoo:XLF
+2026-06-08,NYSE Arca,US,Financials (XLF),51.97,yahoo:XLF
+2026-06-09,NYSE Arca,US,Financials (XLF),52.46,yahoo:XLF
+2026-06-10,NYSE Arca,US,Financials (XLF),52.23,yahoo:XLF
+2026-06-11,NYSE Arca,US,Financials (XLF),52.62,yahoo:XLF
+2026-06-12,NYSE Arca,US,Financials (XLF),53.34,yahoo:XLF
+2026-06-15,NYSE Arca,US,Financials (XLF),53.56,yahoo:XLF
+2026-06-16,NYSE Arca,US,Financials (XLF),54.35,yahoo:XLF
+2026-06-17,NYSE Arca,US,Financials (XLF),54.05,yahoo:XLF
+2026-06-18,NYSE Arca,US,Financials (XLF),53.57,yahoo:XLF
+2026-06-22,NYSE Arca,US,Financials (XLF),53.70,yahoo:XLF
+2026-06-23,NYSE Arca,US,Financials (XLF),53.88,yahoo:XLF
+2026-06-24,NYSE Arca,US,Financials (XLF),53.72,yahoo:XLF
+2026-06-25,NYSE Arca,US,Financials (XLF),53.45,yahoo:XLF
+2026-06-26,NYSE Arca,US,Financials (XLF),53.57,yahoo:XLF
+2026-06-29,NYSE Arca,US,Financials (XLF),53.72,yahoo:XLF
+2026-06-30,NYSE Arca,US,Financials (XLF),53.61,yahoo:XLF
+2026-07-01,NYSE Arca,US,Financials (XLF),54.78,yahoo:XLF
+2026-07-02,NYSE Arca,US,Financials (XLF),55.62,yahoo:XLF
+2026-07-06,NYSE Arca,US,Financials (XLF),56.14,yahoo:XLF
+2026-07-07,NYSE Arca,US,Financials (XLF),56.05,yahoo:XLF
+2026-07-08,NYSE Arca,US,Financials (XLF),54.97,yahoo:XLF
+2026-07-09,NYSE Arca,US,Financials (XLF),55.54,yahoo:XLF
+2026-07-10,NYSE Arca,US,Financials (XLF),55.71,yahoo:XLF
+2026-07-13,NYSE Arca,US,Financials (XLF),56.07,yahoo:XLF
+2026-07-14,NYSE Arca,US,Financials (XLF),56.18,yahoo:XLF
+2026-07-15,NYSE Arca,US,Financials (XLF),56.56,yahoo:XLF
+2026-07-16,NYSE Arca,US,Financials (XLF),56.75,yahoo:XLF
+2026-07-17,NYSE Arca,US,Financials (XLF),56.26,yahoo:XLF
+2026-07-20,NYSE Arca,US,Financials (XLF),56.04,yahoo:XLF
+2026-07-21,NYSE Arca,US,Financials (XLF),56.11,yahoo:XLF
+2026-07-22,NYSE Arca,US,Financials (XLF),56.05,yahoo:XLF
+2026-07-23,NYSE Arca,US,Financials (XLF),55.83,yahoo:XLF
+2026-07-24,NYSE Arca,US,Financials (XLF),56.31,yahoo:XLF
+2026-07-27,NYSE Arca,US,Financials (XLF),56.88,yahoo:XLF
+2026-07-28,NYSE Arca,US,Financials (XLF),57.60,yahoo:XLF
+2026-07-29,NYSE Arca,US,Financials (XLF),56.68,yahoo:XLF
+2026-07-30,NYSE Arca,US,Financials (XLF),57.00,yahoo:XLF
+2026-07-31,NYSE Arca,US,Financials (XLF),56.94,yahoo:XLF
+2026-08-03,NYSE Arca,US,Financials (XLF),57.38,yahoo:XLF
+2026-08-04,NYSE Arca,US,Financials (XLF),57.88,yahoo:XLF
+2026-08-05,NYSE Arca,US,Financials (XLF),58.00,yahoo:XLF
+2026-08-06,NYSE Arca,US,Financials (XLF),57.81,yahoo:XLF
+2026-08-07,NYSE Arca,US,Financials (XLF),57.60,yahoo:XLF
+2026-08-10,NYSE Arca,US,Financials (XLF),57.81,yahoo:XLF
+2026-08-11,NYSE Arca,US,Financials (XLF),57.80,yahoo:XLF
+2026-08-12,NYSE Arca,US,Financials (XLF),57.92,yahoo:XLF
+2026-08-13,NYSE Arca,US,Financials (XLF),58.26,yahoo:XLF
+2026-08-14,NYSE Arca,US,Financials (XLF),58.16,yahoo:XLF
+2026-08-17,NYSE Arca,US,Financials (XLF),57.58,yahoo:XLF
+2026-08-18,NYSE Arca,US,Financials (XLF),57.84,yahoo:XLF
+2026-08-19,NYSE Arca,US,Financials (XLF),57.48,yahoo:XLF
+2026-08-20,NYSE Arca,US,Financials (XLF),56.95,yahoo:XLF
+2026-08-21,NYSE Arca,US,Financials (XLF),57.48,yahoo:XLF
+2026-08-24,NYSE Arca,US,Financials (XLF),58.22,yahoo:XLF
+2026-08-25,NYSE Arca,US,Financials (XLF),58.31,yahoo:XLF
+2026-08-26,NYSE Arca,US,Financials (XLF),58.26,yahoo:XLF
+2026-08-27,NYSE Arca,US,Financials (XLF),57.88,yahoo:XLF
+2026-08-28,NYSE Arca,US,Financials (XLF),58.10,yahoo:XLF
+2026-08-31,NYSE Arca,US,Financials (XLF),57.71,yahoo:XLF
+2026-09-01,NYSE Arca,US,Financials (XLF),57.20,yahoo:XLF
+2026-09-02,NYSE Arca,US,Financials (XLF),57.66,yahoo:XLF
+2026-09-03,NYSE Arca,US,Financials (XLF),58.56,yahoo:XLF
+2026-09-04,NYSE Arca,US,Financials (XLF),58.10,yahoo:XLF
+2026-09-08,NYSE Arca,US,Financials (XLF),57.30,yahoo:XLF
+2026-09-09,NYSE Arca,US,Financials (XLF),57.06,yahoo:XLF
+2026-09-10,NYSE Arca,US,Financials (XLF),56.87,yahoo:XLF
+2026-09-11,NYSE Arca,US,Financials (XLF),57.25,yahoo:XLF
+2026-09-14,NYSE Arca,US,Financials (XLF),57.03,yahoo:XLF
+2026-09-15,NYSE Arca,US,Financials (XLF),56.85,yahoo:XLF
+2026-09-16,NYSE Arca,US,Financials (XLF),55.93,yahoo:XLF
+2026-09-17,NYSE Arca,US,Financials (XLF),55.88,yahoo:XLF
+2026-09-18,NYSE Arca,US,Financials (XLF),55.86,yahoo:XLF
+2026-09-21,NYSE Arca,US,Financials (XLF),55.90,yahoo:XLF
+2026-09-22,NYSE Arca,US,Financials (XLF),54.80,yahoo:XLF
+2026-09-23,NYSE Arca,US,Financials (XLF),54.54,yahoo:XLF
+2026-09-24,NYSE Arca,US,Financials (XLF),54.53,yahoo:XLF
+2026-09-25,NYSE Arca,US,Financials (XLF),54.84,yahoo:XLF
+2026-09-28,NYSE Arca,US,Financials (XLF),54.19,yahoo:XLF
+2026-09-29,NYSE Arca,US,Financials (XLF),54.01,yahoo:XLF
+2026-09-30,NYSE Arca,US,Financials (XLF),53.40,yahoo:XLF
+2026-10-01,NYSE Arca,US,Financials (XLF),53.46,yahoo:XLF
+2026-10-02,NYSE Arca,US,Financials (XLF),53.49,yahoo:XLF
+2026-10-05,NYSE Arca,US,Financials (XLF),53.88,yahoo:XLF
+2026-10-06,NYSE Arca,US,Financials (XLF),54.01,yahoo:XLF
+2026-10-07,NYSE Arca,US,Financials (XLF),53.75,yahoo:XLF
+2026-10-08,NYSE Arca,US,Financials (XLF),54.23,yahoo:XLF
+2026-10-09,NYSE Arca,US,Financials (XLF),54.73,yahoo:XLF
+2026-10-12,NYSE Arca,US,Financials (XLF),55.05,yahoo:XLF
+2026-10-13,NYSE Arca,US,Financials (XLF),54.82,yahoo:XLF
+2026-10-14,NYSE Arca,US,Financials (XLF),54.52,yahoo:XLF
+2026-10-15,NYSE Arca,US,Financials (XLF),55.27,yahoo:XLF
+2026-10-16,NYSE Arca,US,Financials (XLF),55.52,yahoo:XLF
+2026-10-19,NYSE Arca,US,Financials (XLF),55.06,yahoo:XLF
+2026-10-20,NYSE Arca,US,Financials (XLF),55.72,yahoo:XLF
+2026-10-21,NYSE Arca,US,Financials (XLF),56.04,yahoo:XLF
+2026-10-22,NYSE Arca,US,Financials (XLF),56.65,yahoo:XLF
+2026-10-23,NYSE Arca,US,Financials (XLF),55.90,yahoo:XLF
+2026-10-26,NYSE Arca,US,Financials (XLF),56.02,yahoo:XLF
+2026-10-27,NYSE Arca,US,Financials (XLF),55.88,yahoo:XLF
+2026-10-28,NYSE Arca,US,Financials (XLF),56.13,yahoo:XLF
+2026-10-29,NYSE Arca,US,Financials (XLF),56.94,yahoo:XLF
+2026-10-30,NYSE Arca,US,Financials (XLF),56.51,yahoo:XLF
+2026-11-02,NYSE Arca,US,Financials (XLF),57.56,yahoo:XLF
+2026-11-03,NYSE Arca,US,Financials (XLF),57.19,yahoo:XLF
+2026-11-04,NYSE Arca,US,Financials (XLF),59.20,yahoo:XLF
+2026-11-05,NYSE Arca,US,Financials (XLF),57.50,yahoo:XLF
+2026-11-06,NYSE Arca,US,Financials (XLF),57.16,yahoo:XLF
+2026-11-09,NYSE Arca,US,Financials (XLF),57.99,yahoo:XLF
+2026-11-10,NYSE Arca,US,Financials (XLF),58.29,yahoo:XLF
+2026-11-11,NYSE Arca,US,Financials (XLF),58.63,yahoo:XLF
+2026-11-12,NYSE Arca,US,Financials (XLF),58.21,yahoo:XLF
+2026-11-13,NYSE Arca,US,Financials (XLF),58.68,yahoo:XLF
+2026-11-16,NYSE Arca,US,Financials (XLF),58.18,yahoo:XLF
+2026-11-17,NYSE Arca,US,Financials (XLF),57.07,yahoo:XLF
+2026-11-18,NYSE Arca,US,Financials (XLF),56.42,yahoo:XLF
+2026-11-19,NYSE Arca,US,Financials (XLF),55.58,yahoo:XLF
+2026-11-20,NYSE Arca,US,Financials (XLF),54.57,yahoo:XLF
+2026-11-23,NYSE Arca,US,Financials (XLF),55.65,yahoo:XLF
+2026-11-24,NYSE Arca,US,Financials (XLF),56.11,yahoo:XLF
+2026-11-25,NYSE Arca,US,Financials (XLF),56.51,yahoo:XLF
+2026-11-27,NYSE Arca,US,Financials (XLF),57.16,yahoo:XLF
+2026-11-30,NYSE Arca,US,Financials (XLF),56.87,yahoo:XLF
+2026-12-01,NYSE Arca,US,Financials (XLF),56.84,yahoo:XLF
+2026-12-02,NYSE Arca,US,Financials (XLF),57.21,yahoo:XLF
+2026-12-03,NYSE Arca,US,Financials (XLF),56.60,yahoo:XLF
+2026-12-04,NYSE Arca,US,Financials (XLF),56.45,yahoo:XLF
+2026-12-07,NYSE Arca,US,Financials (XLF),56.25,yahoo:XLF
+2026-12-08,NYSE Arca,US,Financials (XLF),56.37,yahoo:XLF
+2026-12-09,NYSE Arca,US,Financials (XLF),56.20,yahoo:XLF
+2026-12-10,NYSE Arca,US,Financials (XLF),54.67,yahoo:XLF
+2026-12-11,NYSE Arca,US,Financials (XLF),54.31,yahoo:XLF
+2025-12-31,NYSE Arca,US,Health Care (XLV),154.80,yahoo:XLV
+2026-01-02,NYSE Arca,US,Health Care (XLV),155.51,yahoo:XLV
+2026-01-05,NYSE Arca,US,Health Care (XLV),155.04,yahoo:XLV
+2026-01-06,NYSE Arca,US,Health Care (XLV),158.09,yahoo:XLV
+2026-01-07,NYSE Arca,US,Health Care (XLV),159.66,yahoo:XLV
+2026-01-08,NYSE Arca,US,Health Care (XLV),158.12,yahoo:XLV
+2026-01-09,NYSE Arca,US,Health Care (XLV),157.31,yahoo:XLV
+2026-01-12,NYSE Arca,US,Health Care (XLV),157.38,yahoo:XLV
+2026-01-13,NYSE Arca,US,Health Care (XLV),156.74,yahoo:XLV
+2026-01-14,NYSE Arca,US,Health Care (XLV),157.86,yahoo:XLV
+2026-01-15,NYSE Arca,US,Health Care (XLV),156.96,yahoo:XLV
+2026-01-16,NYSE Arca,US,Health Care (XLV),155.74,yahoo:XLV
+2026-01-20,NYSE Arca,US,Health Care (XLV),155.40,yahoo:XLV
+2026-01-21,NYSE Arca,US,Health Care (XLV),158.26,yahoo:XLV
+2026-01-22,NYSE Arca,US,Health Care (XLV),158.29,yahoo:XLV
+2026-01-23,NYSE Arca,US,Health Care (XLV),157.48,yahoo:XLV
+2026-01-26,NYSE Arca,US,Health Care (XLV),158.10,yahoo:XLV
+2026-01-27,NYSE Arca,US,Health Care (XLV),155.45,yahoo:XLV
+2026-01-28,NYSE Arca,US,Health Care (XLV),154.31,yahoo:XLV
+2026-01-29,NYSE Arca,US,Health Care (XLV),153.82,yahoo:XLV
+2026-01-30,NYSE Arca,US,Health Care (XLV),154.74,yahoo:XLV
+2026-02-02,NYSE Arca,US,Health Care (XLV),155.69,yahoo:XLV
+2026-02-03,NYSE Arca,US,Health Care (XLV),154.10,yahoo:XLV
+2026-02-04,NYSE Arca,US,Health Care (XLV),156.03,yahoo:XLV
+2026-02-05,NYSE Arca,US,Health Care (XLV),154.84,yahoo:XLV
+2026-02-06,NYSE Arca,US,Health Care (XLV),157.71,yahoo:XLV
+2026-02-09,NYSE Arca,US,Health Care (XLV),156.32,yahoo:XLV
+2026-02-10,NYSE Arca,US,Health Care (XLV),155.33,yahoo:XLV
+2026-02-11,NYSE Arca,US,Health Care (XLV),156.25,yahoo:XLV
+2026-02-12,NYSE Arca,US,Health Care (XLV),156.00,yahoo:XLV
+2026-02-13,NYSE Arca,US,Health Care (XLV),157.67,yahoo:XLV
+2026-02-17,NYSE Arca,US,Health Care (XLV),157.37,yahoo:XLV
+2026-02-18,NYSE Arca,US,Health Care (XLV),157.67,yahoo:XLV
+2026-02-19,NYSE Arca,US,Health Care (XLV),157.26,yahoo:XLV
+2026-02-20,NYSE Arca,US,Health Care (XLV),156.82,yahoo:XLV
+2026-02-23,NYSE Arca,US,Health Care (XLV),158.54,yahoo:XLV
+2026-02-24,NYSE Arca,US,Health Care (XLV),157.87,yahoo:XLV
+2026-02-25,NYSE Arca,US,Health Care (XLV),157.83,yahoo:XLV
+2026-02-26,NYSE Arca,US,Health Care (XLV),157.42,yahoo:XLV
+2026-02-27,NYSE Arca,US,Health Care (XLV),160.20,yahoo:XLV
+2026-03-02,NYSE Arca,US,Health Care (XLV),158.53,yahoo:XLV
+2026-03-03,NYSE Arca,US,Health Care (XLV),156.74,yahoo:XLV
+2026-03-04,NYSE Arca,US,Health Care (XLV),157.05,yahoo:XLV
+2026-03-05,NYSE Arca,US,Health Care (XLV),153.91,yahoo:XLV
+2026-03-06,NYSE Arca,US,Health Care (XLV),152.70,yahoo:XLV
+2026-03-09,NYSE Arca,US,Health Care (XLV),154.26,yahoo:XLV
+2026-03-10,NYSE Arca,US,Health Care (XLV),153.15,yahoo:XLV
+2026-03-11,NYSE Arca,US,Health Care (XLV),152.85,yahoo:XLV
+2026-03-12,NYSE Arca,US,Health Care (XLV),150.16,yahoo:XLV
+2026-03-13,NYSE Arca,US,Health Care (XLV),149.79,yahoo:XLV
+2026-03-16,NYSE Arca,US,Health Care (XLV),151.01,yahoo:XLV
+2026-03-17,NYSE Arca,US,Health Care (XLV),149.64,yahoo:XLV
+2026-03-18,NYSE Arca,US,Health Care (XLV),147.14,yahoo:XLV
+2026-03-19,NYSE Arca,US,Health Care (XLV),146.61,yahoo:XLV
+2026-03-20,NYSE Arca,US,Health Care (XLV),145.33,yahoo:XLV
+2026-03-23,NYSE Arca,US,Health Care (XLV),144.77,yahoo:XLV
+2026-03-24,NYSE Arca,US,Health Care (XLV),144.79,yahoo:XLV
+2026-03-25,NYSE Arca,US,Health Care (XLV),146.24,yahoo:XLV
+2026-03-26,NYSE Arca,US,Health Care (XLV),145.74,yahoo:XLV
+2026-03-27,NYSE Arca,US,Health Care (XLV),143.26,yahoo:XLV
+2026-03-30,NYSE Arca,US,Health Care (XLV),143.82,yahoo:XLV
+2026-03-31,NYSE Arca,US,Health Care (XLV),146.61,yahoo:XLV
+2026-04-01,NYSE Arca,US,Health Care (XLV),147.73,yahoo:XLV
+2026-04-02,NYSE Arca,US,Health Care (XLV),146.81,yahoo:XLV
+2026-04-06,NYSE Arca,US,Health Care (XLV),146.28,yahoo:XLV
+2026-04-07,NYSE Arca,US,Health Care (XLV),146.57,yahoo:XLV
+2026-04-08,NYSE Arca,US,Health Care (XLV),149.67,yahoo:XLV
+2026-04-09,NYSE Arca,US,Health Care (XLV),149.33,yahoo:XLV
+2026-04-10,NYSE Arca,US,Health Care (XLV),147.31,yahoo:XLV
+2026-04-13,NYSE Arca,US,Health Care (XLV),147.97,yahoo:XLV
+2026-04-14,NYSE Arca,US,Health Care (XLV),148.83,yahoo:XLV
+2026-04-15,NYSE Arca,US,Health Care (XLV),147.77,yahoo:XLV
+2026-04-16,NYSE Arca,US,Health Care (XLV),146.61,yahoo:XLV
+2026-04-17,NYSE Arca,US,Health Care (XLV),148.80,yahoo:XLV
+2026-04-20,NYSE Arca,US,Health Care (XLV),147.42,yahoo:XLV
+2026-04-21,NYSE Arca,US,Health Care (XLV),145.92,yahoo:XLV
+2026-04-22,NYSE Arca,US,Health Care (XLV),146.38,yahoo:XLV
+2026-04-23,NYSE Arca,US,Health Care (XLV),146.24,yahoo:XLV
+2026-04-24,NYSE Arca,US,Health Care (XLV),144.18,yahoo:XLV
+2026-04-27,NYSE Arca,US,Health Care (XLV),143.46,yahoo:XLV
+2026-04-28,NYSE Arca,US,Health Care (XLV),143.84,yahoo:XLV
+2026-04-29,NYSE Arca,US,Health Care (XLV),142.84,yahoo:XLV
+2026-04-30,NYSE Arca,US,Health Care (XLV),145.99,yahoo:XLV
+2026-05-01,NYSE Arca,US,Health Care (XLV),145.16,yahoo:XLV
+2026-05-04,NYSE Arca,US,Health Care (XLV),144.73,yahoo:XLV
+2026-05-05,NYSE Arca,US,Health Care (XLV),145.30,yahoo:XLV
+2026-05-06,NYSE Arca,US,Health Care (XLV),145.40,yahoo:XLV
+2026-05-07,NYSE Arca,US,Health Care (XLV),144.72,yahoo:XLV
+2026-05-08,NYSE Arca,US,Health Care (XLV),143.49,yahoo:XLV
+2026-05-11,NYSE Arca,US,Health Care (XLV),143.04,yahoo:XLV
+2026-05-12,NYSE Arca,US,Health Care (XLV),145.85,yahoo:XLV
+2026-05-13,NYSE Arca,US,Health Care (XLV),146.71,yahoo:XLV
+2026-05-14,NYSE Arca,US,Health Care (XLV),146.63,yahoo:XLV
+2026-05-15,NYSE Arca,US,Health Care (XLV),145.10,yahoo:XLV
+2026-05-18,NYSE Arca,US,Health Care (XLV),145.72,yahoo:XLV
+2026-05-19,NYSE Arca,US,Health Care (XLV),147.32,yahoo:XLV
+2026-05-20,NYSE Arca,US,Health Care (XLV),147.13,yahoo:XLV
+2026-05-21,NYSE Arca,US,Health Care (XLV),148.15,yahoo:XLV
+2026-05-22,NYSE Arca,US,Health Care (XLV),149.89,yahoo:XLV
+2026-05-26,NYSE Arca,US,Health Care (XLV),148.51,yahoo:XLV
+2026-05-27,NYSE Arca,US,Health Care (XLV),148.79,yahoo:XLV
+2026-05-28,NYSE Arca,US,Health Care (XLV),150.88,yahoo:XLV
+2026-05-29,NYSE Arca,US,Health Care (XLV),149.47,yahoo:XLV
+2026-06-01,NYSE Arca,US,Health Care (XLV),147.84,yahoo:XLV
+2026-06-02,NYSE Arca,US,Health Care (XLV),146.40,yahoo:XLV
+2026-06-03,NYSE Arca,US,Health Care (XLV),147.55,yahoo:XLV
+2026-06-04,NYSE Arca,US,Health Care (XLV),152.08,yahoo:XLV
+2026-06-05,NYSE Arca,US,Health Care (XLV),153.01,yahoo:XLV
+2026-06-08,NYSE Arca,US,Health Care (XLV),152.65,yahoo:XLV
+2026-06-09,NYSE Arca,US,Health Care (XLV),154.57,yahoo:XLV
+2026-06-10,NYSE Arca,US,Health Care (XLV),152.85,yahoo:XLV
+2026-06-11,NYSE Arca,US,Health Care (XLV),154.09,yahoo:XLV
+2026-06-12,NYSE Arca,US,Health Care (XLV),153.81,yahoo:XLV
+2026-06-15,NYSE Arca,US,Health Care (XLV),152.89,yahoo:XLV
+2026-06-16,NYSE Arca,US,Health Care (XLV),152.94,yahoo:XLV
+2026-06-17,NYSE Arca,US,Health Care (XLV),150.71,yahoo:XLV
+2026-06-18,NYSE Arca,US,Health Care (XLV),149.40,yahoo:XLV
+2026-06-22,NYSE Arca,US,Health Care (XLV),150.06,yahoo:XLV
+2026-06-23,NYSE Arca,US,Health Care (XLV),152.18,yahoo:XLV
+2026-06-24,NYSE Arca,US,Health Care (XLV),153.35,yahoo:XLV
+2026-06-25,NYSE Arca,US,Health Care (XLV),155.63,yahoo:XLV
+2026-06-26,NYSE Arca,US,Health Care (XLV),160.34,yahoo:XLV
+2026-06-29,NYSE Arca,US,Health Care (XLV),160.74,yahoo:XLV
+2026-06-30,NYSE Arca,US,Health Care (XLV),158.66,yahoo:XLV
+2026-07-01,NYSE Arca,US,Health Care (XLV),159.54,yahoo:XLV
+2026-07-02,NYSE Arca,US,Health Care (XLV),163.74,yahoo:XLV
+2026-07-06,NYSE Arca,US,Health Care (XLV),161.96,yahoo:XLV
+2026-07-07,NYSE Arca,US,Health Care (XLV),164.44,yahoo:XLV
+2026-07-08,NYSE Arca,US,Health Care (XLV),162.30,yahoo:XLV
+2026-07-09,NYSE Arca,US,Health Care (XLV),162.17,yahoo:XLV
+2026-07-10,NYSE Arca,US,Health Care (XLV),160.84,yahoo:XLV
+2026-07-13,NYSE Arca,US,Health Care (XLV),161.41,yahoo:XLV
+2026-07-14,NYSE Arca,US,Health Care (XLV),158.29,yahoo:XLV
+2026-07-15,NYSE Arca,US,Health Care (XLV),158.29,yahoo:XLV
+2026-07-16,NYSE Arca,US,Health Care (XLV),161.80,yahoo:XLV
+2026-07-17,NYSE Arca,US,Health Care (XLV),161.09,yahoo:XLV
+2026-07-20,NYSE Arca,US,Health Care (XLV),159.25,yahoo:XLV
+2026-07-21,NYSE Arca,US,Health Care (XLV),160.25,yahoo:XLV
+2026-07-22,NYSE Arca,US,Health Care (XLV),159.43,yahoo:XLV
+2026-07-23,NYSE Arca,US,Health Care (XLV),161.44,yahoo:XLV
+2026-07-24,NYSE Arca,US,Health Care (XLV),162.57,yahoo:XLV
+2026-07-27,NYSE Arca,US,Health Care (XLV),163.40,yahoo:XLV
+2026-07-28,NYSE Arca,US,Health Care (XLV),167.26,yahoo:XLV
+2026-07-29,NYSE Arca,US,Health Care (XLV),166.24,yahoo:XLV
+2026-07-30,NYSE Arca,US,Health Care (XLV),163.52,yahoo:XLV
+2026-07-31,NYSE Arca,US,Health Care (XLV),162.55,yahoo:XLV
+2026-08-03,NYSE Arca,US,Health Care (XLV),162.24,yahoo:XLV
+2026-08-04,NYSE Arca,US,Health Care (XLV),162.10,yahoo:XLV
+2026-08-05,NYSE Arca,US,Health Care (XLV),164.16,yahoo:XLV
+2026-08-06,NYSE Arca,US,Health Care (XLV),164.45,yahoo:XLV
+2026-08-07,NYSE Arca,US,Health Care (XLV),165.68,yahoo:XLV
+2026-08-10,NYSE Arca,US,Health Care (XLV),168.44,yahoo:XLV
+2026-08-11,NYSE Arca,US,Health Care (XLV),168.01,yahoo:XLV
+2026-08-12,NYSE Arca,US,Health Care (XLV),168.44,yahoo:XLV
+2026-08-13,NYSE Arca,US,Health Care (XLV),168.38,yahoo:XLV
+2026-08-14,NYSE Arca,US,Health Care (XLV),167.37,yahoo:XLV
+2026-08-17,NYSE Arca,US,Health Care (XLV),167.05,yahoo:XLV
+2026-08-18,NYSE Arca,US,Health Care (XLV),169.73,yahoo:XLV
+2026-08-19,NYSE Arca,US,Health Care (XLV),175.68,yahoo:XLV
+2026-08-20,NYSE Arca,US,Health Care (XLV),172.39,yahoo:XLV
+2026-08-21,NYSE Arca,US,Health Care (XLV),174.62,yahoo:XLV
+2026-08-24,NYSE Arca,US,Health Care (XLV),174.70,yahoo:XLV
+2026-08-25,NYSE Arca,US,Health Care (XLV),175.29,yahoo:XLV
+2026-08-26,NYSE Arca,US,Health Care (XLV),173.54,yahoo:XLV
+2026-08-27,NYSE Arca,US,Health Care (XLV),171.58,yahoo:XLV
+2026-08-28,NYSE Arca,US,Health Care (XLV),171.16,yahoo:XLV
+2026-08-31,NYSE Arca,US,Health Care (XLV),170.54,yahoo:XLV
+2026-09-01,NYSE Arca,US,Health Care (XLV),171.67,yahoo:XLV
+2026-09-02,NYSE Arca,US,Health Care (XLV),172.95,yahoo:XLV
+2026-09-03,NYSE Arca,US,Health Care (XLV),173.26,yahoo:XLV
+2026-09-04,NYSE Arca,US,Health Care (XLV),171.45,yahoo:XLV
+2026-09-08,NYSE Arca,US,Health Care (XLV),167.13,yahoo:XLV
+2026-09-09,NYSE Arca,US,Health Care (XLV),166.58,yahoo:XLV
+2026-09-10,NYSE Arca,US,Health Care (XLV),165.66,yahoo:XLV
+2026-09-11,NYSE Arca,US,Health Care (XLV),165.36,yahoo:XLV
+2026-09-14,NYSE Arca,US,Health Care (XLV),167.75,yahoo:XLV
+2026-09-15,NYSE Arca,US,Health Care (XLV),167.66,yahoo:XLV
+2026-09-16,NYSE Arca,US,Health Care (XLV),167.77,yahoo:XLV
+2026-09-17,NYSE Arca,US,Health Care (XLV),168.81,yahoo:XLV
+2026-09-18,NYSE Arca,US,Health Care (XLV),168.39,yahoo:XLV
+2026-09-21,NYSE Arca,US,Health Care (XLV),169.01,yahoo:XLV
+2026-09-22,NYSE Arca,US,Health Care (XLV),169.89,yahoo:XLV
+2026-09-23,NYSE Arca,US,Health Care (XLV),168.80,yahoo:XLV
+2026-09-24,NYSE Arca,US,Health Care (XLV),169.87,yahoo:XLV
+2026-09-25,NYSE Arca,US,Health Care (XLV),170.70,yahoo:XLV
+2026-09-28,NYSE Arca,US,Health Care (XLV),171.26,yahoo:XLV
+2026-09-29,NYSE Arca,US,Health Care (XLV),170.73,yahoo:XLV
+2026-09-30,NYSE Arca,US,Health Care (XLV),168.42,yahoo:XLV
+2026-10-01,NYSE Arca,US,Health Care (XLV),166.20,yahoo:XLV
+2026-10-02,NYSE Arca,US,Health Care (XLV),166.18,yahoo:XLV
+2026-10-05,NYSE Arca,US,Health Care (XLV),167.37,yahoo:XLV
+2026-10-06,NYSE Arca,US,Health Care (XLV),167.09,yahoo:XLV
+2026-10-07,NYSE Arca,US,Health Care (XLV),168.81,yahoo:XLV
+2026-10-08,NYSE Arca,US,Health Care (XLV),168.16,yahoo:XLV
+2026-10-09,NYSE Arca,US,Health Care (XLV),170.81,yahoo:XLV
+2026-10-12,NYSE Arca,US,Health Care (XLV),171.99,yahoo:XLV
+2026-10-13,NYSE Arca,US,Health Care (XLV),169.66,yahoo:XLV
+2026-10-14,NYSE Arca,US,Health Care (XLV),173.96,yahoo:XLV
+2026-10-15,NYSE Arca,US,Health Care (XLV),177.19,yahoo:XLV
+2026-10-16,NYSE Arca,US,Health Care (XLV),176.71,yahoo:XLV
+2026-10-19,NYSE Arca,US,Health Care (XLV),175.65,yahoo:XLV
+2026-10-20,NYSE Arca,US,Health Care (XLV),179.82,yahoo:XLV
+2026-10-21,NYSE Arca,US,Health Care (XLV),178.94,yahoo:XLV
+2026-10-22,NYSE Arca,US,Health Care (XLV),181.30,yahoo:XLV
+2026-10-23,NYSE Arca,US,Health Care (XLV),179.28,yahoo:XLV
+2026-10-26,NYSE Arca,US,Health Care (XLV),179.28,yahoo:XLV
+2026-10-27,NYSE Arca,US,Health Care (XLV),179.18,yahoo:XLV
+2026-10-28,NYSE Arca,US,Health Care (XLV),179.72,yahoo:XLV
+2026-10-29,NYSE Arca,US,Health Care (XLV),184.04,yahoo:XLV
+2026-10-30,NYSE Arca,US,Health Care (XLV),184.87,yahoo:XLV
+2026-11-02,NYSE Arca,US,Health Care (XLV),184.60,yahoo:XLV
+2026-11-03,NYSE Arca,US,Health Care (XLV),184.02,yahoo:XLV
+2026-11-04,NYSE Arca,US,Health Care (XLV),189.66,yahoo:XLV
+2026-11-05,NYSE Arca,US,Health Care (XLV),184.91,yahoo:XLV
+2026-11-06,NYSE Arca,US,Health Care (XLV),184.80,yahoo:XLV
+2026-11-09,NYSE Arca,US,Health Care (XLV),188.33,yahoo:XLV
+2026-11-10,NYSE Arca,US,Health Care (XLV),188.88,yahoo:XLV
+2026-11-11,NYSE Arca,US,Health Care (XLV),188.95,yahoo:XLV
+2026-11-12,NYSE Arca,US,Health Care (XLV),187.83,yahoo:XLV
+2026-11-13,NYSE Arca,US,Health Care (XLV),188.85,yahoo:XLV
+2026-11-16,NYSE Arca,US,Health Care (XLV),187.88,yahoo:XLV
+2026-11-17,NYSE Arca,US,Health Care (XLV),185.24,yahoo:XLV
+2026-11-18,NYSE Arca,US,Health Care (XLV),181.17,yahoo:XLV
+2026-11-19,NYSE Arca,US,Health Care (XLV),177.46,yahoo:XLV
+2026-11-20,NYSE Arca,US,Health Care (XLV),177.24,yahoo:XLV
+2026-11-23,NYSE Arca,US,Health Care (XLV),179.42,yahoo:XLV
+2026-11-24,NYSE Arca,US,Health Care (XLV),184.72,yahoo:XLV
+2026-11-25,NYSE Arca,US,Health Care (XLV),183.68,yahoo:XLV
+2026-11-27,NYSE Arca,US,Health Care (XLV),184.20,yahoo:XLV
+2026-11-30,NYSE Arca,US,Health Care (XLV),183.30,yahoo:XLV
+2026-12-01,NYSE Arca,US,Health Care (XLV),180.79,yahoo:XLV
+2026-12-02,NYSE Arca,US,Health Care (XLV),183.84,yahoo:XLV
+2026-12-03,NYSE Arca,US,Health Care (XLV),182.52,yahoo:XLV
+2026-12-04,NYSE Arca,US,Health Care (XLV),185.38,yahoo:XLV
+2026-12-07,NYSE Arca,US,Health Care (XLV),185.34,yahoo:XLV
+2026-12-08,NYSE Arca,US,Health Care (XLV),185.10,yahoo:XLV
+2026-12-09,NYSE Arca,US,Health Care (XLV),183.81,yahoo:XLV
+2026-12-10,NYSE Arca,US,Health Care (XLV),179.64,yahoo:XLV
+2026-12-11,NYSE Arca,US,Health Care (XLV),179.46,yahoo:XLV
+2025-12-31,NYSE Arca,US,Industrials (XLI),155.12,yahoo:XLI
+2026-01-02,NYSE Arca,US,Industrials (XLI),157.98,yahoo:XLI
+2026-01-05,NYSE Arca,US,Industrials (XLI),159.85,yahoo:XLI
+2026-01-06,NYSE Arca,US,Industrials (XLI),162.02,yahoo:XLI
+2026-01-07,NYSE Arca,US,Industrials (XLI),158.97,yahoo:XLI
+2026-01-08,NYSE Arca,US,Industrials (XLI),160.17,yahoo:XLI
+2026-01-09,NYSE Arca,US,Industrials (XLI),161.93,yahoo:XLI
+2026-01-12,NYSE Arca,US,Industrials (XLI),163.17,yahoo:XLI
+2026-01-13,NYSE Arca,US,Industrials (XLI),164.01,yahoo:XLI
+2026-01-14,NYSE Arca,US,Industrials (XLI),164.27,yahoo:XLI
+2026-01-15,NYSE Arca,US,Industrials (XLI),165.78,yahoo:XLI
+2026-01-16,NYSE Arca,US,Industrials (XLI),166.90,yahoo:XLI
+2026-01-20,NYSE Arca,US,Industrials (XLI),163.53,yahoo:XLI
+2026-01-21,NYSE Arca,US,Industrials (XLI),166.36,yahoo:XLI
+2026-01-22,NYSE Arca,US,Industrials (XLI),165.50,yahoo:XLI
+2026-01-23,NYSE Arca,US,Industrials (XLI),164.22,yahoo:XLI
+2026-01-26,NYSE Arca,US,Industrials (XLI),164.38,yahoo:XLI
+2026-01-27,NYSE Arca,US,Industrials (XLI),165.06,yahoo:XLI
+2026-01-28,NYSE Arca,US,Industrials (XLI),164.14,yahoo:XLI
+2026-01-29,NYSE Arca,US,Industrials (XLI),165.86,yahoo:XLI
+2026-01-30,NYSE Arca,US,Industrials (XLI),165.44,yahoo:XLI
+2026-02-02,NYSE Arca,US,Industrials (XLI),167.53,yahoo:XLI
+2026-02-03,NYSE Arca,US,Industrials (XLI),168.94,yahoo:XLI
+2026-02-04,NYSE Arca,US,Industrials (XLI),169.39,yahoo:XLI
+2026-02-05,NYSE Arca,US,Industrials (XLI),168.37,yahoo:XLI
+2026-02-06,NYSE Arca,US,Industrials (XLI),173.18,yahoo:XLI
+2026-02-09,NYSE Arca,US,Industrials (XLI),173.70,yahoo:XLI
+2026-02-10,NYSE Arca,US,Industrials (XLI),173.91,yahoo:XLI
+2026-02-11,NYSE Arca,US,Industrials (XLI),174.84,yahoo:XLI
+2026-02-12,NYSE Arca,US,Industrials (XLI),172.75,yahoo:XLI
+2026-02-13,NYSE Arca,US,Industrials (XLI),174.17,yahoo:XLI
+2026-02-17,NYSE Arca,US,Industrials (XLI),175.08,yahoo:XLI
+2026-02-18,NYSE Arca,US,Industrials (XLI),175.04,yahoo:XLI
+2026-02-19,NYSE Arca,US,Industrials (XLI),176.34,yahoo:XLI
+2026-02-20,NYSE Arca,US,Industrials (XLI),177.23,yahoo:XLI
+2026-02-23,NYSE Arca,US,Industrials (XLI),174.83,yahoo:XLI
+2026-02-24,NYSE Arca,US,Industrials (XLI),176.98,yahoo:XLI
+2026-02-25,NYSE Arca,US,Industrials (XLI),175.60,yahoo:XLI
+2026-02-26,NYSE Arca,US,Industrials (XLI),176.70,yahoo:XLI
+2026-02-27,NYSE Arca,US,Industrials (XLI),177.14,yahoo:XLI
+2026-03-02,NYSE Arca,US,Industrials (XLI),178.90,yahoo:XLI
+2026-03-03,NYSE Arca,US,Industrials (XLI),175.44,yahoo:XLI
+2026-03-04,NYSE Arca,US,Industrials (XLI),175.97,yahoo:XLI
+2026-03-05,NYSE Arca,US,Industrials (XLI),172.06,yahoo:XLI
+2026-03-06,NYSE Arca,US,Industrials (XLI),169.94,yahoo:XLI
+2026-03-09,NYSE Arca,US,Industrials (XLI),170.94,yahoo:XLI
+2026-03-10,NYSE Arca,US,Industrials (XLI),170.02,yahoo:XLI
+2026-03-11,NYSE Arca,US,Industrials (XLI),169.49,yahoo:XLI
+2026-03-12,NYSE Arca,US,Industrials (XLI),165.24,yahoo:XLI
+2026-03-13,NYSE Arca,US,Industrials (XLI),164.65,yahoo:XLI
+2026-03-16,NYSE Arca,US,Industrials (XLI),166.06,yahoo:XLI
+2026-03-17,NYSE Arca,US,Industrials (XLI),166.50,yahoo:XLI
+2026-03-18,NYSE Arca,US,Industrials (XLI),165.18,yahoo:XLI
+2026-03-19,NYSE Arca,US,Industrials (XLI),164.06,yahoo:XLI
+2026-03-20,NYSE Arca,US,Industrials (XLI),161.67,yahoo:XLI
+2026-03-23,NYSE Arca,US,Industrials (XLI),163.05,yahoo:XLI
+2026-03-24,NYSE Arca,US,Industrials (XLI),164.00,yahoo:XLI
+2026-03-25,NYSE Arca,US,Industrials (XLI),165.10,yahoo:XLI
+2026-03-26,NYSE Arca,US,Industrials (XLI),161.27,yahoo:XLI
+2026-03-27,NYSE Arca,US,Industrials (XLI),159.20,yahoo:XLI
+2026-03-30,NYSE Arca,US,Industrials (XLI),156.61,yahoo:XLI
+2026-03-31,NYSE Arca,US,Industrials (XLI),161.73,yahoo:XLI
+2026-04-01,NYSE Arca,US,Industrials (XLI),164.43,yahoo:XLI
+2026-04-02,NYSE Arca,US,Industrials (XLI),163.77,yahoo:XLI
+2026-04-06,NYSE Arca,US,Industrials (XLI),164.61,yahoo:XLI
+2026-04-07,NYSE Arca,US,Industrials (XLI),164.28,yahoo:XLI
+2026-04-08,NYSE Arca,US,Industrials (XLI),170.44,yahoo:XLI
+2026-04-09,NYSE Arca,US,Industrials (XLI),172.19,yahoo:XLI
+2026-04-10,NYSE Arca,US,Industrials (XLI),171.52,yahoo:XLI
+2026-04-13,NYSE Arca,US,Industrials (XLI),172.73,yahoo:XLI
+2026-04-14,NYSE Arca,US,Industrials (XLI),173.35,yahoo:XLI
+2026-04-15,NYSE Arca,US,Industrials (XLI),171.18,yahoo:XLI
+2026-04-16,NYSE Arca,US,Industrials (XLI),170.33,yahoo:XLI
+2026-04-17,NYSE Arca,US,Industrials (XLI),173.51,yahoo:XLI
+2026-04-20,NYSE Arca,US,Industrials (XLI),173.90,yahoo:XLI
+2026-04-21,NYSE Arca,US,Industrials (XLI),171.44,yahoo:XLI
+2026-04-22,NYSE Arca,US,Industrials (XLI),171.04,yahoo:XLI
+2026-04-23,NYSE Arca,US,Industrials (XLI),174.07,yahoo:XLI
+2026-04-24,NYSE Arca,US,Industrials (XLI),172.47,yahoo:XLI
+2026-04-27,NYSE Arca,US,Industrials (XLI),172.51,yahoo:XLI
+2026-04-28,NYSE Arca,US,Industrials (XLI),170.98,yahoo:XLI
+2026-04-29,NYSE Arca,US,Industrials (XLI),169.93,yahoo:XLI
+2026-04-30,NYSE Arca,US,Industrials (XLI),174.58,yahoo:XLI
+2026-05-01,NYSE Arca,US,Industrials (XLI),172.96,yahoo:XLI
+2026-05-04,NYSE Arca,US,Industrials (XLI),170.98,yahoo:XLI
+2026-05-05,NYSE Arca,US,Industrials (XLI),172.41,yahoo:XLI
+2026-05-06,NYSE Arca,US,Industrials (XLI),176.87,yahoo:XLI
+2026-05-07,NYSE Arca,US,Industrials (XLI),174.00,yahoo:XLI
+2026-05-08,NYSE Arca,US,Industrials (XLI),173.20,yahoo:XLI
+2026-05-11,NYSE Arca,US,Industrials (XLI),175.04,yahoo:XLI
+2026-05-12,NYSE Arca,US,Industrials (XLI),174.35,yahoo:XLI
+2026-05-13,NYSE Arca,US,Industrials (XLI),173.62,yahoo:XLI
+2026-05-14,NYSE Arca,US,Industrials (XLI),174.51,yahoo:XLI
+2026-05-15,NYSE Arca,US,Industrials (XLI),171.40,yahoo:XLI
+2026-05-18,NYSE Arca,US,Industrials (XLI),170.75,yahoo:XLI
+2026-05-19,NYSE Arca,US,Industrials (XLI),168.74,yahoo:XLI
+2026-05-20,NYSE Arca,US,Industrials (XLI),170.73,yahoo:XLI
+2026-05-21,NYSE Arca,US,Industrials (XLI),170.53,yahoo:XLI
+2026-05-22,NYSE Arca,US,Industrials (XLI),171.77,yahoo:XLI
+2026-05-26,NYSE Arca,US,Industrials (XLI),174.30,yahoo:XLI
+2026-05-27,NYSE Arca,US,Industrials (XLI),174.30,yahoo:XLI
+2026-05-28,NYSE Arca,US,Industrials (XLI),173.80,yahoo:XLI
+2026-05-29,NYSE Arca,US,Industrials (XLI),173.13,yahoo:XLI
+2026-06-01,NYSE Arca,US,Industrials (XLI),172.40,yahoo:XLI
+2026-06-02,NYSE Arca,US,Industrials (XLI),174.19,yahoo:XLI
+2026-06-03,NYSE Arca,US,Industrials (XLI),174.05,yahoo:XLI
+2026-06-04,NYSE Arca,US,Industrials (XLI),176.16,yahoo:XLI
+2026-06-05,NYSE Arca,US,Industrials (XLI),174.18,yahoo:XLI
+2026-06-08,NYSE Arca,US,Industrials (XLI),173.63,yahoo:XLI
+2026-06-09,NYSE Arca,US,Industrials (XLI),175.60,yahoo:XLI
+2026-06-10,NYSE Arca,US,Industrials (XLI),169.66,yahoo:XLI
+2026-06-11,NYSE Arca,US,Industrials (XLI),175.15,yahoo:XLI
+2026-06-12,NYSE Arca,US,Industrials (XLI),176.18,yahoo:XLI
+2026-06-15,NYSE Arca,US,Industrials (XLI),178.68,yahoo:XLI
+2026-06-16,NYSE Arca,US,Industrials (XLI),179.85,yahoo:XLI
+2026-06-17,NYSE Arca,US,Industrials (XLI),179.60,yahoo:XLI
+2026-06-18,NYSE Arca,US,Industrials (XLI),180.91,yahoo:XLI
+2026-06-22,NYSE Arca,US,Industrials (XLI),181.80,yahoo:XLI
+2026-06-23,NYSE Arca,US,Industrials (XLI),178.15,yahoo:XLI
+2026-06-24,NYSE Arca,US,Industrials (XLI),180.21,yahoo:XLI
+2026-06-25,NYSE Arca,US,Industrials (XLI),184.12,yahoo:XLI
+2026-06-26,NYSE Arca,US,Industrials (XLI),181.20,yahoo:XLI
+2026-06-29,NYSE Arca,US,Industrials (XLI),182.76,yahoo:XLI
+2026-06-30,NYSE Arca,US,Industrials (XLI),185.23,yahoo:XLI
+2026-07-01,NYSE Arca,US,Industrials (XLI),183.36,yahoo:XLI
+2026-07-02,NYSE Arca,US,Industrials (XLI),183.91,yahoo:XLI
+2026-07-06,NYSE Arca,US,Industrials (XLI),185.56,yahoo:XLI
+2026-07-07,NYSE Arca,US,Industrials (XLI),182.38,yahoo:XLI
+2026-07-08,NYSE Arca,US,Industrials (XLI),180.42,yahoo:XLI
+2026-07-09,NYSE Arca,US,Industrials (XLI),181.11,yahoo:XLI
+2026-07-10,NYSE Arca,US,Industrials (XLI),181.92,yahoo:XLI
+2026-07-13,NYSE Arca,US,Industrials (XLI),180.37,yahoo:XLI
+2026-07-14,NYSE Arca,US,Industrials (XLI),180.45,yahoo:XLI
+2026-07-15,NYSE Arca,US,Industrials (XLI),180.06,yahoo:XLI
+2026-07-16,NYSE Arca,US,Industrials (XLI),180.15,yahoo:XLI
+2026-07-17,NYSE Arca,US,Industrials (XLI),179.41,yahoo:XLI
+2026-07-20,NYSE Arca,US,Industrials (XLI),178.12,yahoo:XLI
+2026-07-21,NYSE Arca,US,Industrials (XLI),178.66,yahoo:XLI
+2026-07-22,NYSE Arca,US,Industrials (XLI),178.85,yahoo:XLI
+2026-07-23,NYSE Arca,US,Industrials (XLI),181.94,yahoo:XLI
+2026-07-24,NYSE Arca,US,Industrials (XLI),182.66,yahoo:XLI
+2026-07-27,NYSE Arca,US,Industrials (XLI),183.20,yahoo:XLI
+2026-07-28,NYSE Arca,US,Industrials (XLI),182.49,yahoo:XLI
+2026-07-29,NYSE Arca,US,Industrials (XLI),176.66,yahoo:XLI
+2026-07-30,NYSE Arca,US,Industrials (XLI),178.39,yahoo:XLI
+2026-07-31,NYSE Arca,US,Industrials (XLI),179.84,yahoo:XLI
+2026-08-03,NYSE Arca,US,Industrials (XLI),183.16,yahoo:XLI
+2026-08-04,NYSE Arca,US,Industrials (XLI),186.40,yahoo:XLI
+2026-08-05,NYSE Arca,US,Industrials (XLI),186.35,yahoo:XLI
+2026-08-06,NYSE Arca,US,Industrials (XLI),184.76,yahoo:XLI
+2026-08-07,NYSE Arca,US,Industrials (XLI),185.18,yahoo:XLI
+2026-08-10,NYSE Arca,US,Industrials (XLI),184.60,yahoo:XLI
+2026-08-11,NYSE Arca,US,Industrials (XLI),185.70,yahoo:XLI
+2026-08-12,NYSE Arca,US,Industrials (XLI),185.88,yahoo:XLI
+2026-08-13,NYSE Arca,US,Industrials (XLI),185.79,yahoo:XLI
+2026-08-14,NYSE Arca,US,Industrials (XLI),186.51,yahoo:XLI
+2026-08-17,NYSE Arca,US,Industrials (XLI),186.32,yahoo:XLI
+2026-08-18,NYSE Arca,US,Industrials (XLI),183.57,yahoo:XLI
+2026-08-19,NYSE Arca,US,Industrials (XLI),181.95,yahoo:XLI
+2026-08-20,NYSE Arca,US,Industrials (XLI),179.77,yahoo:XLI
+2026-08-21,NYSE Arca,US,Industrials (XLI),180.25,yahoo:XLI
+2026-08-24,NYSE Arca,US,Industrials (XLI),179.00,yahoo:XLI
+2026-08-25,NYSE Arca,US,Industrials (XLI),178.40,yahoo:XLI
+2026-08-26,NYSE Arca,US,Industrials (XLI),180.34,yahoo:XLI
+2026-08-27,NYSE Arca,US,Industrials (XLI),178.80,yahoo:XLI
+2026-08-28,NYSE Arca,US,Industrials (XLI),177.14,yahoo:XLI
+2026-08-31,NYSE Arca,US,Industrials (XLI),175.13,yahoo:XLI
+2026-09-01,NYSE Arca,US,Industrials (XLI),172.73,yahoo:XLI
+2026-09-02,NYSE Arca,US,Industrials (XLI),172.78,yahoo:XLI
+2026-09-03,NYSE Arca,US,Industrials (XLI),174.56,yahoo:XLI
+2026-09-04,NYSE Arca,US,Industrials (XLI),175.27,yahoo:XLI
+2026-09-08,NYSE Arca,US,Industrials (XLI),174.42,yahoo:XLI
+2026-09-09,NYSE Arca,US,Industrials (XLI),171.79,yahoo:XLI
+2026-09-10,NYSE Arca,US,Industrials (XLI),170.55,yahoo:XLI
+2026-09-11,NYSE Arca,US,Industrials (XLI),172.37,yahoo:XLI
+2026-09-14,NYSE Arca,US,Industrials (XLI),169.93,yahoo:XLI
+2026-09-15,NYSE Arca,US,Industrials (XLI),168.85,yahoo:XLI
+2026-09-16,NYSE Arca,US,Industrials (XLI),168.71,yahoo:XLI
+2026-09-17,NYSE Arca,US,Industrials (XLI),169.01,yahoo:XLI
+2026-09-18,NYSE Arca,US,Industrials (XLI),169.75,yahoo:XLI
+2026-09-21,NYSE Arca,US,Industrials (XLI),169.98,yahoo:XLI
+2026-09-22,NYSE Arca,US,Industrials (XLI),170.27,yahoo:XLI
+2026-09-23,NYSE Arca,US,Industrials (XLI),170.10,yahoo:XLI
+2026-09-24,NYSE Arca,US,Industrials (XLI),168.83,yahoo:XLI
+2026-09-25,NYSE Arca,US,Industrials (XLI),170.43,yahoo:XLI
+2026-09-28,NYSE Arca,US,Industrials (XLI),168.78,yahoo:XLI
+2026-09-29,NYSE Arca,US,Industrials (XLI),169.13,yahoo:XLI
+2026-09-30,NYSE Arca,US,Industrials (XLI),166.98,yahoo:XLI
+2026-10-01,NYSE Arca,US,Industrials (XLI),168.64,yahoo:XLI
+2026-10-02,NYSE Arca,US,Industrials (XLI),169.95,yahoo:XLI
+2026-10-05,NYSE Arca,US,Industrials (XLI),170.10,yahoo:XLI
+2026-10-06,NYSE Arca,US,Industrials (XLI),171.58,yahoo:XLI
+2026-10-07,NYSE Arca,US,Industrials (XLI),167.84,yahoo:XLI
+2026-10-08,NYSE Arca,US,Industrials (XLI),168.40,yahoo:XLI
+2026-10-09,NYSE Arca,US,Industrials (XLI),169.25,yahoo:XLI
+2026-10-12,NYSE Arca,US,Industrials (XLI),169.15,yahoo:XLI
+2026-10-13,NYSE Arca,US,Industrials (XLI),168.67,yahoo:XLI
+2026-10-14,NYSE Arca,US,Industrials (XLI),167.04,yahoo:XLI
+2026-10-15,NYSE Arca,US,Industrials (XLI),167.89,yahoo:XLI
+2026-10-16,NYSE Arca,US,Industrials (XLI),167.76,yahoo:XLI
+2026-10-19,NYSE Arca,US,Industrials (XLI),166.68,yahoo:XLI
+2026-10-20,NYSE Arca,US,Industrials (XLI),166.80,yahoo:XLI
+2026-10-21,NYSE Arca,US,Industrials (XLI),168.31,yahoo:XLI
+2026-10-22,NYSE Arca,US,Industrials (XLI),166.73,yahoo:XLI
+2026-10-23,NYSE Arca,US,Industrials (XLI),164.62,yahoo:XLI
+2026-10-26,NYSE Arca,US,Industrials (XLI),166.96,yahoo:XLI
+2026-10-27,NYSE Arca,US,Industrials (XLI),167.92,yahoo:XLI
+2026-10-28,NYSE Arca,US,Industrials (XLI),168.49,yahoo:XLI
+2026-10-29,NYSE Arca,US,Industrials (XLI),170.13,yahoo:XLI
+2026-10-30,NYSE Arca,US,Industrials (XLI),167.40,yahoo:XLI
+2026-11-02,NYSE Arca,US,Industrials (XLI),169.71,yahoo:XLI
+2026-11-03,NYSE Arca,US,Industrials (XLI),171.32,yahoo:XLI
+2026-11-04,NYSE Arca,US,Industrials (XLI),169.46,yahoo:XLI
+2026-11-05,NYSE Arca,US,Industrials (XLI),162.47,yahoo:XLI
+2026-11-06,NYSE Arca,US,Industrials (XLI),162.67,yahoo:XLI
+2026-11-09,NYSE Arca,US,Industrials (XLI),168.89,yahoo:XLI
+2026-11-10,NYSE Arca,US,Industrials (XLI),168.73,yahoo:XLI
+2026-11-11,NYSE Arca,US,Industrials (XLI),170.97,yahoo:XLI
+2026-11-12,NYSE Arca,US,Industrials (XLI),169.44,yahoo:XLI
+2026-11-13,NYSE Arca,US,Industrials (XLI),168.78,yahoo:XLI
+2026-11-16,NYSE Arca,US,Industrials (XLI),165.66,yahoo:XLI
+2026-11-17,NYSE Arca,US,Industrials (XLI),164.75,yahoo:XLI
+2026-11-18,NYSE Arca,US,Industrials (XLI),164.66,yahoo:XLI
+2026-11-19,NYSE Arca,US,Industrials (XLI),161.36,yahoo:XLI
+2026-11-20,NYSE Arca,US,Industrials (XLI),156.37,yahoo:XLI
+2026-11-23,NYSE Arca,US,Industrials (XLI),162.47,yahoo:XLI
+2026-11-24,NYSE Arca,US,Industrials (XLI),161.61,yahoo:XLI
+2026-11-25,NYSE Arca,US,Industrials (XLI),162.95,yahoo:XLI
+2026-11-27,NYSE Arca,US,Industrials (XLI),165.56,yahoo:XLI
+2026-11-30,NYSE Arca,US,Industrials (XLI),166.95,yahoo:XLI
+2026-12-01,NYSE Arca,US,Industrials (XLI),170.02,yahoo:XLI
+2026-12-02,NYSE Arca,US,Industrials (XLI),170.88,yahoo:XLI
+2026-12-03,NYSE Arca,US,Industrials (XLI),172.30,yahoo:XLI
+2026-12-04,NYSE Arca,US,Industrials (XLI),170.65,yahoo:XLI
+2026-12-07,NYSE Arca,US,Industrials (XLI),166.91,yahoo:XLI
+2026-12-08,NYSE Arca,US,Industrials (XLI),166.77,yahoo:XLI
+2026-12-09,NYSE Arca,US,Industrials (XLI),168.58,yahoo:XLI
+2026-12-10,NYSE Arca,US,Industrials (XLI),162.46,yahoo:XLI
+2026-12-11,NYSE Arca,US,Industrials (XLI),163.53,yahoo:XLI
+2025-12-31,NYSE Arca,US,Materials (XLB),45.35,yahoo:XLB
+2026-01-02,NYSE Arca,US,Materials (XLB),46.12,yahoo:XLB
+2026-01-05,NYSE Arca,US,Materials (XLB),46.58,yahoo:XLB
+2026-01-06,NYSE Arca,US,Materials (XLB),47.50,yahoo:XLB
+2026-01-07,NYSE Arca,US,Materials (XLB),46.68,yahoo:XLB
+2026-01-08,NYSE Arca,US,Materials (XLB),47.50,yahoo:XLB
+2026-01-09,NYSE Arca,US,Materials (XLB),48.26,yahoo:XLB
+2026-01-12,NYSE Arca,US,Materials (XLB),48.52,yahoo:XLB
+2026-01-13,NYSE Arca,US,Materials (XLB),48.73,yahoo:XLB
+2026-01-14,NYSE Arca,US,Materials (XLB),48.75,yahoo:XLB
+2026-01-15,NYSE Arca,US,Materials (XLB),48.96,yahoo:XLB
+2026-01-16,NYSE Arca,US,Materials (XLB),48.68,yahoo:XLB
+2026-01-20,NYSE Arca,US,Materials (XLB),48.19,yahoo:XLB
+2026-01-21,NYSE Arca,US,Materials (XLB),49.24,yahoo:XLB
+2026-01-22,NYSE Arca,US,Materials (XLB),49.52,yahoo:XLB
+2026-01-23,NYSE Arca,US,Materials (XLB),49.97,yahoo:XLB
+2026-01-26,NYSE Arca,US,Materials (XLB),50.03,yahoo:XLB
+2026-01-27,NYSE Arca,US,Materials (XLB),49.98,yahoo:XLB
+2026-01-28,NYSE Arca,US,Materials (XLB),49.95,yahoo:XLB
+2026-01-29,NYSE Arca,US,Materials (XLB),50.00,yahoo:XLB
+2026-01-30,NYSE Arca,US,Materials (XLB),49.27,yahoo:XLB
+2026-02-02,NYSE Arca,US,Materials (XLB),49.65,yahoo:XLB
+2026-02-03,NYSE Arca,US,Materials (XLB),50.70,yahoo:XLB
+2026-02-04,NYSE Arca,US,Materials (XLB),51.89,yahoo:XLB
+2026-02-05,NYSE Arca,US,Materials (XLB),50.50,yahoo:XLB
+2026-02-06,NYSE Arca,US,Materials (XLB),51.51,yahoo:XLB
+2026-02-09,NYSE Arca,US,Materials (XLB),52.18,yahoo:XLB
+2026-02-10,NYSE Arca,US,Materials (XLB),52.91,yahoo:XLB
+2026-02-11,NYSE Arca,US,Materials (XLB),53.62,yahoo:XLB
+2026-02-12,NYSE Arca,US,Materials (XLB),52.83,yahoo:XLB
+2026-02-13,NYSE Arca,US,Materials (XLB),53.31,yahoo:XLB
+2026-02-17,NYSE Arca,US,Materials (XLB),52.70,yahoo:XLB
+2026-02-18,NYSE Arca,US,Materials (XLB),53.02,yahoo:XLB
+2026-02-19,NYSE Arca,US,Materials (XLB),52.83,yahoo:XLB
+2026-02-20,NYSE Arca,US,Materials (XLB),52.96,yahoo:XLB
+2026-02-23,NYSE Arca,US,Materials (XLB),52.96,yahoo:XLB
+2026-02-24,NYSE Arca,US,Materials (XLB),53.36,yahoo:XLB
+2026-02-25,NYSE Arca,US,Materials (XLB),53.06,yahoo:XLB
+2026-02-26,NYSE Arca,US,Materials (XLB),53.00,yahoo:XLB
+2026-02-27,NYSE Arca,US,Materials (XLB),53.41,yahoo:XLB
+2026-03-02,NYSE Arca,US,Materials (XLB),53.25,yahoo:XLB
+2026-03-03,NYSE Arca,US,Materials (XLB),51.94,yahoo:XLB
+2026-03-04,NYSE Arca,US,Materials (XLB),51.92,yahoo:XLB
+2026-03-05,NYSE Arca,US,Materials (XLB),50.83,yahoo:XLB
+2026-03-06,NYSE Arca,US,Materials (XLB),49.86,yahoo:XLB
+2026-03-09,NYSE Arca,US,Materials (XLB),49.99,yahoo:XLB
+2026-03-10,NYSE Arca,US,Materials (XLB),49.88,yahoo:XLB
+2026-03-11,NYSE Arca,US,Materials (XLB),49.84,yahoo:XLB
+2026-03-12,NYSE Arca,US,Materials (XLB),49.68,yahoo:XLB
+2026-03-13,NYSE Arca,US,Materials (XLB),49.19,yahoo:XLB
+2026-03-16,NYSE Arca,US,Materials (XLB),49.40,yahoo:XLB
+2026-03-17,NYSE Arca,US,Materials (XLB),49.52,yahoo:XLB
+2026-03-18,NYSE Arca,US,Materials (XLB),48.48,yahoo:XLB
+2026-03-19,NYSE Arca,US,Materials (XLB),47.74,yahoo:XLB
+2026-03-20,NYSE Arca,US,Materials (XLB),46.98,yahoo:XLB
+2026-03-23,NYSE Arca,US,Materials (XLB),47.55,yahoo:XLB
+2026-03-24,NYSE Arca,US,Materials (XLB),48.45,yahoo:XLB
+2026-03-25,NYSE Arca,US,Materials (XLB),49.41,yahoo:XLB
+2026-03-26,NYSE Arca,US,Materials (XLB),49.09,yahoo:XLB
+2026-03-27,NYSE Arca,US,Materials (XLB),48.91,yahoo:XLB
+2026-03-30,NYSE Arca,US,Materials (XLB),49.09,yahoo:XLB
+2026-03-31,NYSE Arca,US,Materials (XLB),49.97,yahoo:XLB
+2026-04-01,NYSE Arca,US,Materials (XLB),50.46,yahoo:XLB
+2026-04-02,NYSE Arca,US,Materials (XLB),50.41,yahoo:XLB
+2026-04-06,NYSE Arca,US,Materials (XLB),50.22,yahoo:XLB
+2026-04-07,NYSE Arca,US,Materials (XLB),50.08,yahoo:XLB
+2026-04-08,NYSE Arca,US,Materials (XLB),51.75,yahoo:XLB
+2026-04-09,NYSE Arca,US,Materials (XLB),51.67,yahoo:XLB
+2026-04-10,NYSE Arca,US,Materials (XLB),51.96,yahoo:XLB
+2026-04-13,NYSE Arca,US,Materials (XLB),52.19,yahoo:XLB
+2026-04-14,NYSE Arca,US,Materials (XLB),52.01,yahoo:XLB
+2026-04-15,NYSE Arca,US,Materials (XLB),51.38,yahoo:XLB
+2026-04-16,NYSE Arca,US,Materials (XLB),51.75,yahoo:XLB
+2026-04-17,NYSE Arca,US,Materials (XLB),51.88,yahoo:XLB
+2026-04-20,NYSE Arca,US,Materials (XLB),52.23,yahoo:XLB
+2026-04-21,NYSE Arca,US,Materials (XLB),51.77,yahoo:XLB
+2026-04-22,NYSE Arca,US,Materials (XLB),51.83,yahoo:XLB
+2026-04-23,NYSE Arca,US,Materials (XLB),51.81,yahoo:XLB
+2026-04-24,NYSE Arca,US,Materials (XLB),51.92,yahoo:XLB
+2026-04-27,NYSE Arca,US,Materials (XLB),51.78,yahoo:XLB
+2026-04-28,NYSE Arca,US,Materials (XLB),51.40,yahoo:XLB
+2026-04-29,NYSE Arca,US,Materials (XLB),50.96,yahoo:XLB
+2026-04-30,NYSE Arca,US,Materials (XLB),51.47,yahoo:XLB
+2026-05-01,NYSE Arca,US,Materials (XLB),51.35,yahoo:XLB
+2026-05-04,NYSE Arca,US,Materials (XLB),50.65,yahoo:XLB
+2026-05-05,NYSE Arca,US,Materials (XLB),51.53,yahoo:XLB
+2026-05-06,NYSE Arca,US,Materials (XLB),52.41,yahoo:XLB
+2026-05-07,NYSE Arca,US,Materials (XLB),51.40,yahoo:XLB
+2026-05-08,NYSE Arca,US,Materials (XLB),51.59,yahoo:XLB
+2026-05-11,NYSE Arca,US,Materials (XLB),52.26,yahoo:XLB
+2026-05-12,NYSE Arca,US,Materials (XLB),52.14,yahoo:XLB
+2026-05-13,NYSE Arca,US,Materials (XLB),52.06,yahoo:XLB
+2026-05-14,NYSE Arca,US,Materials (XLB),51.67,yahoo:XLB
+2026-05-15,NYSE Arca,US,Materials (XLB),50.30,yahoo:XLB
+2026-05-18,NYSE Arca,US,Materials (XLB),50.22,yahoo:XLB
+2026-05-19,NYSE Arca,US,Materials (XLB),49.04,yahoo:XLB
+2026-05-20,NYSE Arca,US,Materials (XLB),49.72,yahoo:XLB
+2026-05-21,NYSE Arca,US,Materials (XLB),50.02,yahoo:XLB
+2026-05-22,NYSE Arca,US,Materials (XLB),50.29,yahoo:XLB
+2026-05-26,NYSE Arca,US,Materials (XLB),50.99,yahoo:XLB
+2026-05-27,NYSE Arca,US,Materials (XLB),51.18,yahoo:XLB
+2026-05-28,NYSE Arca,US,Materials (XLB),51.36,yahoo:XLB
+2026-05-29,NYSE Arca,US,Materials (XLB),51.15,yahoo:XLB
+2026-06-01,NYSE Arca,US,Materials (XLB),50.92,yahoo:XLB
+2026-06-02,NYSE Arca,US,Materials (XLB),51.52,yahoo:XLB
+2026-06-03,NYSE Arca,US,Materials (XLB),51.63,yahoo:XLB
+2026-06-04,NYSE Arca,US,Materials (XLB),51.62,yahoo:XLB
+2026-06-05,NYSE Arca,US,Materials (XLB),50.63,yahoo:XLB
+2026-06-08,NYSE Arca,US,Materials (XLB),49.96,yahoo:XLB
+2026-06-09,NYSE Arca,US,Materials (XLB),50.77,yahoo:XLB
+2026-06-10,NYSE Arca,US,Materials (XLB),49.60,yahoo:XLB
+2026-06-11,NYSE Arca,US,Materials (XLB),51.22,yahoo:XLB
+2026-06-12,NYSE Arca,US,Materials (XLB),52.18,yahoo:XLB
+2026-06-15,NYSE Arca,US,Materials (XLB),52.50,yahoo:XLB
+2026-06-16,NYSE Arca,US,Materials (XLB),52.72,yahoo:XLB
+2026-06-17,NYSE Arca,US,Materials (XLB),52.02,yahoo:XLB
+2026-06-18,NYSE Arca,US,Materials (XLB),51.81,yahoo:XLB
+2026-06-22,NYSE Arca,US,Materials (XLB),51.62,yahoo:XLB
+2026-06-23,NYSE Arca,US,Materials (XLB),50.87,yahoo:XLB
+2026-06-24,NYSE Arca,US,Materials (XLB),51.16,yahoo:XLB
+2026-06-25,NYSE Arca,US,Materials (XLB),51.84,yahoo:XLB
+2026-06-26,NYSE Arca,US,Materials (XLB),51.60,yahoo:XLB
+2026-06-29,NYSE Arca,US,Materials (XLB),50.66,yahoo:XLB
+2026-06-30,NYSE Arca,US,Materials (XLB),50.83,yahoo:XLB
+2026-07-01,NYSE Arca,US,Materials (XLB),51.02,yahoo:XLB
+2026-07-02,NYSE Arca,US,Materials (XLB),52.01,yahoo:XLB
+2026-07-06,NYSE Arca,US,Materials (XLB),51.98,yahoo:XLB
+2026-07-07,NYSE Arca,US,Materials (XLB),51.51,yahoo:XLB
+2026-07-08,NYSE Arca,US,Materials (XLB),50.16,yahoo:XLB
+2026-07-09,NYSE Arca,US,Materials (XLB),50.26,yahoo:XLB
+2026-07-10,NYSE Arca,US,Materials (XLB),50.89,yahoo:XLB
+2026-07-13,NYSE Arca,US,Materials (XLB),50.58,yahoo:XLB
+2026-07-14,NYSE Arca,US,Materials (XLB),50.64,yahoo:XLB
+2026-07-15,NYSE Arca,US,Materials (XLB),50.50,yahoo:XLB
+2026-07-16,NYSE Arca,US,Materials (XLB),50.89,yahoo:XLB
+2026-07-17,NYSE Arca,US,Materials (XLB),50.53,yahoo:XLB
+2026-07-20,NYSE Arca,US,Materials (XLB),50.03,yahoo:XLB
+2026-07-21,NYSE Arca,US,Materials (XLB),50.10,yahoo:XLB
+2026-07-22,NYSE Arca,US,Materials (XLB),50.82,yahoo:XLB
+2026-07-23,NYSE Arca,US,Materials (XLB),50.29,yahoo:XLB
+2026-07-24,NYSE Arca,US,Materials (XLB),51.26,yahoo:XLB
+2026-07-27,NYSE Arca,US,Materials (XLB),51.39,yahoo:XLB
+2026-07-28,NYSE Arca,US,Materials (XLB),52.34,yahoo:XLB
+2026-07-29,NYSE Arca,US,Materials (XLB),51.74,yahoo:XLB
+2026-07-30,NYSE Arca,US,Materials (XLB),51.64,yahoo:XLB
+2026-07-31,NYSE Arca,US,Materials (XLB),50.43,yahoo:XLB
+2026-08-03,NYSE Arca,US,Materials (XLB),51.01,yahoo:XLB
+2026-08-04,NYSE Arca,US,Materials (XLB),52.00,yahoo:XLB
+2026-08-05,NYSE Arca,US,Materials (XLB),52.64,yahoo:XLB
+2026-08-06,NYSE Arca,US,Materials (XLB),52.17,yahoo:XLB
+2026-08-07,NYSE Arca,US,Materials (XLB),52.86,yahoo:XLB
+2026-08-10,NYSE Arca,US,Materials (XLB),53.18,yahoo:XLB
+2026-08-11,NYSE Arca,US,Materials (XLB),53.24,yahoo:XLB
+2026-08-12,NYSE Arca,US,Materials (XLB),52.58,yahoo:XLB
+2026-08-13,NYSE Arca,US,Materials (XLB),52.31,yahoo:XLB
+2026-08-14,NYSE Arca,US,Materials (XLB),52.54,yahoo:XLB
+2026-08-17,NYSE Arca,US,Materials (XLB),52.24,yahoo:XLB
+2026-08-18,NYSE Arca,US,Materials (XLB),51.78,yahoo:XLB
+2026-08-19,NYSE Arca,US,Materials (XLB),52.52,yahoo:XLB
+2026-08-20,NYSE Arca,US,Materials (XLB),52.42,yahoo:XLB
+2026-08-21,NYSE Arca,US,Materials (XLB),53.54,yahoo:XLB
+2026-08-24,NYSE Arca,US,Materials (XLB),53.58,yahoo:XLB
+2026-08-25,NYSE Arca,US,Materials (XLB),53.58,yahoo:XLB
+2026-08-26,NYSE Arca,US,Materials (XLB),53.67,yahoo:XLB
+2026-08-27,NYSE Arca,US,Materials (XLB),53.23,yahoo:XLB
+2026-08-28,NYSE Arca,US,Materials (XLB),53.18,yahoo:XLB
+2026-08-31,NYSE Arca,US,Materials (XLB),52.69,yahoo:XLB
+2026-09-01,NYSE Arca,US,Materials (XLB),52.07,yahoo:XLB
+2026-09-02,NYSE Arca,US,Materials (XLB),52.95,yahoo:XLB
+2026-09-03,NYSE Arca,US,Materials (XLB),52.62,yahoo:XLB
+2026-09-04,NYSE Arca,US,Materials (XLB),52.44,yahoo:XLB
+2026-09-08,NYSE Arca,US,Materials (XLB),51.94,yahoo:XLB
+2026-09-09,NYSE Arca,US,Materials (XLB),51.39,yahoo:XLB
+2026-09-10,NYSE Arca,US,Materials (XLB),50.76,yahoo:XLB
+2026-09-11,NYSE Arca,US,Materials (XLB),50.95,yahoo:XLB
+2026-09-14,NYSE Arca,US,Materials (XLB),50.49,yahoo:XLB
+2026-09-15,NYSE Arca,US,Materials (XLB),50.73,yahoo:XLB
+2026-09-16,NYSE Arca,US,Materials (XLB),50.36,yahoo:XLB
+2026-09-17,NYSE Arca,US,Materials (XLB),50.71,yahoo:XLB
+2026-09-18,NYSE Arca,US,Materials (XLB),49.99,yahoo:XLB
+2026-09-21,NYSE Arca,US,Materials (XLB),49.71,yahoo:XLB
+2026-09-22,NYSE Arca,US,Materials (XLB),50.53,yahoo:XLB
+2026-09-23,NYSE Arca,US,Materials (XLB),50.28,yahoo:XLB
+2026-09-24,NYSE Arca,US,Materials (XLB),49.68,yahoo:XLB
+2026-09-25,NYSE Arca,US,Materials (XLB),49.80,yahoo:XLB
+2026-09-28,NYSE Arca,US,Materials (XLB),49.47,yahoo:XLB
+2026-09-29,NYSE Arca,US,Materials (XLB),49.10,yahoo:XLB
+2026-09-30,NYSE Arca,US,Materials (XLB),48.70,yahoo:XLB
+2026-10-01,NYSE Arca,US,Materials (XLB),48.54,yahoo:XLB
+2026-10-02,NYSE Arca,US,Materials (XLB),48.86,yahoo:XLB
+2026-10-05,NYSE Arca,US,Materials (XLB),49.50,yahoo:XLB
+2026-10-06,NYSE Arca,US,Materials (XLB),49.73,yahoo:XLB
+2026-10-07,NYSE Arca,US,Materials (XLB),48.98,yahoo:XLB
+2026-10-08,NYSE Arca,US,Materials (XLB),49.27,yahoo:XLB
+2026-10-09,NYSE Arca,US,Materials (XLB),49.43,yahoo:XLB
+2026-10-12,NYSE Arca,US,Materials (XLB),49.44,yahoo:XLB
+2026-10-13,NYSE Arca,US,Materials (XLB),49.72,yahoo:XLB
+2026-10-14,NYSE Arca,US,Materials (XLB),49.67,yahoo:XLB
+2026-10-15,NYSE Arca,US,Materials (XLB),50.56,yahoo:XLB
+2026-10-16,NYSE Arca,US,Materials (XLB),50.92,yahoo:XLB
+2026-10-19,NYSE Arca,US,Materials (XLB),50.95,yahoo:XLB
+2026-10-20,NYSE Arca,US,Materials (XLB),51.23,yahoo:XLB
+2026-10-21,NYSE Arca,US,Materials (XLB),51.32,yahoo:XLB
+2026-10-22,NYSE Arca,US,Materials (XLB),51.69,yahoo:XLB
+2026-10-23,NYSE Arca,US,Materials (XLB),51.31,yahoo:XLB
+2026-10-26,NYSE Arca,US,Materials (XLB),51.38,yahoo:XLB
+2026-10-27,NYSE Arca,US,Materials (XLB),51.78,yahoo:XLB
+2026-10-28,NYSE Arca,US,Materials (XLB),51.86,yahoo:XLB
+2026-10-29,NYSE Arca,US,Materials (XLB),52.53,yahoo:XLB
+2026-10-30,NYSE Arca,US,Materials (XLB),52.74,yahoo:XLB
+2026-11-02,NYSE Arca,US,Materials (XLB),53.67,yahoo:XLB
+2026-11-03,NYSE Arca,US,Materials (XLB),52.59,yahoo:XLB
+2026-11-04,NYSE Arca,US,Materials (XLB),53.90,yahoo:XLB
+2026-11-05,NYSE Arca,US,Materials (XLB),52.33,yahoo:XLB
+2026-11-06,NYSE Arca,US,Materials (XLB),51.95,yahoo:XLB
+2026-11-09,NYSE Arca,US,Materials (XLB),52.94,yahoo:XLB
+2026-11-10,NYSE Arca,US,Materials (XLB),52.85,yahoo:XLB
+2026-11-11,NYSE Arca,US,Materials (XLB),53.02,yahoo:XLB
+2026-11-12,NYSE Arca,US,Materials (XLB),52.34,yahoo:XLB
+2026-11-13,NYSE Arca,US,Materials (XLB),52.23,yahoo:XLB
+2026-11-16,NYSE Arca,US,Materials (XLB),51.47,yahoo:XLB
+2026-11-17,NYSE Arca,US,Materials (XLB),50.84,yahoo:XLB
+2026-11-18,NYSE Arca,US,Materials (XLB),50.46,yahoo:XLB
+2026-11-19,NYSE Arca,US,Materials (XLB),49.42,yahoo:XLB
+2026-11-20,NYSE Arca,US,Materials (XLB),48.34,yahoo:XLB
+2026-11-23,NYSE Arca,US,Materials (XLB),49.90,yahoo:XLB
+2026-11-24,NYSE Arca,US,Materials (XLB),50.17,yahoo:XLB
+2026-11-25,NYSE Arca,US,Materials (XLB),51.21,yahoo:XLB
+2026-11-27,NYSE Arca,US,Materials (XLB),52.15,yahoo:XLB
+2026-11-30,NYSE Arca,US,Materials (XLB),51.84,yahoo:XLB
+2026-12-01,NYSE Arca,US,Materials (XLB),51.70,yahoo:XLB
+2026-12-02,NYSE Arca,US,Materials (XLB),51.56,yahoo:XLB
+2026-12-03,NYSE Arca,US,Materials (XLB),52.20,yahoo:XLB
+2026-12-04,NYSE Arca,US,Materials (XLB),52.59,yahoo:XLB
+2026-12-07,NYSE Arca,US,Materials (XLB),51.72,yahoo:XLB
+2026-12-08,NYSE Arca,US,Materials (XLB),51.13,yahoo:XLB
+2026-12-09,NYSE Arca,US,Materials (XLB),51.78,yahoo:XLB
+2026-12-10,NYSE Arca,US,Materials (XLB),49.75,yahoo:XLB
+2026-12-11,NYSE Arca,US,Materials (XLB),49.86,yahoo:XLB
 2025-12-31,Nasdaq,US,Nasdaq Composite,23241.99,FRED:NASDAQCOM
 2026-01-02,Nasdaq,US,Nasdaq Composite,23235.63,FRED:NASDAQCOM
 2026-01-05,Nasdaq,US,Nasdaq Composite,23395.82,FRED:NASDAQCOM
@@ -477,6 +2389,245 @@ Date,Exchange,Region,Index,Close,Source
 2026-12-09,Nasdaq,US,Nasdaq Composite,24063.38,FRED:NASDAQCOM
 2026-12-10,Nasdaq,US,Nasdaq Composite,23334.34,FRED:NASDAQCOM
 2026-12-11,Nasdaq,US,Nasdaq Composite,23587.96,FRED:NASDAQCOM
+2025-12-31,NYSE Arca,US,Real Estate (XLRE),40.35,yahoo:XLRE
+2026-01-02,NYSE Arca,US,Real Estate (XLRE),40.38,yahoo:XLRE
+2026-01-05,NYSE Arca,US,Real Estate (XLRE),40.43,yahoo:XLRE
+2026-01-06,NYSE Arca,US,Real Estate (XLRE),40.70,yahoo:XLRE
+2026-01-07,NYSE Arca,US,Real Estate (XLRE),40.14,yahoo:XLRE
+2026-01-08,NYSE Arca,US,Real Estate (XLRE),40.44,yahoo:XLRE
+2026-01-09,NYSE Arca,US,Real Estate (XLRE),40.50,yahoo:XLRE
+2026-01-12,NYSE Arca,US,Real Estate (XLRE),40.62,yahoo:XLRE
+2026-01-13,NYSE Arca,US,Real Estate (XLRE),40.93,yahoo:XLRE
+2026-01-14,NYSE Arca,US,Real Estate (XLRE),41.39,yahoo:XLRE
+2026-01-15,NYSE Arca,US,Real Estate (XLRE),41.70,yahoo:XLRE
+2026-01-16,NYSE Arca,US,Real Estate (XLRE),42.21,yahoo:XLRE
+2026-01-20,NYSE Arca,US,Real Estate (XLRE),41.40,yahoo:XLRE
+2026-01-21,NYSE Arca,US,Real Estate (XLRE),41.55,yahoo:XLRE
+2026-01-22,NYSE Arca,US,Real Estate (XLRE),41.14,yahoo:XLRE
+2026-01-23,NYSE Arca,US,Real Estate (XLRE),41.25,yahoo:XLRE
+2026-01-26,NYSE Arca,US,Real Estate (XLRE),41.22,yahoo:XLRE
+2026-01-27,NYSE Arca,US,Real Estate (XLRE),41.25,yahoo:XLRE
+2026-01-28,NYSE Arca,US,Real Estate (XLRE),40.85,yahoo:XLRE
+2026-01-29,NYSE Arca,US,Real Estate (XLRE),41.37,yahoo:XLRE
+2026-01-30,NYSE Arca,US,Real Estate (XLRE),41.43,yahoo:XLRE
+2026-02-02,NYSE Arca,US,Real Estate (XLRE),40.96,yahoo:XLRE
+2026-02-03,NYSE Arca,US,Real Estate (XLRE),40.81,yahoo:XLRE
+2026-02-04,NYSE Arca,US,Real Estate (XLRE),41.46,yahoo:XLRE
+2026-02-05,NYSE Arca,US,Real Estate (XLRE),41.23,yahoo:XLRE
+2026-02-06,NYSE Arca,US,Real Estate (XLRE),41.99,yahoo:XLRE
+2026-02-09,NYSE Arca,US,Real Estate (XLRE),42.25,yahoo:XLRE
+2026-02-10,NYSE Arca,US,Real Estate (XLRE),42.84,yahoo:XLRE
+2026-02-11,NYSE Arca,US,Real Estate (XLRE),42.80,yahoo:XLRE
+2026-02-12,NYSE Arca,US,Real Estate (XLRE),42.87,yahoo:XLRE
+2026-02-13,NYSE Arca,US,Real Estate (XLRE),43.50,yahoo:XLRE
+2026-02-17,NYSE Arca,US,Real Estate (XLRE),43.94,yahoo:XLRE
+2026-02-18,NYSE Arca,US,Real Estate (XLRE),43.35,yahoo:XLRE
+2026-02-19,NYSE Arca,US,Real Estate (XLRE),43.20,yahoo:XLRE
+2026-02-20,NYSE Arca,US,Real Estate (XLRE),43.56,yahoo:XLRE
+2026-02-23,NYSE Arca,US,Real Estate (XLRE),43.61,yahoo:XLRE
+2026-02-24,NYSE Arca,US,Real Estate (XLRE),43.73,yahoo:XLRE
+2026-02-25,NYSE Arca,US,Real Estate (XLRE),43.44,yahoo:XLRE
+2026-02-26,NYSE Arca,US,Real Estate (XLRE),43.63,yahoo:XLRE
+2026-02-27,NYSE Arca,US,Real Estate (XLRE),43.84,yahoo:XLRE
+2026-03-02,NYSE Arca,US,Real Estate (XLRE),43.92,yahoo:XLRE
+2026-03-03,NYSE Arca,US,Real Estate (XLRE),43.70,yahoo:XLRE
+2026-03-04,NYSE Arca,US,Real Estate (XLRE),43.76,yahoo:XLRE
+2026-03-05,NYSE Arca,US,Real Estate (XLRE),43.34,yahoo:XLRE
+2026-03-06,NYSE Arca,US,Real Estate (XLRE),42.89,yahoo:XLRE
+2026-03-09,NYSE Arca,US,Real Estate (XLRE),42.98,yahoo:XLRE
+2026-03-10,NYSE Arca,US,Real Estate (XLRE),42.92,yahoo:XLRE
+2026-03-11,NYSE Arca,US,Real Estate (XLRE),42.41,yahoo:XLRE
+2026-03-12,NYSE Arca,US,Real Estate (XLRE),42.14,yahoo:XLRE
+2026-03-13,NYSE Arca,US,Real Estate (XLRE),42.25,yahoo:XLRE
+2026-03-16,NYSE Arca,US,Real Estate (XLRE),42.58,yahoo:XLRE
+2026-03-17,NYSE Arca,US,Real Estate (XLRE),42.72,yahoo:XLRE
+2026-03-18,NYSE Arca,US,Real Estate (XLRE),42.02,yahoo:XLRE
+2026-03-19,NYSE Arca,US,Real Estate (XLRE),41.92,yahoo:XLRE
+2026-03-20,NYSE Arca,US,Real Estate (XLRE),40.59,yahoo:XLRE
+2026-03-23,NYSE Arca,US,Real Estate (XLRE),40.62,yahoo:XLRE
+2026-03-24,NYSE Arca,US,Real Estate (XLRE),40.29,yahoo:XLRE
+2026-03-25,NYSE Arca,US,Real Estate (XLRE),40.27,yahoo:XLRE
+2026-03-26,NYSE Arca,US,Real Estate (XLRE),40.29,yahoo:XLRE
+2026-03-27,NYSE Arca,US,Real Estate (XLRE),40.01,yahoo:XLRE
+2026-03-30,NYSE Arca,US,Real Estate (XLRE),40.21,yahoo:XLRE
+2026-03-31,NYSE Arca,US,Real Estate (XLRE),40.83,yahoo:XLRE
+2026-04-01,NYSE Arca,US,Real Estate (XLRE),40.95,yahoo:XLRE
+2026-04-02,NYSE Arca,US,Real Estate (XLRE),41.61,yahoo:XLRE
+2026-04-06,NYSE Arca,US,Real Estate (XLRE),41.76,yahoo:XLRE
+2026-04-07,NYSE Arca,US,Real Estate (XLRE),41.72,yahoo:XLRE
+2026-04-08,NYSE Arca,US,Real Estate (XLRE),42.44,yahoo:XLRE
+2026-04-09,NYSE Arca,US,Real Estate (XLRE),42.73,yahoo:XLRE
+2026-04-10,NYSE Arca,US,Real Estate (XLRE),42.82,yahoo:XLRE
+2026-04-13,NYSE Arca,US,Real Estate (XLRE),43.02,yahoo:XLRE
+2026-04-14,NYSE Arca,US,Real Estate (XLRE),43.43,yahoo:XLRE
+2026-04-15,NYSE Arca,US,Real Estate (XLRE),43.41,yahoo:XLRE
+2026-04-16,NYSE Arca,US,Real Estate (XLRE),43.81,yahoo:XLRE
+2026-04-17,NYSE Arca,US,Real Estate (XLRE),44.48,yahoo:XLRE
+2026-04-20,NYSE Arca,US,Real Estate (XLRE),44.64,yahoo:XLRE
+2026-04-21,NYSE Arca,US,Real Estate (XLRE),43.78,yahoo:XLRE
+2026-04-22,NYSE Arca,US,Real Estate (XLRE),43.46,yahoo:XLRE
+2026-04-23,NYSE Arca,US,Real Estate (XLRE),43.96,yahoo:XLRE
+2026-04-24,NYSE Arca,US,Real Estate (XLRE),43.83,yahoo:XLRE
+2026-04-27,NYSE Arca,US,Real Estate (XLRE),43.49,yahoo:XLRE
+2026-04-28,NYSE Arca,US,Real Estate (XLRE),43.91,yahoo:XLRE
+2026-04-29,NYSE Arca,US,Real Estate (XLRE),43.64,yahoo:XLRE
+2026-04-30,NYSE Arca,US,Real Estate (XLRE),44.40,yahoo:XLRE
+2026-05-01,NYSE Arca,US,Real Estate (XLRE),44.32,yahoo:XLRE
+2026-05-04,NYSE Arca,US,Real Estate (XLRE),44.08,yahoo:XLRE
+2026-05-05,NYSE Arca,US,Real Estate (XLRE),44.17,yahoo:XLRE
+2026-05-06,NYSE Arca,US,Real Estate (XLRE),44.74,yahoo:XLRE
+2026-05-07,NYSE Arca,US,Real Estate (XLRE),44.40,yahoo:XLRE
+2026-05-08,NYSE Arca,US,Real Estate (XLRE),44.41,yahoo:XLRE
+2026-05-11,NYSE Arca,US,Real Estate (XLRE),44.57,yahoo:XLRE
+2026-05-12,NYSE Arca,US,Real Estate (XLRE),44.58,yahoo:XLRE
+2026-05-13,NYSE Arca,US,Real Estate (XLRE),44.21,yahoo:XLRE
+2026-05-14,NYSE Arca,US,Real Estate (XLRE),43.91,yahoo:XLRE
+2026-05-15,NYSE Arca,US,Real Estate (XLRE),43.23,yahoo:XLRE
+2026-05-18,NYSE Arca,US,Real Estate (XLRE),43.75,yahoo:XLRE
+2026-05-19,NYSE Arca,US,Real Estate (XLRE),43.94,yahoo:XLRE
+2026-05-20,NYSE Arca,US,Real Estate (XLRE),44.43,yahoo:XLRE
+2026-05-21,NYSE Arca,US,Real Estate (XLRE),44.50,yahoo:XLRE
+2026-05-22,NYSE Arca,US,Real Estate (XLRE),44.56,yahoo:XLRE
+2026-05-26,NYSE Arca,US,Real Estate (XLRE),44.71,yahoo:XLRE
+2026-05-27,NYSE Arca,US,Real Estate (XLRE),44.63,yahoo:XLRE
+2026-05-28,NYSE Arca,US,Real Estate (XLRE),44.41,yahoo:XLRE
+2026-05-29,NYSE Arca,US,Real Estate (XLRE),43.99,yahoo:XLRE
+2026-06-01,NYSE Arca,US,Real Estate (XLRE),43.27,yahoo:XLRE
+2026-06-02,NYSE Arca,US,Real Estate (XLRE),43.49,yahoo:XLRE
+2026-06-03,NYSE Arca,US,Real Estate (XLRE),43.51,yahoo:XLRE
+2026-06-04,NYSE Arca,US,Real Estate (XLRE),44.40,yahoo:XLRE
+2026-06-05,NYSE Arca,US,Real Estate (XLRE),44.70,yahoo:XLRE
+2026-06-08,NYSE Arca,US,Real Estate (XLRE),44.03,yahoo:XLRE
+2026-06-09,NYSE Arca,US,Real Estate (XLRE),44.97,yahoo:XLRE
+2026-06-10,NYSE Arca,US,Real Estate (XLRE),44.99,yahoo:XLRE
+2026-06-11,NYSE Arca,US,Real Estate (XLRE),44.92,yahoo:XLRE
+2026-06-12,NYSE Arca,US,Real Estate (XLRE),45.36,yahoo:XLRE
+2026-06-15,NYSE Arca,US,Real Estate (XLRE),44.99,yahoo:XLRE
+2026-06-16,NYSE Arca,US,Real Estate (XLRE),45.10,yahoo:XLRE
+2026-06-17,NYSE Arca,US,Real Estate (XLRE),43.97,yahoo:XLRE
+2026-06-18,NYSE Arca,US,Real Estate (XLRE),43.86,yahoo:XLRE
+2026-06-22,NYSE Arca,US,Real Estate (XLRE),44.02,yahoo:XLRE
+2026-06-23,NYSE Arca,US,Real Estate (XLRE),44.64,yahoo:XLRE
+2026-06-24,NYSE Arca,US,Real Estate (XLRE),44.51,yahoo:XLRE
+2026-06-25,NYSE Arca,US,Real Estate (XLRE),44.59,yahoo:XLRE
+2026-06-26,NYSE Arca,US,Real Estate (XLRE),45.24,yahoo:XLRE
+2026-06-29,NYSE Arca,US,Real Estate (XLRE),44.92,yahoo:XLRE
+2026-06-30,NYSE Arca,US,Real Estate (XLRE),44.03,yahoo:XLRE
+2026-07-01,NYSE Arca,US,Real Estate (XLRE),44.18,yahoo:XLRE
+2026-07-02,NYSE Arca,US,Real Estate (XLRE),44.68,yahoo:XLRE
+2026-07-06,NYSE Arca,US,Real Estate (XLRE),44.29,yahoo:XLRE
+2026-07-07,NYSE Arca,US,Real Estate (XLRE),44.89,yahoo:XLRE
+2026-07-08,NYSE Arca,US,Real Estate (XLRE),44.15,yahoo:XLRE
+2026-07-09,NYSE Arca,US,Real Estate (XLRE),44.23,yahoo:XLRE
+2026-07-10,NYSE Arca,US,Real Estate (XLRE),44.45,yahoo:XLRE
+2026-07-13,NYSE Arca,US,Real Estate (XLRE),44.70,yahoo:XLRE
+2026-07-14,NYSE Arca,US,Real Estate (XLRE),44.48,yahoo:XLRE
+2026-07-15,NYSE Arca,US,Real Estate (XLRE),44.56,yahoo:XLRE
+2026-07-16,NYSE Arca,US,Real Estate (XLRE),45.46,yahoo:XLRE
+2026-07-17,NYSE Arca,US,Real Estate (XLRE),45.42,yahoo:XLRE
+2026-07-20,NYSE Arca,US,Real Estate (XLRE),45.23,yahoo:XLRE
+2026-07-21,NYSE Arca,US,Real Estate (XLRE),45.20,yahoo:XLRE
+2026-07-22,NYSE Arca,US,Real Estate (XLRE),45.01,yahoo:XLRE
+2026-07-23,NYSE Arca,US,Real Estate (XLRE),44.95,yahoo:XLRE
+2026-07-24,NYSE Arca,US,Real Estate (XLRE),45.95,yahoo:XLRE
+2026-07-27,NYSE Arca,US,Real Estate (XLRE),45.76,yahoo:XLRE
+2026-07-28,NYSE Arca,US,Real Estate (XLRE),46.01,yahoo:XLRE
+2026-07-29,NYSE Arca,US,Real Estate (XLRE),45.96,yahoo:XLRE
+2026-07-30,NYSE Arca,US,Real Estate (XLRE),45.30,yahoo:XLRE
+2026-07-31,NYSE Arca,US,Real Estate (XLRE),45.07,yahoo:XLRE
+2026-08-03,NYSE Arca,US,Real Estate (XLRE),45.18,yahoo:XLRE
+2026-08-04,NYSE Arca,US,Real Estate (XLRE),45.17,yahoo:XLRE
+2026-08-05,NYSE Arca,US,Real Estate (XLRE),45.20,yahoo:XLRE
+2026-08-06,NYSE Arca,US,Real Estate (XLRE),44.81,yahoo:XLRE
+2026-08-07,NYSE Arca,US,Real Estate (XLRE),44.98,yahoo:XLRE
+2026-08-10,NYSE Arca,US,Real Estate (XLRE),44.40,yahoo:XLRE
+2026-08-11,NYSE Arca,US,Real Estate (XLRE),44.08,yahoo:XLRE
+2026-08-12,NYSE Arca,US,Real Estate (XLRE),44.49,yahoo:XLRE
+2026-08-13,NYSE Arca,US,Real Estate (XLRE),45.12,yahoo:XLRE
+2026-08-14,NYSE Arca,US,Real Estate (XLRE),45.27,yahoo:XLRE
+2026-08-17,NYSE Arca,US,Real Estate (XLRE),44.83,yahoo:XLRE
+2026-08-18,NYSE Arca,US,Real Estate (XLRE),44.63,yahoo:XLRE
+2026-08-19,NYSE Arca,US,Real Estate (XLRE),44.99,yahoo:XLRE
+2026-08-20,NYSE Arca,US,Real Estate (XLRE),45.08,yahoo:XLRE
+2026-08-21,NYSE Arca,US,Real Estate (XLRE),45.08,yahoo:XLRE
+2026-08-24,NYSE Arca,US,Real Estate (XLRE),45.33,yahoo:XLRE
+2026-08-25,NYSE Arca,US,Real Estate (XLRE),45.36,yahoo:XLRE
+2026-08-26,NYSE Arca,US,Real Estate (XLRE),45.09,yahoo:XLRE
+2026-08-27,NYSE Arca,US,Real Estate (XLRE),44.66,yahoo:XLRE
+2026-08-28,NYSE Arca,US,Real Estate (XLRE),44.48,yahoo:XLRE
+2026-08-31,NYSE Arca,US,Real Estate (XLRE),44.11,yahoo:XLRE
+2026-09-01,NYSE Arca,US,Real Estate (XLRE),44.04,yahoo:XLRE
+2026-09-02,NYSE Arca,US,Real Estate (XLRE),43.73,yahoo:XLRE
+2026-09-03,NYSE Arca,US,Real Estate (XLRE),44.25,yahoo:XLRE
+2026-09-04,NYSE Arca,US,Real Estate (XLRE),43.93,yahoo:XLRE
+2026-09-08,NYSE Arca,US,Real Estate (XLRE),43.90,yahoo:XLRE
+2026-09-09,NYSE Arca,US,Real Estate (XLRE),43.41,yahoo:XLRE
+2026-09-10,NYSE Arca,US,Real Estate (XLRE),43.05,yahoo:XLRE
+2026-09-11,NYSE Arca,US,Real Estate (XLRE),43.42,yahoo:XLRE
+2026-09-14,NYSE Arca,US,Real Estate (XLRE),43.12,yahoo:XLRE
+2026-09-15,NYSE Arca,US,Real Estate (XLRE),43.07,yahoo:XLRE
+2026-09-16,NYSE Arca,US,Real Estate (XLRE),42.81,yahoo:XLRE
+2026-09-17,NYSE Arca,US,Real Estate (XLRE),42.94,yahoo:XLRE
+2026-09-18,NYSE Arca,US,Real Estate (XLRE),42.53,yahoo:XLRE
+2026-09-21,NYSE Arca,US,Real Estate (XLRE),42.59,yahoo:XLRE
+2026-09-22,NYSE Arca,US,Real Estate (XLRE),42.50,yahoo:XLRE
+2026-09-23,NYSE Arca,US,Real Estate (XLRE),41.84,yahoo:XLRE
+2026-09-24,NYSE Arca,US,Real Estate (XLRE),41.65,yahoo:XLRE
+2026-09-25,NYSE Arca,US,Real Estate (XLRE),41.56,yahoo:XLRE
+2026-09-28,NYSE Arca,US,Real Estate (XLRE),41.35,yahoo:XLRE
+2026-09-29,NYSE Arca,US,Real Estate (XLRE),41.34,yahoo:XLRE
+2026-09-30,NYSE Arca,US,Real Estate (XLRE),40.91,yahoo:XLRE
+2026-10-01,NYSE Arca,US,Real Estate (XLRE),40.68,yahoo:XLRE
+2026-10-02,NYSE Arca,US,Real Estate (XLRE),40.81,yahoo:XLRE
+2026-10-05,NYSE Arca,US,Real Estate (XLRE),40.67,yahoo:XLRE
+2026-10-06,NYSE Arca,US,Real Estate (XLRE),41.10,yahoo:XLRE
+2026-10-07,NYSE Arca,US,Real Estate (XLRE),40.57,yahoo:XLRE
+2026-10-08,NYSE Arca,US,Real Estate (XLRE),40.85,yahoo:XLRE
+2026-10-09,NYSE Arca,US,Real Estate (XLRE),41.61,yahoo:XLRE
+2026-10-12,NYSE Arca,US,Real Estate (XLRE),41.92,yahoo:XLRE
+2026-10-13,NYSE Arca,US,Real Estate (XLRE),41.83,yahoo:XLRE
+2026-10-14,NYSE Arca,US,Real Estate (XLRE),41.49,yahoo:XLRE
+2026-10-15,NYSE Arca,US,Real Estate (XLRE),41.99,yahoo:XLRE
+2026-10-16,NYSE Arca,US,Real Estate (XLRE),42.16,yahoo:XLRE
+2026-10-19,NYSE Arca,US,Real Estate (XLRE),41.67,yahoo:XLRE
+2026-10-20,NYSE Arca,US,Real Estate (XLRE),42.38,yahoo:XLRE
+2026-10-21,NYSE Arca,US,Real Estate (XLRE),42.06,yahoo:XLRE
+2026-10-22,NYSE Arca,US,Real Estate (XLRE),42.52,yahoo:XLRE
+2026-10-23,NYSE Arca,US,Real Estate (XLRE),42.57,yahoo:XLRE
+2026-10-26,NYSE Arca,US,Real Estate (XLRE),42.80,yahoo:XLRE
+2026-10-27,NYSE Arca,US,Real Estate (XLRE),42.44,yahoo:XLRE
+2026-10-28,NYSE Arca,US,Real Estate (XLRE),42.13,yahoo:XLRE
+2026-10-29,NYSE Arca,US,Real Estate (XLRE),43.06,yahoo:XLRE
+2026-10-30,NYSE Arca,US,Real Estate (XLRE),43.17,yahoo:XLRE
+2026-11-02,NYSE Arca,US,Real Estate (XLRE),43.64,yahoo:XLRE
+2026-11-03,NYSE Arca,US,Real Estate (XLRE),43.67,yahoo:XLRE
+2026-11-04,NYSE Arca,US,Real Estate (XLRE),45.12,yahoo:XLRE
+2026-11-05,NYSE Arca,US,Real Estate (XLRE),44.30,yahoo:XLRE
+2026-11-06,NYSE Arca,US,Real Estate (XLRE),44.00,yahoo:XLRE
+2026-11-09,NYSE Arca,US,Real Estate (XLRE),44.64,yahoo:XLRE
+2026-11-10,NYSE Arca,US,Real Estate (XLRE),44.58,yahoo:XLRE
+2026-11-11,NYSE Arca,US,Real Estate (XLRE),44.59,yahoo:XLRE
+2026-11-12,NYSE Arca,US,Real Estate (XLRE),44.36,yahoo:XLRE
+2026-11-13,NYSE Arca,US,Real Estate (XLRE),44.37,yahoo:XLRE
+2026-11-16,NYSE Arca,US,Real Estate (XLRE),44.25,yahoo:XLRE
+2026-11-17,NYSE Arca,US,Real Estate (XLRE),43.59,yahoo:XLRE
+2026-11-18,NYSE Arca,US,Real Estate (XLRE),43.62,yahoo:XLRE
+2026-11-19,NYSE Arca,US,Real Estate (XLRE),42.88,yahoo:XLRE
+2026-11-20,NYSE Arca,US,Real Estate (XLRE),42.46,yahoo:XLRE
+2026-11-23,NYSE Arca,US,Real Estate (XLRE),42.90,yahoo:XLRE
+2026-11-24,NYSE Arca,US,Real Estate (XLRE),43.46,yahoo:XLRE
+2026-11-25,NYSE Arca,US,Real Estate (XLRE),43.86,yahoo:XLRE
+2026-11-27,NYSE Arca,US,Real Estate (XLRE),44.14,yahoo:XLRE
+2026-11-30,NYSE Arca,US,Real Estate (XLRE),43.69,yahoo:XLRE
+2026-12-01,NYSE Arca,US,Real Estate (XLRE),43.56,yahoo:XLRE
+2026-12-02,NYSE Arca,US,Real Estate (XLRE),43.79,yahoo:XLRE
+2026-12-03,NYSE Arca,US,Real Estate (XLRE),43.89,yahoo:XLRE
+2026-12-04,NYSE Arca,US,Real Estate (XLRE),44.36,yahoo:XLRE
+2026-12-07,NYSE Arca,US,Real Estate (XLRE),44.19,yahoo:XLRE
+2026-12-08,NYSE Arca,US,Real Estate (XLRE),44.07,yahoo:XLRE
+2026-12-09,NYSE Arca,US,Real Estate (XLRE),44.20,yahoo:XLRE
+2026-12-10,NYSE Arca,US,Real Estate (XLRE),43.37,yahoo:XLRE
+2026-12-11,NYSE Arca,US,Real Estate (XLRE),43.57,yahoo:XLRE
 2025-12-31,NYSE,US,S&P 500,6845.50,FRED:SP500
 2026-01-02,NYSE,US,S&P 500,6858.47,FRED:SP500
 2026-01-05,NYSE,US,S&P 500,6902.05,FRED:SP500
@@ -716,3 +2867,481 @@ Date,Exchange,Region,Index,Close,Source
 2026-12-09,NYSE,US,S&P 500,7258.07,FRED:SP500
 2026-12-10,NYSE,US,S&P 500,7046.57,FRED:SP500
 2026-12-11,NYSE,US,S&P 500,7066.17,FRED:SP500
+2025-12-31,NYSE Arca,US,Technology (XLK),143.97,yahoo:XLK
+2026-01-02,NYSE Arca,US,Technology (XLK),144.30,yahoo:XLK
+2026-01-05,NYSE Arca,US,Technology (XLK),144.62,yahoo:XLK
+2026-01-06,NYSE Arca,US,Technology (XLK),146.65,yahoo:XLK
+2026-01-07,NYSE Arca,US,Technology (XLK),146.53,yahoo:XLK
+2026-01-08,NYSE Arca,US,Technology (XLK),144.24,yahoo:XLK
+2026-01-09,NYSE Arca,US,Technology (XLK),146.15,yahoo:XLK
+2026-01-12,NYSE Arca,US,Technology (XLK),146.79,yahoo:XLK
+2026-01-13,NYSE Arca,US,Technology (XLK),146.48,yahoo:XLK
+2026-01-14,NYSE Arca,US,Technology (XLK),144.70,yahoo:XLK
+2026-01-15,NYSE Arca,US,Technology (XLK),145.46,yahoo:XLK
+2026-01-16,NYSE Arca,US,Technology (XLK),145.62,yahoo:XLK
+2026-01-20,NYSE Arca,US,Technology (XLK),141.84,yahoo:XLK
+2026-01-21,NYSE Arca,US,Technology (XLK),143.81,yahoo:XLK
+2026-01-22,NYSE Arca,US,Technology (XLK),144.88,yahoo:XLK
+2026-01-23,NYSE Arca,US,Technology (XLK),145.09,yahoo:XLK
+2026-01-26,NYSE Arca,US,Technology (XLK),146.08,yahoo:XLK
+2026-01-27,NYSE Arca,US,Technology (XLK),148.05,yahoo:XLK
+2026-01-28,NYSE Arca,US,Technology (XLK),149.23,yahoo:XLK
+2026-01-29,NYSE Arca,US,Technology (XLK),146.87,yahoo:XLK
+2026-01-30,NYSE Arca,US,Technology (XLK),143.88,yahoo:XLK
+2026-02-02,NYSE Arca,US,Technology (XLK),145.26,yahoo:XLK
+2026-02-03,NYSE Arca,US,Technology (XLK),142.08,yahoo:XLK
+2026-02-04,NYSE Arca,US,Technology (XLK),138.12,yahoo:XLK
+2026-02-05,NYSE Arca,US,Technology (XLK),135.63,yahoo:XLK
+2026-02-06,NYSE Arca,US,Technology (XLK),141.13,yahoo:XLK
+2026-02-09,NYSE Arca,US,Technology (XLK),143.35,yahoo:XLK
+2026-02-10,NYSE Arca,US,Technology (XLK),142.55,yahoo:XLK
+2026-02-11,NYSE Arca,US,Technology (XLK),142.97,yahoo:XLK
+2026-02-12,NYSE Arca,US,Technology (XLK),139.21,yahoo:XLK
+2026-02-13,NYSE Arca,US,Technology (XLK),139.56,yahoo:XLK
+2026-02-17,NYSE Arca,US,Technology (XLK),139.48,yahoo:XLK
+2026-02-18,NYSE Arca,US,Technology (XLK),140.91,yahoo:XLK
+2026-02-19,NYSE Arca,US,Technology (XLK),140.21,yahoo:XLK
+2026-02-20,NYSE Arca,US,Technology (XLK),140.88,yahoo:XLK
+2026-02-23,NYSE Arca,US,Technology (XLK),138.52,yahoo:XLK
+2026-02-24,NYSE Arca,US,Technology (XLK),140.32,yahoo:XLK
+2026-02-25,NYSE Arca,US,Technology (XLK),143.01,yahoo:XLK
+2026-02-26,NYSE Arca,US,Technology (XLK),141.01,yahoo:XLK
+2026-02-27,NYSE Arca,US,Technology (XLK),138.76,yahoo:XLK
+2026-03-02,NYSE Arca,US,Technology (XLK),139.54,yahoo:XLK
+2026-03-03,NYSE Arca,US,Technology (XLK),137.50,yahoo:XLK
+2026-03-04,NYSE Arca,US,Technology (XLK),139.84,yahoo:XLK
+2026-03-05,NYSE Arca,US,Technology (XLK),140.18,yahoo:XLK
+2026-03-06,NYSE Arca,US,Technology (XLK),137.29,yahoo:XLK
+2026-03-09,NYSE Arca,US,Technology (XLK),139.76,yahoo:XLK
+2026-03-10,NYSE Arca,US,Technology (XLK),139.76,yahoo:XLK
+2026-03-11,NYSE Arca,US,Technology (XLK),140.43,yahoo:XLK
+2026-03-12,NYSE Arca,US,Technology (XLK),137.84,yahoo:XLK
+2026-03-13,NYSE Arca,US,Technology (XLK),136.80,yahoo:XLK
+2026-03-16,NYSE Arca,US,Technology (XLK),138.78,yahoo:XLK
+2026-03-17,NYSE Arca,US,Technology (XLK),139.54,yahoo:XLK
+2026-03-18,NYSE Arca,US,Technology (XLK),137.96,yahoo:XLK
+2026-03-19,NYSE Arca,US,Technology (XLK),138.43,yahoo:XLK
+2026-03-20,NYSE Arca,US,Technology (XLK),135.29,yahoo:XLK
+2026-03-23,NYSE Arca,US,Technology (XLK),136.95,yahoo:XLK
+2026-03-24,NYSE Arca,US,Technology (XLK),136.15,yahoo:XLK
+2026-03-25,NYSE Arca,US,Technology (XLK),136.76,yahoo:XLK
+2026-03-26,NYSE Arca,US,Technology (XLK),132.50,yahoo:XLK
+2026-03-27,NYSE Arca,US,Technology (XLK),129.92,yahoo:XLK
+2026-03-30,NYSE Arca,US,Technology (XLK),127.50,yahoo:XLK
+2026-03-31,NYSE Arca,US,Technology (XLK),132.90,yahoo:XLK
+2026-04-01,NYSE Arca,US,Technology (XLK),134.91,yahoo:XLK
+2026-04-02,NYSE Arca,US,Technology (XLK),135.99,yahoo:XLK
+2026-04-06,NYSE Arca,US,Technology (XLK),136.78,yahoo:XLK
+2026-04-07,NYSE Arca,US,Technology (XLK),137.43,yahoo:XLK
+2026-04-08,NYSE Arca,US,Technology (XLK),141.69,yahoo:XLK
+2026-04-09,NYSE Arca,US,Technology (XLK),142.07,yahoo:XLK
+2026-04-10,NYSE Arca,US,Technology (XLK),142.62,yahoo:XLK
+2026-04-13,NYSE Arca,US,Technology (XLK),145.61,yahoo:XLK
+2026-04-14,NYSE Arca,US,Technology (XLK),147.94,yahoo:XLK
+2026-04-15,NYSE Arca,US,Technology (XLK),150.30,yahoo:XLK
+2026-04-16,NYSE Arca,US,Technology (XLK),152.02,yahoo:XLK
+2026-04-17,NYSE Arca,US,Technology (XLK),154.35,yahoo:XLK
+2026-04-20,NYSE Arca,US,Technology (XLK),154.56,yahoo:XLK
+2026-04-21,NYSE Arca,US,Technology (XLK),154.69,yahoo:XLK
+2026-04-22,NYSE Arca,US,Technology (XLK),158.09,yahoo:XLK
+2026-04-23,NYSE Arca,US,Technology (XLK),155.84,yahoo:XLK
+2026-04-24,NYSE Arca,US,Technology (XLK),160.22,yahoo:XLK
+2026-04-27,NYSE Arca,US,Technology (XLK),160.57,yahoo:XLK
+2026-04-28,NYSE Arca,US,Technology (XLK),157.85,yahoo:XLK
+2026-04-29,NYSE Arca,US,Technology (XLK),159.11,yahoo:XLK
+2026-04-30,NYSE Arca,US,Technology (XLK),159.50,yahoo:XLK
+2026-05-01,NYSE Arca,US,Technology (XLK),161.87,yahoo:XLK
+2026-05-04,NYSE Arca,US,Technology (XLK),162.05,yahoo:XLK
+2026-05-05,NYSE Arca,US,Technology (XLK),165.63,yahoo:XLK
+2026-05-06,NYSE Arca,US,Technology (XLK),170.03,yahoo:XLK
+2026-05-07,NYSE Arca,US,Technology (XLK),169.69,yahoo:XLK
+2026-05-08,NYSE Arca,US,Technology (XLK),175.52,yahoo:XLK
+2026-05-11,NYSE Arca,US,Technology (XLK),177.88,yahoo:XLK
+2026-05-12,NYSE Arca,US,Technology (XLK),175.20,yahoo:XLK
+2026-05-13,NYSE Arca,US,Technology (XLK),176.85,yahoo:XLK
+2026-05-14,NYSE Arca,US,Technology (XLK),179.50,yahoo:XLK
+2026-05-15,NYSE Arca,US,Technology (XLK),176.26,yahoo:XLK
+2026-05-18,NYSE Arca,US,Technology (XLK),174.36,yahoo:XLK
+2026-05-19,NYSE Arca,US,Technology (XLK),173.24,yahoo:XLK
+2026-05-20,NYSE Arca,US,Technology (XLK),177.14,yahoo:XLK
+2026-05-21,NYSE Arca,US,Technology (XLK),178.60,yahoo:XLK
+2026-05-22,NYSE Arca,US,Technology (XLK),180.39,yahoo:XLK
+2026-05-26,NYSE Arca,US,Technology (XLK),185.14,yahoo:XLK
+2026-05-27,NYSE Arca,US,Technology (XLK),184.43,yahoo:XLK
+2026-05-28,NYSE Arca,US,Technology (XLK),186.85,yahoo:XLK
+2026-05-29,NYSE Arca,US,Technology (XLK),191.02,yahoo:XLK
+2026-06-01,NYSE Arca,US,Technology (XLK),195.76,yahoo:XLK
+2026-06-02,NYSE Arca,US,Technology (XLK),198.21,yahoo:XLK
+2026-06-03,NYSE Arca,US,Technology (XLK),196.23,yahoo:XLK
+2026-06-04,NYSE Arca,US,Technology (XLK),193.17,yahoo:XLK
+2026-06-05,NYSE Arca,US,Technology (XLK),180.30,yahoo:XLK
+2026-06-08,NYSE Arca,US,Technology (XLK),184.18,yahoo:XLK
+2026-06-09,NYSE Arca,US,Technology (XLK),180.77,yahoo:XLK
+2026-06-10,NYSE Arca,US,Technology (XLK),176.63,yahoo:XLK
+2026-06-11,NYSE Arca,US,Technology (XLK),183.21,yahoo:XLK
+2026-06-12,NYSE Arca,US,Technology (XLK),184.80,yahoo:XLK
+2026-06-15,NYSE Arca,US,Technology (XLK),191.79,yahoo:XLK
+2026-06-16,NYSE Arca,US,Technology (XLK),186.44,yahoo:XLK
+2026-06-17,NYSE Arca,US,Technology (XLK),185.80,yahoo:XLK
+2026-06-18,NYSE Arca,US,Technology (XLK),191.44,yahoo:XLK
+2026-06-22,NYSE Arca,US,Technology (XLK),192.15,yahoo:XLK
+2026-06-23,NYSE Arca,US,Technology (XLK),184.19,yahoo:XLK
+2026-06-24,NYSE Arca,US,Technology (XLK),183.05,yahoo:XLK
+2026-06-25,NYSE Arca,US,Technology (XLK),184.57,yahoo:XLK
+2026-06-26,NYSE Arca,US,Technology (XLK),181.11,yahoo:XLK
+2026-06-29,NYSE Arca,US,Technology (XLK),185.41,yahoo:XLK
+2026-06-30,NYSE Arca,US,Technology (XLK),190.52,yahoo:XLK
+2026-07-01,NYSE Arca,US,Technology (XLK),185.62,yahoo:XLK
+2026-07-02,NYSE Arca,US,Technology (XLK),180.59,yahoo:XLK
+2026-07-06,NYSE Arca,US,Technology (XLK),183.57,yahoo:XLK
+2026-07-07,NYSE Arca,US,Technology (XLK),179.18,yahoo:XLK
+2026-07-08,NYSE Arca,US,Technology (XLK),181.40,yahoo:XLK
+2026-07-09,NYSE Arca,US,Technology (XLK),185.35,yahoo:XLK
+2026-07-10,NYSE Arca,US,Technology (XLK),185.78,yahoo:XLK
+2026-07-13,NYSE Arca,US,Technology (XLK),181.28,yahoo:XLK
+2026-07-14,NYSE Arca,US,Technology (XLK),183.62,yahoo:XLK
+2026-07-15,NYSE Arca,US,Technology (XLK),181.58,yahoo:XLK
+2026-07-16,NYSE Arca,US,Technology (XLK),177.52,yahoo:XLK
+2026-07-17,NYSE Arca,US,Technology (XLK),175.59,yahoo:XLK
+2026-07-20,NYSE Arca,US,Technology (XLK),175.71,yahoo:XLK
+2026-07-21,NYSE Arca,US,Technology (XLK),180.78,yahoo:XLK
+2026-07-22,NYSE Arca,US,Technology (XLK),180.27,yahoo:XLK
+2026-07-23,NYSE Arca,US,Technology (XLK),178.45,yahoo:XLK
+2026-07-24,NYSE Arca,US,Technology (XLK),175.88,yahoo:XLK
+2026-07-27,NYSE Arca,US,Technology (XLK),174.30,yahoo:XLK
+2026-07-28,NYSE Arca,US,Technology (XLK),171.09,yahoo:XLK
+2026-07-29,NYSE Arca,US,Technology (XLK),166.57,yahoo:XLK
+2026-07-30,NYSE Arca,US,Technology (XLK),175.73,yahoo:XLK
+2026-07-31,NYSE Arca,US,Technology (XLK),175.35,yahoo:XLK
+2026-08-03,NYSE Arca,US,Technology (XLK),178.04,yahoo:XLK
+2026-08-04,NYSE Arca,US,Technology (XLK),186.90,yahoo:XLK
+2026-08-05,NYSE Arca,US,Technology (XLK),185.91,yahoo:XLK
+2026-08-06,NYSE Arca,US,Technology (XLK),185.33,yahoo:XLK
+2026-08-07,NYSE Arca,US,Technology (XLK),187.97,yahoo:XLK
+2026-08-10,NYSE Arca,US,Technology (XLK),186.32,yahoo:XLK
+2026-08-11,NYSE Arca,US,Technology (XLK),186.09,yahoo:XLK
+2026-08-12,NYSE Arca,US,Technology (XLK),188.86,yahoo:XLK
+2026-08-13,NYSE Arca,US,Technology (XLK),190.77,yahoo:XLK
+2026-08-14,NYSE Arca,US,Technology (XLK),190.01,yahoo:XLK
+2026-08-17,NYSE Arca,US,Technology (XLK),190.32,yahoo:XLK
+2026-08-18,NYSE Arca,US,Technology (XLK),185.62,yahoo:XLK
+2026-08-19,NYSE Arca,US,Technology (XLK),183.64,yahoo:XLK
+2026-08-20,NYSE Arca,US,Technology (XLK),183.10,yahoo:XLK
+2026-08-21,NYSE Arca,US,Technology (XLK),183.31,yahoo:XLK
+2026-08-24,NYSE Arca,US,Technology (XLK),180.05,yahoo:XLK
+2026-08-25,NYSE Arca,US,Technology (XLK),181.74,yahoo:XLK
+2026-08-26,NYSE Arca,US,Technology (XLK),182.84,yahoo:XLK
+2026-08-27,NYSE Arca,US,Technology (XLK),188.61,yahoo:XLK
+2026-08-28,NYSE Arca,US,Technology (XLK),185.69,yahoo:XLK
+2026-08-31,NYSE Arca,US,Technology (XLK),186.50,yahoo:XLK
+2026-09-01,NYSE Arca,US,Technology (XLK),183.64,yahoo:XLK
+2026-09-02,NYSE Arca,US,Technology (XLK),183.60,yahoo:XLK
+2026-09-03,NYSE Arca,US,Technology (XLK),185.97,yahoo:XLK
+2026-09-04,NYSE Arca,US,Technology (XLK),187.28,yahoo:XLK
+2026-09-08,NYSE Arca,US,Technology (XLK),187.87,yahoo:XLK
+2026-09-09,NYSE Arca,US,Technology (XLK),187.87,yahoo:XLK
+2026-09-10,NYSE Arca,US,Technology (XLK),185.22,yahoo:XLK
+2026-09-11,NYSE Arca,US,Technology (XLK),187.67,yahoo:XLK
+2026-09-14,NYSE Arca,US,Technology (XLK),184.28,yahoo:XLK
+2026-09-15,NYSE Arca,US,Technology (XLK),183.74,yahoo:XLK
+2026-09-16,NYSE Arca,US,Technology (XLK),183.93,yahoo:XLK
+2026-09-17,NYSE Arca,US,Technology (XLK),188.06,yahoo:XLK
+2026-09-18,NYSE Arca,US,Technology (XLK),189.60,yahoo:XLK
+2026-09-21,NYSE Arca,US,Technology (XLK),194.85,yahoo:XLK
+2026-09-22,NYSE Arca,US,Technology (XLK),196.27,yahoo:XLK
+2026-09-23,NYSE Arca,US,Technology (XLK),195.34,yahoo:XLK
+2026-09-24,NYSE Arca,US,Technology (XLK),194.71,yahoo:XLK
+2026-09-25,NYSE Arca,US,Technology (XLK),196.27,yahoo:XLK
+2026-09-28,NYSE Arca,US,Technology (XLK),194.53,yahoo:XLK
+2026-09-29,NYSE Arca,US,Technology (XLK),194.50,yahoo:XLK
+2026-09-30,NYSE Arca,US,Technology (XLK),195.75,yahoo:XLK
+2026-10-01,NYSE Arca,US,Technology (XLK),197.81,yahoo:XLK
+2026-10-02,NYSE Arca,US,Technology (XLK),199.81,yahoo:XLK
+2026-10-05,NYSE Arca,US,Technology (XLK),200.93,yahoo:XLK
+2026-10-06,NYSE Arca,US,Technology (XLK),202.00,yahoo:XLK
+2026-10-07,NYSE Arca,US,Technology (XLK),201.39,yahoo:XLK
+2026-10-08,NYSE Arca,US,Technology (XLK),197.78,yahoo:XLK
+2026-10-09,NYSE Arca,US,Technology (XLK),198.78,yahoo:XLK
+2026-10-12,NYSE Arca,US,Technology (XLK),196.36,yahoo:XLK
+2026-10-13,NYSE Arca,US,Technology (XLK),196.28,yahoo:XLK
+2026-10-14,NYSE Arca,US,Technology (XLK),190.43,yahoo:XLK
+2026-10-15,NYSE Arca,US,Technology (XLK),189.19,yahoo:XLK
+2026-10-16,NYSE Arca,US,Technology (XLK),183.47,yahoo:XLK
+2026-10-19,NYSE Arca,US,Technology (XLK),185.96,yahoo:XLK
+2026-10-20,NYSE Arca,US,Technology (XLK),185.44,yahoo:XLK
+2026-10-21,NYSE Arca,US,Technology (XLK),188.54,yahoo:XLK
+2026-10-22,NYSE Arca,US,Technology (XLK),182.34,yahoo:XLK
+2026-10-23,NYSE Arca,US,Technology (XLK),183.23,yahoo:XLK
+2026-10-26,NYSE Arca,US,Technology (XLK),186.32,yahoo:XLK
+2026-10-27,NYSE Arca,US,Technology (XLK),189.49,yahoo:XLK
+2026-10-28,NYSE Arca,US,Technology (XLK),191.00,yahoo:XLK
+2026-10-29,NYSE Arca,US,Technology (XLK),188.74,yahoo:XLK
+2026-10-30,NYSE Arca,US,Technology (XLK),179.51,yahoo:XLK
+2026-11-02,NYSE Arca,US,Technology (XLK),174.22,yahoo:XLK
+2026-11-03,NYSE Arca,US,Technology (XLK),176.51,yahoo:XLK
+2026-11-04,NYSE Arca,US,Technology (XLK),176.50,yahoo:XLK
+2026-11-05,NYSE Arca,US,Technology (XLK),162.38,yahoo:XLK
+2026-11-06,NYSE Arca,US,Technology (XLK),164.74,yahoo:XLK
+2026-11-09,NYSE Arca,US,Technology (XLK),170.88,yahoo:XLK
+2026-11-10,NYSE Arca,US,Technology (XLK),168.91,yahoo:XLK
+2026-11-11,NYSE Arca,US,Technology (XLK),174.36,yahoo:XLK
+2026-11-12,NYSE Arca,US,Technology (XLK),173.77,yahoo:XLK
+2026-11-13,NYSE Arca,US,Technology (XLK),170.28,yahoo:XLK
+2026-11-16,NYSE Arca,US,Technology (XLK),164.76,yahoo:XLK
+2026-11-17,NYSE Arca,US,Technology (XLK),163.26,yahoo:XLK
+2026-11-18,NYSE Arca,US,Technology (XLK),163.81,yahoo:XLK
+2026-11-19,NYSE Arca,US,Technology (XLK),160.69,yahoo:XLK
+2026-11-20,NYSE Arca,US,Technology (XLK),149.01,yahoo:XLK
+2026-11-23,NYSE Arca,US,Technology (XLK),162.38,yahoo:XLK
+2026-11-24,NYSE Arca,US,Technology (XLK),157.09,yahoo:XLK
+2026-11-25,NYSE Arca,US,Technology (XLK),155.79,yahoo:XLK
+2026-11-27,NYSE Arca,US,Technology (XLK),160.15,yahoo:XLK
+2026-11-30,NYSE Arca,US,Technology (XLK),161.85,yahoo:XLK
+2026-12-01,NYSE Arca,US,Technology (XLK),165.54,yahoo:XLK
+2026-12-02,NYSE Arca,US,Technology (XLK),164.07,yahoo:XLK
+2026-12-03,NYSE Arca,US,Technology (XLK),167.09,yahoo:XLK
+2026-12-04,NYSE Arca,US,Technology (XLK),160.81,yahoo:XLK
+2026-12-07,NYSE Arca,US,Technology (XLK),157.23,yahoo:XLK
+2026-12-08,NYSE Arca,US,Technology (XLK),159.55,yahoo:XLK
+2026-12-09,NYSE Arca,US,Technology (XLK),160.87,yahoo:XLK
+2026-12-10,NYSE Arca,US,Technology (XLK),154.20,yahoo:XLK
+2026-12-11,NYSE Arca,US,Technology (XLK),156.07,yahoo:XLK
+2025-12-31,NYSE Arca,US,Utilities (XLU),42.69,yahoo:XLU
+2026-01-02,NYSE Arca,US,Utilities (XLU),43.18,yahoo:XLU
+2026-01-05,NYSE Arca,US,Utilities (XLU),42.70,yahoo:XLU
+2026-01-06,NYSE Arca,US,Utilities (XLU),42.91,yahoo:XLU
+2026-01-07,NYSE Arca,US,Utilities (XLU),41.87,yahoo:XLU
+2026-01-08,NYSE Arca,US,Utilities (XLU),41.99,yahoo:XLU
+2026-01-09,NYSE Arca,US,Utilities (XLU),42.51,yahoo:XLU
+2026-01-12,NYSE Arca,US,Utilities (XLU),42.58,yahoo:XLU
+2026-01-13,NYSE Arca,US,Utilities (XLU),42.85,yahoo:XLU
+2026-01-14,NYSE Arca,US,Utilities (XLU),43.17,yahoo:XLU
+2026-01-15,NYSE Arca,US,Utilities (XLU),43.61,yahoo:XLU
+2026-01-16,NYSE Arca,US,Utilities (XLU),43.39,yahoo:XLU
+2026-01-20,NYSE Arca,US,Utilities (XLU),42.96,yahoo:XLU
+2026-01-21,NYSE Arca,US,Utilities (XLU),43.02,yahoo:XLU
+2026-01-22,NYSE Arca,US,Utilities (XLU),42.71,yahoo:XLU
+2026-01-23,NYSE Arca,US,Utilities (XLU),42.56,yahoo:XLU
+2026-01-26,NYSE Arca,US,Utilities (XLU),42.87,yahoo:XLU
+2026-01-27,NYSE Arca,US,Utilities (XLU),43.43,yahoo:XLU
+2026-01-28,NYSE Arca,US,Utilities (XLU),43.33,yahoo:XLU
+2026-01-29,NYSE Arca,US,Utilities (XLU),43.33,yahoo:XLU
+2026-01-30,NYSE Arca,US,Utilities (XLU),43.25,yahoo:XLU
+2026-02-02,NYSE Arca,US,Utilities (XLU),42.62,yahoo:XLU
+2026-02-03,NYSE Arca,US,Utilities (XLU),43.24,yahoo:XLU
+2026-02-04,NYSE Arca,US,Utilities (XLU),43.08,yahoo:XLU
+2026-02-05,NYSE Arca,US,Utilities (XLU),43.10,yahoo:XLU
+2026-02-06,NYSE Arca,US,Utilities (XLU),43.35,yahoo:XLU
+2026-02-09,NYSE Arca,US,Utilities (XLU),43.48,yahoo:XLU
+2026-02-10,NYSE Arca,US,Utilities (XLU),44.20,yahoo:XLU
+2026-02-11,NYSE Arca,US,Utilities (XLU),44.59,yahoo:XLU
+2026-02-12,NYSE Arca,US,Utilities (XLU),45.25,yahoo:XLU
+2026-02-13,NYSE Arca,US,Utilities (XLU),46.50,yahoo:XLU
+2026-02-17,NYSE Arca,US,Utilities (XLU),46.38,yahoo:XLU
+2026-02-18,NYSE Arca,US,Utilities (XLU),45.61,yahoo:XLU
+2026-02-19,NYSE Arca,US,Utilities (XLU),46.11,yahoo:XLU
+2026-02-20,NYSE Arca,US,Utilities (XLU),46.33,yahoo:XLU
+2026-02-23,NYSE Arca,US,Utilities (XLU),46.68,yahoo:XLU
+2026-02-24,NYSE Arca,US,Utilities (XLU),47.20,yahoo:XLU
+2026-02-25,NYSE Arca,US,Utilities (XLU),47.36,yahoo:XLU
+2026-02-26,NYSE Arca,US,Utilities (XLU),47.18,yahoo:XLU
+2026-02-27,NYSE Arca,US,Utilities (XLU),47.73,yahoo:XLU
+2026-03-02,NYSE Arca,US,Utilities (XLU),47.37,yahoo:XLU
+2026-03-03,NYSE Arca,US,Utilities (XLU),47.07,yahoo:XLU
+2026-03-04,NYSE Arca,US,Utilities (XLU),47.27,yahoo:XLU
+2026-03-05,NYSE Arca,US,Utilities (XLU),46.90,yahoo:XLU
+2026-03-06,NYSE Arca,US,Utilities (XLU),46.74,yahoo:XLU
+2026-03-09,NYSE Arca,US,Utilities (XLU),46.85,yahoo:XLU
+2026-03-10,NYSE Arca,US,Utilities (XLU),46.56,yahoo:XLU
+2026-03-11,NYSE Arca,US,Utilities (XLU),46.17,yahoo:XLU
+2026-03-12,NYSE Arca,US,Utilities (XLU),46.50,yahoo:XLU
+2026-03-13,NYSE Arca,US,Utilities (XLU),46.96,yahoo:XLU
+2026-03-16,NYSE Arca,US,Utilities (XLU),47.26,yahoo:XLU
+2026-03-17,NYSE Arca,US,Utilities (XLU),47.13,yahoo:XLU
+2026-03-18,NYSE Arca,US,Utilities (XLU),46.73,yahoo:XLU
+2026-03-19,NYSE Arca,US,Utilities (XLU),46.54,yahoo:XLU
+2026-03-20,NYSE Arca,US,Utilities (XLU),44.65,yahoo:XLU
+2026-03-23,NYSE Arca,US,Utilities (XLU),44.78,yahoo:XLU
+2026-03-24,NYSE Arca,US,Utilities (XLU),45.09,yahoo:XLU
+2026-03-25,NYSE Arca,US,Utilities (XLU),45.25,yahoo:XLU
+2026-03-26,NYSE Arca,US,Utilities (XLU),45.33,yahoo:XLU
+2026-03-27,NYSE Arca,US,Utilities (XLU),45.59,yahoo:XLU
+2026-03-30,NYSE Arca,US,Utilities (XLU),45.92,yahoo:XLU
+2026-03-31,NYSE Arca,US,Utilities (XLU),45.89,yahoo:XLU
+2026-04-01,NYSE Arca,US,Utilities (XLU),46.11,yahoo:XLU
+2026-04-02,NYSE Arca,US,Utilities (XLU),46.34,yahoo:XLU
+2026-04-06,NYSE Arca,US,Utilities (XLU),46.17,yahoo:XLU
+2026-04-07,NYSE Arca,US,Utilities (XLU),46.27,yahoo:XLU
+2026-04-08,NYSE Arca,US,Utilities (XLU),46.78,yahoo:XLU
+2026-04-09,NYSE Arca,US,Utilities (XLU),47.15,yahoo:XLU
+2026-04-10,NYSE Arca,US,Utilities (XLU),46.96,yahoo:XLU
+2026-04-13,NYSE Arca,US,Utilities (XLU),46.39,yahoo:XLU
+2026-04-14,NYSE Arca,US,Utilities (XLU),46.47,yahoo:XLU
+2026-04-15,NYSE Arca,US,Utilities (XLU),46.02,yahoo:XLU
+2026-04-16,NYSE Arca,US,Utilities (XLU),46.35,yahoo:XLU
+2026-04-17,NYSE Arca,US,Utilities (XLU),46.16,yahoo:XLU
+2026-04-20,NYSE Arca,US,Utilities (XLU),45.75,yahoo:XLU
+2026-04-21,NYSE Arca,US,Utilities (XLU),44.95,yahoo:XLU
+2026-04-22,NYSE Arca,US,Utilities (XLU),44.87,yahoo:XLU
+2026-04-23,NYSE Arca,US,Utilities (XLU),46.09,yahoo:XLU
+2026-04-24,NYSE Arca,US,Utilities (XLU),46.18,yahoo:XLU
+2026-04-27,NYSE Arca,US,Utilities (XLU),46.19,yahoo:XLU
+2026-04-28,NYSE Arca,US,Utilities (XLU),46.25,yahoo:XLU
+2026-04-29,NYSE Arca,US,Utilities (XLU),45.68,yahoo:XLU
+2026-04-30,NYSE Arca,US,Utilities (XLU),46.85,yahoo:XLU
+2026-05-01,NYSE Arca,US,Utilities (XLU),46.55,yahoo:XLU
+2026-05-04,NYSE Arca,US,Utilities (XLU),46.37,yahoo:XLU
+2026-05-05,NYSE Arca,US,Utilities (XLU),46.37,yahoo:XLU
+2026-05-06,NYSE Arca,US,Utilities (XLU),45.71,yahoo:XLU
+2026-05-07,NYSE Arca,US,Utilities (XLU),45.12,yahoo:XLU
+2026-05-08,NYSE Arca,US,Utilities (XLU),44.72,yahoo:XLU
+2026-05-11,NYSE Arca,US,Utilities (XLU),45.14,yahoo:XLU
+2026-05-12,NYSE Arca,US,Utilities (XLU),45.19,yahoo:XLU
+2026-05-13,NYSE Arca,US,Utilities (XLU),44.67,yahoo:XLU
+2026-05-14,NYSE Arca,US,Utilities (XLU),44.90,yahoo:XLU
+2026-05-15,NYSE Arca,US,Utilities (XLU),43.87,yahoo:XLU
+2026-05-18,NYSE Arca,US,Utilities (XLU),43.94,yahoo:XLU
+2026-05-19,NYSE Arca,US,Utilities (XLU),44.34,yahoo:XLU
+2026-05-20,NYSE Arca,US,Utilities (XLU),44.51,yahoo:XLU
+2026-05-21,NYSE Arca,US,Utilities (XLU),45.00,yahoo:XLU
+2026-05-22,NYSE Arca,US,Utilities (XLU),45.35,yahoo:XLU
+2026-05-26,NYSE Arca,US,Utilities (XLU),45.33,yahoo:XLU
+2026-05-27,NYSE Arca,US,Utilities (XLU),45.14,yahoo:XLU
+2026-05-28,NYSE Arca,US,Utilities (XLU),44.63,yahoo:XLU
+2026-05-29,NYSE Arca,US,Utilities (XLU),44.42,yahoo:XLU
+2026-06-01,NYSE Arca,US,Utilities (XLU),43.10,yahoo:XLU
+2026-06-02,NYSE Arca,US,Utilities (XLU),43.90,yahoo:XLU
+2026-06-03,NYSE Arca,US,Utilities (XLU),43.71,yahoo:XLU
+2026-06-04,NYSE Arca,US,Utilities (XLU),43.94,yahoo:XLU
+2026-06-05,NYSE Arca,US,Utilities (XLU),44.35,yahoo:XLU
+2026-06-08,NYSE Arca,US,Utilities (XLU),43.52,yahoo:XLU
+2026-06-09,NYSE Arca,US,Utilities (XLU),43.98,yahoo:XLU
+2026-06-10,NYSE Arca,US,Utilities (XLU),44.00,yahoo:XLU
+2026-06-11,NYSE Arca,US,Utilities (XLU),44.05,yahoo:XLU
+2026-06-12,NYSE Arca,US,Utilities (XLU),44.53,yahoo:XLU
+2026-06-15,NYSE Arca,US,Utilities (XLU),44.74,yahoo:XLU
+2026-06-16,NYSE Arca,US,Utilities (XLU),45.06,yahoo:XLU
+2026-06-17,NYSE Arca,US,Utilities (XLU),44.46,yahoo:XLU
+2026-06-18,NYSE Arca,US,Utilities (XLU),44.76,yahoo:XLU
+2026-06-22,NYSE Arca,US,Utilities (XLU),44.72,yahoo:XLU
+2026-06-23,NYSE Arca,US,Utilities (XLU),45.07,yahoo:XLU
+2026-06-24,NYSE Arca,US,Utilities (XLU),45.54,yahoo:XLU
+2026-06-25,NYSE Arca,US,Utilities (XLU),45.85,yahoo:XLU
+2026-06-26,NYSE Arca,US,Utilities (XLU),46.20,yahoo:XLU
+2026-06-29,NYSE Arca,US,Utilities (XLU),46.02,yahoo:XLU
+2026-06-30,NYSE Arca,US,Utilities (XLU),45.34,yahoo:XLU
+2026-07-01,NYSE Arca,US,Utilities (XLU),44.77,yahoo:XLU
+2026-07-02,NYSE Arca,US,Utilities (XLU),45.76,yahoo:XLU
+2026-07-06,NYSE Arca,US,Utilities (XLU),45.30,yahoo:XLU
+2026-07-07,NYSE Arca,US,Utilities (XLU),45.70,yahoo:XLU
+2026-07-08,NYSE Arca,US,Utilities (XLU),45.36,yahoo:XLU
+2026-07-09,NYSE Arca,US,Utilities (XLU),45.13,yahoo:XLU
+2026-07-10,NYSE Arca,US,Utilities (XLU),45.41,yahoo:XLU
+2026-07-13,NYSE Arca,US,Utilities (XLU),45.72,yahoo:XLU
+2026-07-14,NYSE Arca,US,Utilities (XLU),45.69,yahoo:XLU
+2026-07-15,NYSE Arca,US,Utilities (XLU),45.22,yahoo:XLU
+2026-07-16,NYSE Arca,US,Utilities (XLU),45.47,yahoo:XLU
+2026-07-17,NYSE Arca,US,Utilities (XLU),45.17,yahoo:XLU
+2026-07-20,NYSE Arca,US,Utilities (XLU),44.94,yahoo:XLU
+2026-07-21,NYSE Arca,US,Utilities (XLU),44.92,yahoo:XLU
+2026-07-22,NYSE Arca,US,Utilities (XLU),45.93,yahoo:XLU
+2026-07-23,NYSE Arca,US,Utilities (XLU),46.19,yahoo:XLU
+2026-07-24,NYSE Arca,US,Utilities (XLU),46.29,yahoo:XLU
+2026-07-27,NYSE Arca,US,Utilities (XLU),45.68,yahoo:XLU
+2026-07-28,NYSE Arca,US,Utilities (XLU),45.52,yahoo:XLU
+2026-07-29,NYSE Arca,US,Utilities (XLU),44.91,yahoo:XLU
+2026-07-30,NYSE Arca,US,Utilities (XLU),44.66,yahoo:XLU
+2026-07-31,NYSE Arca,US,Utilities (XLU),44.35,yahoo:XLU
+2026-08-03,NYSE Arca,US,Utilities (XLU),44.36,yahoo:XLU
+2026-08-04,NYSE Arca,US,Utilities (XLU),44.11,yahoo:XLU
+2026-08-05,NYSE Arca,US,Utilities (XLU),43.66,yahoo:XLU
+2026-08-06,NYSE Arca,US,Utilities (XLU),43.38,yahoo:XLU
+2026-08-07,NYSE Arca,US,Utilities (XLU),43.61,yahoo:XLU
+2026-08-10,NYSE Arca,US,Utilities (XLU),43.13,yahoo:XLU
+2026-08-11,NYSE Arca,US,Utilities (XLU),43.63,yahoo:XLU
+2026-08-12,NYSE Arca,US,Utilities (XLU),43.84,yahoo:XLU
+2026-08-13,NYSE Arca,US,Utilities (XLU),44.04,yahoo:XLU
+2026-08-14,NYSE Arca,US,Utilities (XLU),44.31,yahoo:XLU
+2026-08-17,NYSE Arca,US,Utilities (XLU),44.18,yahoo:XLU
+2026-08-18,NYSE Arca,US,Utilities (XLU),44.02,yahoo:XLU
+2026-08-19,NYSE Arca,US,Utilities (XLU),44.02,yahoo:XLU
+2026-08-20,NYSE Arca,US,Utilities (XLU),43.77,yahoo:XLU
+2026-08-21,NYSE Arca,US,Utilities (XLU),42.77,yahoo:XLU
+2026-08-24,NYSE Arca,US,Utilities (XLU),43.22,yahoo:XLU
+2026-08-25,NYSE Arca,US,Utilities (XLU),43.31,yahoo:XLU
+2026-08-26,NYSE Arca,US,Utilities (XLU),43.51,yahoo:XLU
+2026-08-27,NYSE Arca,US,Utilities (XLU),43.18,yahoo:XLU
+2026-08-28,NYSE Arca,US,Utilities (XLU),42.73,yahoo:XLU
+2026-08-31,NYSE Arca,US,Utilities (XLU),42.23,yahoo:XLU
+2026-09-01,NYSE Arca,US,Utilities (XLU),42.56,yahoo:XLU
+2026-09-02,NYSE Arca,US,Utilities (XLU),42.67,yahoo:XLU
+2026-09-03,NYSE Arca,US,Utilities (XLU),43.03,yahoo:XLU
+2026-09-04,NYSE Arca,US,Utilities (XLU),43.08,yahoo:XLU
+2026-09-08,NYSE Arca,US,Utilities (XLU),43.45,yahoo:XLU
+2026-09-09,NYSE Arca,US,Utilities (XLU),42.94,yahoo:XLU
+2026-09-10,NYSE Arca,US,Utilities (XLU),42.52,yahoo:XLU
+2026-09-11,NYSE Arca,US,Utilities (XLU),42.39,yahoo:XLU
+2026-09-14,NYSE Arca,US,Utilities (XLU),41.82,yahoo:XLU
+2026-09-15,NYSE Arca,US,Utilities (XLU),41.32,yahoo:XLU
+2026-09-16,NYSE Arca,US,Utilities (XLU),41.32,yahoo:XLU
+2026-09-17,NYSE Arca,US,Utilities (XLU),41.69,yahoo:XLU
+2026-09-18,NYSE Arca,US,Utilities (XLU),41.10,yahoo:XLU
+2026-09-21,NYSE Arca,US,Utilities (XLU),40.66,yahoo:XLU
+2026-09-22,NYSE Arca,US,Utilities (XLU),40.53,yahoo:XLU
+2026-09-23,NYSE Arca,US,Utilities (XLU),39.75,yahoo:XLU
+2026-09-24,NYSE Arca,US,Utilities (XLU),39.36,yahoo:XLU
+2026-09-25,NYSE Arca,US,Utilities (XLU),39.51,yahoo:XLU
+2026-09-28,NYSE Arca,US,Utilities (XLU),39.25,yahoo:XLU
+2026-09-29,NYSE Arca,US,Utilities (XLU),39.71,yahoo:XLU
+2026-09-30,NYSE Arca,US,Utilities (XLU),39.44,yahoo:XLU
+2026-10-01,NYSE Arca,US,Utilities (XLU),39.68,yahoo:XLU
+2026-10-02,NYSE Arca,US,Utilities (XLU),39.83,yahoo:XLU
+2026-10-05,NYSE Arca,US,Utilities (XLU),39.97,yahoo:XLU
+2026-10-06,NYSE Arca,US,Utilities (XLU),41.16,yahoo:XLU
+2026-10-07,NYSE Arca,US,Utilities (XLU),41.15,yahoo:XLU
+2026-10-08,NYSE Arca,US,Utilities (XLU),41.07,yahoo:XLU
+2026-10-09,NYSE Arca,US,Utilities (XLU),41.41,yahoo:XLU
+2026-10-12,NYSE Arca,US,Utilities (XLU),41.63,yahoo:XLU
+2026-10-13,NYSE Arca,US,Utilities (XLU),41.87,yahoo:XLU
+2026-10-14,NYSE Arca,US,Utilities (XLU),41.72,yahoo:XLU
+2026-10-15,NYSE Arca,US,Utilities (XLU),41.65,yahoo:XLU
+2026-10-16,NYSE Arca,US,Utilities (XLU),42.21,yahoo:XLU
+2026-10-19,NYSE Arca,US,Utilities (XLU),41.36,yahoo:XLU
+2026-10-20,NYSE Arca,US,Utilities (XLU),41.88,yahoo:XLU
+2026-10-21,NYSE Arca,US,Utilities (XLU),42.00,yahoo:XLU
+2026-10-22,NYSE Arca,US,Utilities (XLU),42.87,yahoo:XLU
+2026-10-23,NYSE Arca,US,Utilities (XLU),42.56,yahoo:XLU
+2026-10-26,NYSE Arca,US,Utilities (XLU),42.55,yahoo:XLU
+2026-10-27,NYSE Arca,US,Utilities (XLU),42.85,yahoo:XLU
+2026-10-28,NYSE Arca,US,Utilities (XLU),42.49,yahoo:XLU
+2026-10-29,NYSE Arca,US,Utilities (XLU),43.14,yahoo:XLU
+2026-10-30,NYSE Arca,US,Utilities (XLU),43.43,yahoo:XLU
+2026-11-02,NYSE Arca,US,Utilities (XLU),43.67,yahoo:XLU
+2026-11-03,NYSE Arca,US,Utilities (XLU),43.42,yahoo:XLU
+2026-11-04,NYSE Arca,US,Utilities (XLU),43.61,yahoo:XLU
+2026-11-05,NYSE Arca,US,Utilities (XLU),43.30,yahoo:XLU
+2026-11-06,NYSE Arca,US,Utilities (XLU),43.13,yahoo:XLU
+2026-11-09,NYSE Arca,US,Utilities (XLU),43.79,yahoo:XLU
+2026-11-10,NYSE Arca,US,Utilities (XLU),43.73,yahoo:XLU
+2026-11-11,NYSE Arca,US,Utilities (XLU),43.82,yahoo:XLU
+2026-11-12,NYSE Arca,US,Utilities (XLU),43.81,yahoo:XLU
+2026-11-13,NYSE Arca,US,Utilities (XLU),44.04,yahoo:XLU
+2026-11-16,NYSE Arca,US,Utilities (XLU),44.12,yahoo:XLU
+2026-11-17,NYSE Arca,US,Utilities (XLU),43.42,yahoo:XLU
+2026-11-18,NYSE Arca,US,Utilities (XLU),43.55,yahoo:XLU
+2026-11-19,NYSE Arca,US,Utilities (XLU),43.01,yahoo:XLU
+2026-11-20,NYSE Arca,US,Utilities (XLU),42.69,yahoo:XLU
+2026-11-23,NYSE Arca,US,Utilities (XLU),43.32,yahoo:XLU
+2026-11-24,NYSE Arca,US,Utilities (XLU),43.40,yahoo:XLU
+2026-11-25,NYSE Arca,US,Utilities (XLU),43.61,yahoo:XLU
+2026-11-27,NYSE Arca,US,Utilities (XLU),43.73,yahoo:XLU
+2026-11-30,NYSE Arca,US,Utilities (XLU),43.56,yahoo:XLU
+2026-12-01,NYSE Arca,US,Utilities (XLU),43.89,yahoo:XLU
+2026-12-02,NYSE Arca,US,Utilities (XLU),44.50,yahoo:XLU
+2026-12-03,NYSE Arca,US,Utilities (XLU),44.65,yahoo:XLU
+2026-12-04,NYSE Arca,US,Utilities (XLU),44.41,yahoo:XLU
+2026-12-07,NYSE Arca,US,Utilities (XLU),44.16,yahoo:XLU
+2026-12-08,NYSE Arca,US,Utilities (XLU),43.72,yahoo:XLU
+2026-12-09,NYSE Arca,US,Utilities (XLU),43.72,yahoo:XLU
+2026-12-10,NYSE Arca,US,Utilities (XLU),42.88,yahoo:XLU
+2026-12-11,NYSE Arca,US,Utilities (XLU),41.81,yahoo:XLU
