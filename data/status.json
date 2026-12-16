@@ -1,23 +1,23 @@
 {
-  "run_utc": "2026-12-16T06:25:10+00:00",
+  "run_utc": "2026-12-16T21:36:09+00:00",
   "sources": {
     "SP500": "ok, 241 rows, newest 2026-12-15",
     "DJIA": "ok, 241 rows, newest 2026-12-15",
     "NASDAQCOM": "ok, 241 rows, newest 2026-12-15",
-    "XLK": "ok via yahoo, 240 rows, newest 2026-12-14",
-    "XLF": "ok via yahoo, 240 rows, newest 2026-12-14",
-    "XLV": "ok via yahoo, 240 rows, newest 2026-12-14",
-    "XLY": "ok via yahoo, 240 rows, newest 2026-12-14",
-    "XLP": "ok via yahoo, 240 rows, newest 2026-12-14",
-    "XLE": "ok via yahoo, 240 rows, newest 2026-12-14",
-    "XLI": "ok via yahoo, 240 rows, newest 2026-12-14",
-    "XLB": "ok via yahoo, 240 rows, newest 2026-12-14",
-    "XLU": "ok via yahoo, 240 rows, newest 2026-12-14",
-    "XLRE": "ok via yahoo, 240 rows, newest 2026-12-14",
-    "XLC": "ok via yahoo, 240 rows, newest 2026-12-14",
+    "XLK": "ok via yahoo, 242 rows, newest 2026-12-16",
+    "XLF": "ok via yahoo, 242 rows, newest 2026-12-16",
+    "XLV": "ok via yahoo, 242 rows, newest 2026-12-16",
+    "XLY": "ok via yahoo, 242 rows, newest 2026-12-16",
+    "XLP": "ok via yahoo, 242 rows, newest 2026-12-16",
+    "XLE": "ok via yahoo, 242 rows, newest 2026-12-16",
+    "XLI": "ok via yahoo, 242 rows, newest 2026-12-16",
+    "XLB": "ok via yahoo, 242 rows, newest 2026-12-16",
+    "XLU": "ok via yahoo, 242 rows, newest 2026-12-16",
+    "XLRE": "ok via yahoo, 242 rows, newest 2026-12-16",
+    "XLC": "ok via yahoo, 242 rows, newest 2026-12-16",
     "UNRATE": "ok, 11 rows, newest 2026-11-01",
     "T10Y2Y": "ok, 240 rows, newest 2026-12-15",
-    "DGS10": "ok, 239 rows, newest 2026-12-14",
+    "DGS10": "ok, 240 rows, newest 2026-12-15",
     "NPR": "ok, 10 items",
     "Al Jazeera": "ok, 25 items",
     "SCMP": "ok, 50 items"
@@ -27,5 +27,5 @@
     "Technology (XLK): move of -7.3% on 2026-11-20",
     "Technology (XLK): move of +9.0% on 2026-11-23"
   ],
-  "rows_changed_in_closes": 2529
+  "rows_changed_in_closes": 2547
 }
