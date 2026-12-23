@@ -245,6 +245,7 @@ Date,Exchange,Region,Index,Close,Source
 2026-12-18,NYSE Arca,US,Communication Services (XLC),113.99,yahoo:XLC
 2026-12-21,NYSE Arca,US,Communication Services (XLC),115.23,yahoo:XLC
 2026-12-22,NYSE Arca,US,Communication Services (XLC),115.91,yahoo:XLC
+2026-12-23,NYSE Arca,US,Communication Services (XLC),116.45,yahoo:XLC
 2025-12-31,NYSE Arca,US,Consumer Discretionary (XLY),119.41,yahoo:XLY
 2026-01-02,NYSE Arca,US,Consumer Discretionary (XLY),118.35,yahoo:XLY
 2026-01-05,NYSE Arca,US,Consumer Discretionary (XLY),120.30,yahoo:XLY
@@ -491,6 +492,7 @@ Date,Exchange,Region,Index,Close,Source
 2026-12-18,NYSE Arca,US,Consumer Discretionary (XLY),117.67,yahoo:XLY
 2026-12-21,NYSE Arca,US,Consumer Discretionary (XLY),117.54,yahoo:XLY
 2026-12-22,NYSE Arca,US,Consumer Discretionary (XLY),117.89,yahoo:XLY
+2026-12-23,NYSE Arca,US,Consumer Discretionary (XLY),118.19,yahoo:XLY
 2025-12-31,NYSE Arca,US,Consumer Staples (XLP),77.68,yahoo:XLP
 2026-01-02,NYSE Arca,US,Consumer Staples (XLP),77.69,yahoo:XLP
 2026-01-05,NYSE Arca,US,Consumer Staples (XLP),77.35,yahoo:XLP
@@ -737,6 +739,7 @@ Date,Exchange,Region,Index,Close,Source
 2026-12-18,NYSE Arca,US,Consumer Staples (XLP),89.14,yahoo:XLP
 2026-12-21,NYSE Arca,US,Consumer Staples (XLP),87.26,yahoo:XLP
 2026-12-22,NYSE Arca,US,Consumer Staples (XLP),87.86,yahoo:XLP
+2026-12-23,NYSE Arca,US,Consumer Staples (XLP),88.29,yahoo:XLP
 2025-12-31,NYSE,US,Dow Jones Industrial Average,48063.29,FRED:DJIA
 2026-01-02,NYSE,US,Dow Jones Industrial Average,48382.39,FRED:DJIA
 2026-01-05,NYSE,US,Dow Jones Industrial Average,48977.18,FRED:DJIA
@@ -982,6 +985,7 @@ Date,Exchange,Region,Index,Close,Source
 2026-12-17,NYSE,US,Dow Jones Industrial Average,48973.79,FRED:DJIA
 2026-12-18,NYSE,US,Dow Jones Industrial Average,49574.63,FRED:DJIA
 2026-12-21,NYSE,US,Dow Jones Industrial Average,49799.83,FRED:DJIA
+2026-12-22,NYSE,US,Dow Jones Industrial Average,49781.23,FRED:DJIA
 2025-12-31,NYSE Arca,US,Energy (XLE),44.71,yahoo:XLE
 2026-01-02,NYSE Arca,US,Energy (XLE),45.65,yahoo:XLE
 2026-01-05,NYSE Arca,US,Energy (XLE),46.89,yahoo:XLE
@@ -1228,6 +1232,7 @@ Date,Exchange,Region,Index,Close,Source
 2026-12-18,NYSE Arca,US,Energy (XLE),60.05,yahoo:XLE
 2026-12-21,NYSE Arca,US,Energy (XLE),60.55,yahoo:XLE
 2026-12-22,NYSE Arca,US,Energy (XLE),61.49,yahoo:XLE
+2026-12-23,NYSE Arca,US,Energy (XLE),61.67,yahoo:XLE
 2025-12-31,NYSE Arca,US,Financials (XLF),54.77,yahoo:XLF
 2026-01-02,NYSE Arca,US,Financials (XLF),54.93,yahoo:XLF
 2026-01-05,NYSE Arca,US,Financials (XLF),56.13,yahoo:XLF
@@ -1474,6 +1479,7 @@ Date,Exchange,Region,Index,Close,Source
 2026-12-18,NYSE Arca,US,Financials (XLF),54.91,yahoo:XLF
 2026-12-21,NYSE Arca,US,Financials (XLF),54.95,yahoo:XLF
 2026-12-22,NYSE Arca,US,Financials (XLF),55.10,yahoo:XLF
+2026-12-23,NYSE Arca,US,Financials (XLF),55.47,yahoo:XLF
 2025-12-31,NYSE Arca,US,Health Care (XLV),154.80,yahoo:XLV
 2026-01-02,NYSE Arca,US,Health Care (XLV),155.51,yahoo:XLV
 2026-01-05,NYSE Arca,US,Health Care (XLV),155.04,yahoo:XLV
@@ -1720,6 +1726,7 @@ Date,Exchange,Region,Index,Close,Source
 2026-12-18,NYSE Arca,US,Health Care (XLV),178.04,yahoo:XLV
 2026-12-21,NYSE Arca,US,Health Care (XLV),178.06,yahoo:XLV
 2026-12-22,NYSE Arca,US,Health Care (XLV),178.56,yahoo:XLV
+2026-12-23,NYSE Arca,US,Health Care (XLV),179.77,yahoo:XLV
 2025-12-31,NYSE Arca,US,Industrials (XLI),155.12,yahoo:XLI
 2026-01-02,NYSE Arca,US,Industrials (XLI),157.98,yahoo:XLI
 2026-01-05,NYSE Arca,US,Industrials (XLI),159.85,yahoo:XLI
@@ -1966,6 +1973,7 @@ Date,Exchange,Region,Index,Close,Source
 2026-12-18,NYSE Arca,US,Industrials (XLI),165.98,yahoo:XLI
 2026-12-21,NYSE Arca,US,Industrials (XLI),166.75,yahoo:XLI
 2026-12-22,NYSE Arca,US,Industrials (XLI),166.15,yahoo:XLI
+2026-12-23,NYSE Arca,US,Industrials (XLI),168.03,yahoo:XLI
 2025-12-31,NYSE Arca,US,Materials (XLB),45.35,yahoo:XLB
 2026-01-02,NYSE Arca,US,Materials (XLB),46.12,yahoo:XLB
 2026-01-05,NYSE Arca,US,Materials (XLB),46.58,yahoo:XLB
@@ -2212,6 +2220,7 @@ Date,Exchange,Region,Index,Close,Source
 2026-12-18,NYSE Arca,US,Materials (XLB),48.96,yahoo:XLB
 2026-12-21,NYSE Arca,US,Materials (XLB),48.85,yahoo:XLB
 2026-12-22,NYSE Arca,US,Materials (XLB),48.91,yahoo:XLB
+2026-12-23,NYSE Arca,US,Materials (XLB),49.18,yahoo:XLB
 2025-12-31,Nasdaq,US,Nasdaq Composite,23241.99,FRED:NASDAQCOM
 2026-01-02,Nasdaq,US,Nasdaq Composite,23235.63,FRED:NASDAQCOM
 2026-01-05,Nasdaq,US,Nasdaq Composite,23395.82,FRED:NASDAQCOM
@@ -2457,6 +2466,7 @@ Date,Exchange,Region,Index,Close,Source
 2026-12-17,Nasdaq,US,Nasdaq Composite,24420.18,FRED:NASDAQCOM
 2026-12-18,Nasdaq,US,Nasdaq Composite,24888.18,FRED:NASDAQCOM
 2026-12-21,Nasdaq,US,Nasdaq Composite,25017.28,FRED:NASDAQCOM
+2026-12-22,Nasdaq,US,Nasdaq Composite,24745.98,FRED:NASDAQCOM
 2025-12-31,NYSE Arca,US,Real Estate (XLRE),40.35,yahoo:XLRE
 2026-01-02,NYSE Arca,US,Real Estate (XLRE),40.38,yahoo:XLRE
 2026-01-05,NYSE Arca,US,Real Estate (XLRE),40.43,yahoo:XLRE
@@ -2703,6 +2713,7 @@ Date,Exchange,Region,Index,Close,Source
 2026-12-18,NYSE Arca,US,Real Estate (XLRE),44.30,yahoo:XLRE
 2026-12-21,NYSE Arca,US,Real Estate (XLRE),43.94,yahoo:XLRE
 2026-12-22,NYSE Arca,US,Real Estate (XLRE),44.16,yahoo:XLRE
+2026-12-23,NYSE Arca,US,Real Estate (XLRE),44.56,yahoo:XLRE
 2025-12-31,NYSE,US,S&P 500,6845.50,FRED:SP500
 2026-01-02,NYSE,US,S&P 500,6858.47,FRED:SP500
 2026-01-05,NYSE,US,S&P 500,6902.05,FRED:SP500
@@ -2948,6 +2959,7 @@ Date,Exchange,Region,Index,Close,Source
 2026-12-17,NYSE,US,S&P 500,7196.60,FRED:SP500
 2026-12-18,NYSE,US,S&P 500,7301.33,FRED:SP500
 2026-12-21,NYSE,US,S&P 500,7349.16,FRED:SP500
+2026-12-22,NYSE,US,S&P 500,7318.07,FRED:SP500
 2025-12-31,NYSE Arca,US,Technology (XLK),143.97,yahoo:XLK
 2026-01-02,NYSE Arca,US,Technology (XLK),144.30,yahoo:XLK
 2026-01-05,NYSE Arca,US,Technology (XLK),144.62,yahoo:XLK
@@ -3194,6 +3206,7 @@ Date,Exchange,Region,Index,Close,Source
 2026-12-18,NYSE Arca,US,Technology (XLK),168.27,yahoo:XLK
 2026-12-21,NYSE Arca,US,Technology (XLK),168.59,yahoo:XLK
 2026-12-22,NYSE Arca,US,Technology (XLK),164.32,yahoo:XLK
+2026-12-23,NYSE Arca,US,Technology (XLK),165.85,yahoo:XLK
 2025-12-31,NYSE Arca,US,Utilities (XLU),42.69,yahoo:XLU
 2026-01-02,NYSE Arca,US,Utilities (XLU),43.18,yahoo:XLU
 2026-01-05,NYSE Arca,US,Utilities (XLU),42.70,yahoo:XLU
@@ -3440,3 +3453,4 @@ Date,Exchange,Region,Index,Close,Source
 2026-12-18,NYSE Arca,US,Utilities (XLU),42.97,yahoo:XLU
 2026-12-21,NYSE Arca,US,Utilities (XLU),42.84,yahoo:XLU
 2026-12-22,NYSE Arca,US,Utilities (XLU),42.99,yahoo:XLU
+2026-12-23,NYSE Arca,US,Utilities (XLU),43.33,yahoo:XLU
