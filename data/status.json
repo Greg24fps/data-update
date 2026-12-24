@@ -1,23 +1,23 @@
 {
-  "run_utc": "2026-12-23T19:30:19+00:00",
+  "run_utc": "2026-12-24T19:27:11+00:00",
   "sources": {
-    "SP500": "ok, 246 rows, newest 2026-12-22",
-    "DJIA": "ok, 246 rows, newest 2026-12-22",
-    "NASDAQCOM": "ok, 246 rows, newest 2026-12-22",
-    "XLK": "ok via yahoo, 246 rows, newest 2026-12-23",
-    "XLF": "ok via yahoo, 246 rows, newest 2026-12-23",
-    "XLV": "ok via yahoo, 246 rows, newest 2026-12-23",
-    "XLY": "ok via yahoo, 246 rows, newest 2026-12-23",
-    "XLP": "ok via yahoo, 246 rows, newest 2026-12-23",
-    "XLE": "ok via yahoo, 246 rows, newest 2026-12-23",
-    "XLI": "ok via yahoo, 246 rows, newest 2026-12-23",
-    "XLB": "ok via yahoo, 246 rows, newest 2026-12-23",
-    "XLU": "ok via yahoo, 246 rows, newest 2026-12-23",
-    "XLRE": "ok via yahoo, 246 rows, newest 2026-12-23",
-    "XLC": "ok via yahoo, 246 rows, newest 2026-12-23",
+    "SP500": "ok, 247 rows, newest 2026-12-23",
+    "DJIA": "ok, 247 rows, newest 2026-12-23",
+    "NASDAQCOM": "ok, 247 rows, newest 2026-12-23",
+    "XLK": "ok via yahoo, 248 rows, newest 2026-12-24",
+    "XLF": "ok via yahoo, 248 rows, newest 2026-12-24",
+    "XLV": "ok via yahoo, 248 rows, newest 2026-12-24",
+    "XLY": "ok via yahoo, 248 rows, newest 2026-12-24",
+    "XLP": "ok via yahoo, 248 rows, newest 2026-12-24",
+    "XLE": "ok via yahoo, 248 rows, newest 2026-12-24",
+    "XLI": "ok via yahoo, 248 rows, newest 2026-12-24",
+    "XLB": "ok via yahoo, 248 rows, newest 2026-12-24",
+    "XLU": "ok via yahoo, 248 rows, newest 2026-12-24",
+    "XLRE": "ok via yahoo, 248 rows, newest 2026-12-24",
+    "XLC": "ok via yahoo, 248 rows, newest 2026-12-24",
     "UNRATE": "ok, 11 rows, newest 2026-11-01",
-    "T10Y2Y": "ok, 245 rows, newest 2026-12-22",
-    "DGS10": "ok, 244 rows, newest 2026-12-21",
+    "T10Y2Y": "ok, 246 rows, newest 2026-12-23",
+    "DGS10": "ok, 245 rows, newest 2026-12-22",
     "NPR": "ok, 10 items",
     "Al Jazeera": "ok, 25 items",
     "SCMP": "ok, 50 items"
@@ -27,5 +27,5 @@
     "Technology (XLK): move of -7.3% on 2026-11-20",
     "Technology (XLK): move of +9.0% on 2026-11-23"
   ],
-  "rows_changed_in_closes": 2590
+  "rows_changed_in_closes": 2612
 }
