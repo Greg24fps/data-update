@@ -990,6 +990,7 @@ Date,Exchange,Region,Index,Close,Source
 2026-12-21,NYSE,US,Dow Jones Industrial Average,49799.83,FRED:DJIA
 2026-12-22,NYSE,US,Dow Jones Industrial Average,49781.23,FRED:DJIA
 2026-12-23,NYSE,US,Dow Jones Industrial Average,50106.46,FRED:DJIA
+2026-12-24,NYSE,US,Dow Jones Industrial Average,50539.15,FRED:DJIA
 2025-12-31,NYSE Arca,US,Energy (XLE),44.71,yahoo:XLE
 2026-01-02,NYSE Arca,US,Energy (XLE),45.65,yahoo:XLE
 2026-01-05,NYSE Arca,US,Energy (XLE),46.89,yahoo:XLE
@@ -2477,6 +2478,7 @@ Date,Exchange,Region,Index,Close,Source
 2026-12-21,Nasdaq,US,Nasdaq Composite,25017.28,FRED:NASDAQCOM
 2026-12-22,Nasdaq,US,Nasdaq Composite,24745.98,FRED:NASDAQCOM
 2026-12-23,Nasdaq,US,Nasdaq Composite,25028.96,FRED:NASDAQCOM
+2026-12-24,Nasdaq,US,Nasdaq Composite,25187.15,FRED:NASDAQCOM
 2025-12-31,NYSE Arca,US,Real Estate (XLRE),40.35,yahoo:XLRE
 2026-01-02,NYSE Arca,US,Real Estate (XLRE),40.38,yahoo:XLRE
 2026-01-05,NYSE Arca,US,Real Estate (XLRE),40.43,yahoo:XLRE

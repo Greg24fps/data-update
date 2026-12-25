@@ -1,9 +1,9 @@
 {
-  "run_utc": "2026-12-24T19:27:11+00:00",
+  "run_utc": "2026-12-25T19:14:35+00:00",
   "sources": {
     "SP500": "ok, 247 rows, newest 2026-12-23",
-    "DJIA": "ok, 247 rows, newest 2026-12-23",
-    "NASDAQCOM": "ok, 247 rows, newest 2026-12-23",
+    "DJIA": "ok, 248 rows, newest 2026-12-24",
+    "NASDAQCOM": "ok, 248 rows, newest 2026-12-24",
     "XLK": "ok via yahoo, 248 rows, newest 2026-12-24",
     "XLF": "ok via yahoo, 248 rows, newest 2026-12-24",
     "XLV": "ok via yahoo, 248 rows, newest 2026-12-24",
@@ -16,7 +16,7 @@
     "XLRE": "ok via yahoo, 248 rows, newest 2026-12-24",
     "XLC": "ok via yahoo, 248 rows, newest 2026-12-24",
     "UNRATE": "ok, 11 rows, newest 2026-11-01",
-    "T10Y2Y": "ok, 246 rows, newest 2026-12-23",
+    "T10Y2Y": "ok, 247 rows, newest 2026-12-24",
     "DGS10": "ok, 245 rows, newest 2026-12-22",
     "NPR": "ok, 10 items",
     "Al Jazeera": "ok, 25 items",
@@ -27,5 +27,5 @@
     "Technology (XLK): move of -7.3% on 2026-11-20",
     "Technology (XLK): move of +9.0% on 2026-11-23"
   ],
-  "rows_changed_in_closes": 2612
+  "rows_changed_in_closes": 2610
 }
